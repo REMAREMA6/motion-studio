@@ -2,6 +2,9 @@
 
 **Status: Stage 2 working curriculum — first integrated draft; requires examples, testing and expansion.**
 
+> **Stage 2 rebuild aligned to the Stage 1 name index:** [Stage 2 — Stage 1 Name-Aligned Identification Art](./STAGE_2_NAME_ALIGNED_IDENTIFICATION_ART.md). This companion curriculum maps the specific Stage 1 terms to recognition cues, temporal tests, near-neighbour distinctions, evidence thresholds and possible story functions. It is the working reference for the next practical check.
+
+
 ## Purpose
 
 This is the practical art of recognising what is happening in a finished video. It is not a glossary, a software manual, or a guide to creating effects.
