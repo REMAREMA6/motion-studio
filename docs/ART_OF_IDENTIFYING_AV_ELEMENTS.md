@@ -268,3 +268,32 @@ The research index records which sources are only links, which were downloaded, 
 **Current gaps:** specialist visual-recognition examples for typography, shape/path animation, procedural motion, particles, 2.5D/parallax, 3D transitions and compositing; more expert-annotated examples and near-misses; stronger source-specific lesson extraction; and validation against real reference videos.
 
 **Status: integrated first draft. Stage 2 remains in progress until the lessons have source-level evidence, worked examples, counterexamples, answer keys and successful practice tests across the full audiovisual scope.**
+
+
+## 10. First real-video validation — Test Video 01 (Issue #5)
+
+The first practical application is recorded in [Issue #5](https://github.com/REMAREMA6/motion-studio/issues/5). It is a validation example, not proof that the curriculum is complete.
+
+### What the exercise confirmed about the recognition method
+
+- **A shot boundary must be bracketed, not guessed from a single frame.** Compare the last frame of the outgoing shot with the first frame of the incoming shot. Record a time interval when the exact frame is unavailable.
+- **A repeated graphic can change its layout from shot to shot.** Track its content, position, grouping and appearance separately. In this clip, the handwritten word “LOVE” is repositioned between shots; in two sections its letters appear progressively. Calling it one static caption would miss that behaviour.
+- **The same word can perform different visual jobs in different compositions.** Record where it sits relative to faces and bodies, whether it obscures anything, and when it appears relative to the shot change.
+- **Editing rhythm must be read across the sequence.** The clip moves from longer sections to shorter sections in the middle, then holds longer on the final embrace. Do not describe pacing from one cut alone.
+- **A fade must be checked across multiple frames.** A dark final frame alone is not enough to establish a fade; compare brightness before and during the ending.
+- **The emotional reading must be supported by the sequence, not by one image.** The movement from athletic action through celebration/distress to embraces supports a reading of football as both emotional competition and affection. That is an interpretation, not proof of the maker's intention.
+- **Audio must be analysed independently before claiming audiovisual synchronisation.** Measured loudness peaks can suggest rhythmic structure, but cannot identify music, crowd ambience, Foley, effects, instruments or separate sound streams. Empty automatic transcription does not prove there is no speech.
+
+### Recognition limits exposed by this test
+
+- Sparse frames can miss short cuts and intermediate graphic states. Bracket uncertain boundaries and state the sampling interval.
+- Still frames cannot establish camera movement, animation curves, speed ramps or the continuity of an action. These require playback or denser temporal evidence.
+- A finished composite does not reveal its production method. Describe visible integration; keep compositing and software claims hypothetical unless evidence distinguishes them.
+- A single soundtrack waveform or loudness pattern cannot establish how many audible streams are present. Perceptual listening is required to distinguish simultaneous sounds.
+- Printed names on shirts are evidence of visible text, not independent proof of a person's identity.
+
+### Updated rule for a complete practical pass
+
+For each video, make separate passes for (1) story and sequence, (2) visual elements and their behaviour, (3) soundtrack listening, and (4) image–sound relationships. For every claim, preserve its timestamp or interval, the observation, the candidate identification, the nearest alternative, the evidence that distinguishes them, the possible audience function and confidence. Mark a category “not observed” only when the available coverage supports that; otherwise use “not assessable with the evidence available”.
+
+**Validation status:** first real-video application completed with important evidence limitations. It has exposed specific improvements to the recognition procedure, but does not validate every lesson or every audiovisual category. Stage 2 remains partial, in progress and expandable.
