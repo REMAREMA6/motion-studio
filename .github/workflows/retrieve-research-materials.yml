@@ -2,6 +2,11 @@ name: Retrieve research materials into Git LFS
 
 on:
   workflow_dispatch:
+  push:
+    branches: [add-sonar-video]
+    paths:
+      - '.github/workflows/retrieve-research-materials.yml'
+      - 'scripts/retrieve_research_materials.py'
 
 permissions:
   contents: write
