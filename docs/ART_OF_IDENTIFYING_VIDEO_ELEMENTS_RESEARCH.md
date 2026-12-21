@@ -521,3 +521,13 @@ The strongest newly found teaching/research materials are:
 6. Krasner's Motion Graphic Design — specialist motion-graphics language and sequential composition.
 
 **Status remains: research collection in progress.** This is a larger source library, not a claim that every resource has been downloaded, read in full, or converted into lessons. The next step is source-by-source inspection and extraction, prioritising motion-graphics/VFX recognition and complex music/soundtrack identification.
+
+
+## Additional direct-access material endpoints verified during retrieval
+
+- VFX review paper (open access, CC BY 3.0 Serbia): https://ijiemjournal.uns.ac.rs/index.php/jged/article/download/437/1260/1175
+- Sound Reasoning open textbook PDF (CC BY): https://open.umn.edu/opentextbooks/formats/964
+- Sound Reasoning eBook package: https://open.umn.edu/opentextbooks/formats/965
+- Iowa State Principles of Motion (43-minute video, CC BY-NC-SA 4.0): https://youtu.be/0aO3yrhjcIU
+- ADLAB Pictures painted in Words open online guideline: https://www.adlabproject.eu/Docs/adlab%20book/index.html
+- Film Education Thinking FILM package (1.3 GB; not archived automatically due to size and separate media rights): https://db.orangedox.com/FgFu1yh9N29gJrt9sX/TF_Language_download_1300mb.zip
