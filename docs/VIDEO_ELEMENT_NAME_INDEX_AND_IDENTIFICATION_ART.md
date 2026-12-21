@@ -249,3 +249,104 @@ Report these gaps plainly rather than filling them with guessed names or pretend
 - Mark uncertain identification explicitly.
 - Cite the source for every canonical definition and important distinction.
 - Keep this name/identification system separate from production instructions and tool operation guides.
+
+
+## Supplementary name research — second pass (2026-12-21)
+
+This pass adds further sources and terminology. It deliberately leaves the index **partial and expandable**: audiovisual craft has evolving vocabularies, overlapping terms, regional variants, and new techniques. The aim is a useful searchable index, not a claim of exhaustive coverage.
+
+### 5. showheyohtaki/motion-prompt — visual name library with moving examples
+
+Repository: https://github.com/showheyohtaki/motion-prompt
+
+- Main README and gallery: https://github.com/showheyohtaki/motion-prompt
+- Motion moves, pack 1: https://github.com/showheyohtaki/motion-prompt/blob/main/packs/motion/README.md
+- Motion moves, pack 2: https://github.com/showheyohtaki/motion-prompt/blob/main/packs/motion2/README.md
+- Camera moves and transitions: https://github.com/showheyohtaki/motion-prompt/blob/main/packs/camera/README.md
+- Camera moves and transitions, pack 2: https://github.com/showheyohtaki/motion-prompt/blob/main/packs/camera2/README.md
+
+**Why it matters:** This is especially useful for the name-index goal because it pairs a named motion with a short plain-language description and a moving visual sample. The repository describes 216 names across nine packs; four relevant packs cover motion-graphics moves and camera moves/transitions. It is a visual vocabulary/reference gallery, not a complete film-analysis curriculum.
+
+**Additional terms surfaced in the inspected packs:**
+
+- Motion entrances and graphic behaviour: pop-in, stagger, burst, line draw, mask reveal, typewriter, count-up, kinetic typography.
+- Motion quality and deformation: easing, overshoot, squash and stretch, shape morph, liquid motion, motion trail, particles, parallax.
+- Motion and temporal behaviour: anticipation, follow-through, bounce, wiggle, pulse, motion path, ping-pong loop, stop-motion style.
+- Typography and shape: text scramble, wave text, text on a path, variable-font animation, text mask, repeater, kaleidoscope, line boil.
+- Graphic transitions: mask transition, shape transition, liquid transition, zoom-through, flip, light sweep, glitch, impact shake, push, blinds, cube, page curl, pixelate, shatter, split screen.
+- Camera and editorial vocabulary: pan, tilt, dolly in, zoom in, tracking shot, orbit/arc shot, crane up, dolly zoom/Vertigo, rack focus, handheld, FPV drone shot, Dutch angle, slow motion, speed ramp, time-lapse, freeze frame, jump cut, match cut, whip pan, cross dissolve, wipe, smash cut, J-cut, L-cut; second pack adds terms such as pedestal and barrel roll.
+
+**Identification value:** the moving samples help connect a name to visible behaviour. For recognition, compare the reference video's full temporal behaviour with the sample, not just a still frame. Similar labels may describe an effect, an animation principle, a transition, or a camera move; the index must preserve those distinctions.
+
+### 6. emilkowalski/skills — animation-vocabulary reverse lookup
+
+Canonical skill: https://github.com/emilkowalski/skills/blob/main/skills/animation-vocabulary/SKILL.md
+
+**Why it matters:** It is explicitly designed to reverse-lookup a vague description of a motion effect into its likely established term. This directly supports the studio's need to name an observed phenomenon before researching how to identify it or which tools can inspect it.
+
+**Limit:** its examples focus on web/UI animation (for example, pop-in and rubber-banding). It is a useful naming method and a source for interaction-motion vocabulary, not a universal film/VFX index.
+
+### 7. mxfo998-web/h3-talking-head-motion-graphics-director — motion-graphics type catalogue
+
+Repository: https://github.com/mxfo998-web/h3-talking-head-motion-graphics-director
+
+- Type catalogue: https://github.com/mxfo998-web/h3-talking-head-motion-graphics-director/blob/main/references/motion-graphics-type-catalog.md
+
+**Why it matters:** The catalogue proposes a useful four-axis naming model rather than flattening all labels into one list:
+
+1. **Information format** — floating typography, lower third, callout, card, infographic, chart, icon, particle network.
+2. **Motion behaviour** — fade, wipe, draw, rise, scale, count, fill, trace, replace, pulse, path travel.
+3. **Spatial behaviour** — screen-space, camera-space, subject-tracked, surface-attached, billboarded, tag-along, world-space.
+4. **Visual style** — editorial, corporate, glass, HUD, FUI, holographic, educational, social, and other coherent styles.
+
+This is useful because a single moment can be described along multiple independent dimensions. For example, a lower-third is an information format; a phrase-block wipe is its motion behaviour; screen-space describes its spatial relationship; documentary/editorial describes its style. The four labels answer different questions and should not be treated as synonyms.
+
+**Limit:** the catalogue is a domain-specific production taxonomy for talking-head/digital-human content. Reuse the classification idea, but do not assume its inventory covers all motion graphics.
+
+### 8. cemergin/100x-computer-graphics-guide — computer-graphics glossary
+
+Repository: https://github.com/cemergin/100x-computer-graphics-guide
+
+- Glossary: https://github.com/cemergin/100x-computer-graphics-guide/blob/main/appendices/appendix-glossary.md
+
+**Why it matters:** Its appendix describes 330 computer-graphics terms, spanning foundational geometry, transforms, curves, rendering, materials, compositing, animation, and VFX-related concepts. Examples visible in the glossary include affine transform, Bezier curve, alpha blending, ambient occlusion, animation curve, Alembic, bloom, boids, BRDF/BSDF, and blend trees.
+
+**Limit:** this is a computer-graphics technical glossary, not a visual-recognition guide. It can supply canonical technical names and conceptual distinctions; the separate identification-art work must explain how the resulting phenomena appear in a finished video.
+
+### 9. nodetool-ai/nodetool — filmmaking knowledge map
+
+Repository: https://github.com/nodetool-ai/nodetool
+
+- Filmmaking knowledge skills plan: https://github.com/nodetool-ai/nodetool/blob/main/docs/plans/filmmaking-knowledge-skills.md
+
+**Why it matters:** The plan separates creative intent, film knowledge, structured specification, and execution. Its proposed vocabulary map explicitly groups cinematography, directing, lighting, colour story, story structure, animation, editing, sound, VFX/compositing, and genre conventions. It names useful areas such as beat-sync editing, timeline edit operations, video/audio continuity, match cuts, J/L cuts, cross-cutting, montage, reaction timing, room tone, Foley, sound bridges, silence, motifs, and dynamic contrast.
+
+**Limit:** it is a knowledge/skill architecture plan, not a verified finished-video identification atlas. Its value here is the domain map and terminology relationships.
+
+### 10. Additional glossary references
+
+- Toon Boom Harmony glossary: https://docs.toonboom.com/help/harmony/glossary/glossary/glossary.html — animation and production terminology, useful for checking definitions such as compositing and colour model.
+- School of Motion, The Essential Motion Design Dictionary: https://schoolofmotion.com/blog/motion-design-dictionary — accessible motion-design vocabulary including 2D/2.5D/3D, adjustment layer, alpha channel, compositing, easing, precomposition, typography, vector graphics, and Z-depth.
+- FutureLearn, Glossary of sound terms: https://www.futurelearn.com/info/courses/teaching-literacy-through-film/0/steps/11363 — explicitly defines soundtrack as multiple layers and distinguishes location sound, dialogue, silence, sound effects, Foley, score, diegetic/non-diegetic sound, and contrapuntal sound.
+- MRA Services, Glossary of Terms: https://mraservices.com/resources/glossary-of-terms/ — useful cross-domain glossary; includes music arrangement as the sequence of events within a piece of music.
+- RIOT, Motion Design glossary: https://riot.nyc/glossary/motion-design/ — frames motion design as graphic design unfolding over time, with pace, rhythm, easing, and order of information as part of the vocabulary.
+
+### New indexing rule: describe phenomena on multiple axes
+
+A single visible/audible event may need several labels. The index should support a multi-axis description instead of forcing one label to do every job:
+
+- **Object/content type:** typography, logo, chart, footage, particle field, interface, music, dialogue, ambience.
+- **Operation or technique:** reveal, mask, morph, track, composite, repeat, splice, crossfade, filter, retime.
+- **Motion/timing behaviour:** stagger, pulse, overshoot, ease, accelerate, decelerate, loop, syncopate.
+- **Spatial relationship:** screen-space, world-space, camera-space, subject-tracked, foreground/background, stereo position.
+- **Structural role:** shot, transition, sequence, overlay, sound layer, music section, bridge.
+- **Style or perceptual character:** graphic, liquid, glitch, hand-drawn, cinematic, HUD/FUI, restrained, exaggerated.
+- **Narrative/audience function:** reveal, orient, emphasise, contrast, foreshadow, create anticipation, deliver payoff.
+
+These axes are not all mutually exclusive and not every event needs every axis. They make compound descriptions possible without inventing a single misleading name.
+
+### Partial status after this pass
+
+The name aspect now has a stronger starting reference base: the Cinema Language Atlas, OmniEdit editing catalogue, Motion Prompt's 216-name moving-example library, an animation reverse-lookup skill, a motion-graphics type catalogue, a 330-term computer-graphics glossary, a filmmaking knowledge map, and specialist animation/sound/motion-design glossaries.
+
+**Status: PARTIAL — useful and expandable, not exhaustive.** The next additions can be made whenever analysis of a new reference video reveals an unnamed or ambiguous phenomenon. We should add terms with their aliases and source links, rather than attempting to declare the index finished.
