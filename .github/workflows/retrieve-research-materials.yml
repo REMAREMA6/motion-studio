@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/retrieve-research-materials.yml'
       - 'scripts/retrieve_research_materials.py'
+      - 'scripts/extract_research_materials.py'
       - 'docs/ART_OF_IDENTIFYING_VIDEO_ELEMENTS_RESEARCH.md'
       - 'docs/VIDEO_ELEMENT_NAME_INDEX_AND_IDENTIFICATION_ART.md'
 
@@ -36,7 +37,15 @@ jobs:
       - name: Retrieve directly downloadable materials
         run: python3 scripts/retrieve_research_materials.py
 
-      - name: Commit downloaded files and retrieval report
+      - name: Install PDF text extraction utility
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+
+      - name: Extract searchable text from archived PDFs
+        run: python3 scripts/extract_research_materials.py
+
+      - name: Commit downloaded files, extracted text and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
