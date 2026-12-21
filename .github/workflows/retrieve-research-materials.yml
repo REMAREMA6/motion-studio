@@ -45,3 +45,5 @@ jobs:
           fi
           git commit -m "Archive retrievable identification-art research materials"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+# Source audit expansion: every indexed URL is now examined by the retrieval script.
