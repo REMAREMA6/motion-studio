@@ -310,3 +310,214 @@ Open gaps:
 - A reference-video practice corpus with expert annotations and counterexamples.
 
 The next research pass should target these gaps. Prefer full skills and openly accessible teaching materials with examples; where only a paper or book is available, extract the relevant sections and exercises. Keep this art research separate from the later analysis-tools/tool-skills mapping.
+
+
+---
+
+## Follow-up research pass — additional skills and source materials
+
+This section records additional candidates found after the initial inventory. These are added as references, not claimed to have been downloaded or fully evaluated. Access conditions and actual contents must be checked before extracting lessons.
+
+### E. Additional analysis skills and agent procedures
+
+#### 25. AlterLab-IEU — alterlab-cdm-film-analysis
+
+- Skill: https://github.com/AlterLab-IEU/AlterLab-FC-Skills/blob/main/skills/cdm/alterlab-cdm-film-analysis/SKILL.md
+- What it covers: formal film analysis, cinematography, colour, lighting, composition, framing, depth staging, editing-pattern recognition, sequence analysis, temporal manipulation, and sound-image relationships.
+- Why useful: one of the strongest broad analysis-oriented skills found; it explicitly treats visual and temporal evidence and relates formal choices to narrative function.
+- Limitation: broad film-analysis companion, not a specialist recognition curriculum for motion graphics, VFX, or complex soundtrack construction.
+
+#### 26. OpenChatCut — storyboard-shot-breakdown
+
+- Skill: https://github.com/0xsline/OpenChatCut/blob/main/src/agent/skills/storyboard-shot-breakdown/SKILL.md
+- What it covers: shot-by-shot breakdown through composition, focal length, camera movement and cut decisions, with attention to why a visual decision occurs at a particular moment.
+- Why useful: useful for training sequence-level observation and reconstructing visual decision logic.
+- Limitation: a storyboard/reverse-analysis procedure; it should not be treated as proof of the actual production method or creator's private intention.
+
+#### 27. CutAgent SDK — cutagent-edit-style-learning
+
+- Skill: https://www.skills.sh/jindratilk/cutagent-sdk/cutagent-edit-style-learning
+- Repository: https://github.com/jindratilk/cutagent-sdk
+- What it covers: learning an editorial grammar from context, trigger, action, measured timing, exceptions, confidence and evidence; it distinguishes a finished render from editable project evidence.
+- Why useful: strong evidence-based pattern-learning method for editing styles and repeated editorial behaviour.
+- Limitation: it can inspect project structures as well as finished video; when studying a flattened reference, use its finished-video evidence route and do not assume access to the original project.
+
+#### 28. ALBEDO-TABAI — video-expert-analyzer
+
+- Repository: https://github.com/ALBEDO-TABAI/video-expert-analyzer
+- What it covers: AI-assisted video analysis structured around Walter Murch's editing principles.
+- Why useful: candidate for studying how editorial criteria can be operationalised in a repeatable analysis workflow.
+- Limitation: an AI analysis implementation, not a substitute for learning the underlying art; validate its outputs against the actual footage.
+
+#### 29. ALBEDO-TABAI — video-expert-analyzer-vnext
+
+- Repository: https://github.com/ALBEDO-TABAI/video-expert-analyzer-vnext
+- What it covers: staged, resumable audiovisual analysis, storyboard tables, scene classification, and multiple analysis frameworks.
+- Why useful: candidate for structured reports combining narrative, visual and audio evidence.
+- Limitation: automated analysis workflow; its labels and conclusions require human verification.
+
+#### 30. puntorigen — video-scene-analysis
+
+- Skill: https://www.skills.sh/puntorigen/avatar-skills/video-scene-analysis
+- Repository: https://github.com/puntorigen/avatar-skills
+- What it covers: scene sequence, cuts, visual type, zoom transitions, transcript/timecodes and per-scene focus/emotion.
+- Why useful: candidate for scene-level observation and timestamped evidence.
+- Limitation: primarily an analysis/detection procedure; it does not by itself teach the artistic distinctions behind every label.
+
+#### 31. FrameWise
+
+- Skill reference: https://www.skillsdirectory.com/skills/mikelix-framewise
+- What it covers: cinematic analysis and critique of films, scenes and user videos, including animation and motion graphics.
+- Why useful: promising as a mentor-style analysis framework.
+- Limitation: inspect the source repository and full skill before adoption; directory descriptions alone are insufficient evidence of quality.
+
+#### 32. Video Scene Analysis / VidNavigator
+
+- Skill: https://github.com/vidnavigator/skills
+- What it covers: video understanding from a link or question, returning timestamped scene information.
+- Why useful: a possible way to obtain timestamped observations for later human identification exercises.
+- Limitation: video-reading infrastructure and analysis output, not a complete recognition-art curriculum.
+
+#### 33. Gooseworks — review-video-pacing-rhythm
+
+- Skill: https://github.com/gooseworks-ai/gooseworks-ads-skills/tree/main/skills/atoms/review/review-video-pacing-rhythm
+- What it covers: identifies off-beat cuts and static scenes and produces a pacing report with waveform overlay.
+- Why useful: a narrow candidate for practising rhythm and timing analysis.
+- Limitation: automated pacing diagnostics; it does not explain all editorial rhythm or musical arrangement decisions.
+
+#### 34. mrgoonie — ai-multimodal
+
+- Repository: https://github.com/mrgoonie/claudekit-skills
+- Skill: ai-multimodal
+- What it covers: video scene analysis, timestamped queries, audio transcription/analysis, image understanding and document extraction.
+- Why useful: potential multimodal evidence-gathering support.
+- Limitation: primarily tool/workflow capability, not identification art. Keep it in the later tool-know-how track unless its reference materials contain teachable recognition principles.
+
+### F. Additional film-analysis teaching materials
+
+#### 35. Film Education — Thinking FILM
+
+- Resource: https://filmeducation.org/thinking-film/film/
+- Format: downloadable teaching package with film extracts, activities, worksheets and teacher notes.
+- Useful material: film language across mise-en-scène, sound, cinematography, editing and directing; includes critical and creative exercises and interviews with production personnel.
+- Why useful: combines real extracts with structured exercises and practitioner explanations.
+- Limitation: curriculum-oriented resource; check download and licensing/access conditions.
+
+#### 36. University of York — Ways of Reading a Film
+
+- Resource: https://www.york.ac.uk/english/about/writing-at-york/writing-resources/ways-of-reading-film/
+- PDF: https://www.york.ac.uk/media/english/documents/writingresources/Ways%20of%20Reading%20a%20Film.pdf
+- Format: open university writing resource / PDF.
+- Useful material: formal analysis as active decoding of sound, moving images, editing, camera angle, music, sets, effects and pacing; asks how formal elements communicate story, mood and filmmaker's vision.
+- Why useful: clear foundation for identifying formal elements as an interacting language.
+- Limitation: concise general guide; not specialist effect-by-effect training.
+
+#### 37. Film Education — Film Language / Into Film worksheet
+
+- Resource: https://www.tes.com/teaching-resource/film-language-for-film-and-media-studies-11000549
+- Format: worksheet/activity with PDF preview and linked film extracts/presentation.
+- Useful material: textual analysis of camera, mise-en-scène, editing and sound using specific film examples.
+- Why useful: practical exercises tied to actual clips and stills.
+- Limitation: classroom resource; use the linked Into Film source and check reuse terms.
+
+#### 38. National Open University of Nigeria — Film Analysis and Criticism
+
+- Resource: https://nou.edu.ng/coursewarecontent/FMC312_Film%20Analysis%20and%20Criticism_Course%20Material_Ogunyombo.pdf
+- Format: courseware PDF.
+- Useful material: cinematography, camera placement/movement, focus/depth, speech, sound effects, score, sound classification and editing techniques.
+- Why useful: a structured course unit with learning outcomes, explanations and self-assessment.
+- Limitation: general film analysis; specialist motion-graphics/VFX identification requires additional resources.
+
+#### 39. WJEC — Teaching the Core Study Areas: Key Elements of Film Form
+
+- Resource: https://www.wjec.co.uk/media/lenn1wjx/gcse-film-studies-teachers-guidance-18-01-23.pdf
+- Format: teacher-guidance PDF.
+- Useful material: still-image analysis, shot-by-shot breakdowns, screening sheets, sequence analysis, single-element analysis and sound analysis.
+- Why useful: explicitly provides a progression from stills to shots to sequences and recommends isolating one element for focused observation.
+- Limitation: teaching guidance rather than a complete textbook.
+
+#### 40. BFI — Education Essentials
+
+- Resource: https://www.bfi.org.uk/resources-events-teachers/resources-teachers/bfi-education-essentials
+- Format: free teaching packs, downloadable PDFs, worksheets and linked film clips.
+- Useful material: structured film and media studies exercises built around clips and study packs.
+- Why useful: combines guided observation with actual moving-image examples.
+- Limitation: catalogue of resources; individual packs need to be selected and evaluated for relevance.
+
+#### 41. ADLAB — Film Techniques / Film Language
+
+- Resource: https://www.adlabproject.eu/Docs/adlab%20book/index.html
+- Format: open online educational reference.
+- Useful material: explains film language through mise-en-scène, cinematography and editing, including graphic, rhythmic, spatial and temporal relationships between shots.
+- Why useful: supports systematic analysis of how multiple film techniques combine to communicate with audiences.
+- Limitation: developed in an audio-description context; adapt its material carefully for full motion-graphics and sound analysis.
+
+#### 42. Manitoba Education — Cinema as a Witness to Modern History
+
+- Resource: https://www.edu.gov.mb.ca/k12/cur/socstud/cinema_gr12/full_doc.pdf
+- Format: educational PDF.
+- Useful material: film language, visual and audio dimensions, camera shots, angles, movement, transitions, editing, composition, lighting, colour and sound.
+- Why useful: broad structured teaching material for learning the language of cinema.
+- Limitation: broad curriculum treatment; not specialist recognition training.
+
+### G. Additional specialist research and books
+
+#### 43. Pressnitzer, Suied & Shamma — Auditory Scene Analysis: The Sweet Music of Ambiguity
+
+- Paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC3237025/
+- Format: open-access peer-reviewed review paper.
+- Useful material: how listeners organise complex acoustic mixtures into coherent auditory objects and streams; examples include a single talker in noise and a melody within an orchestra.
+- Why useful: directly relevant to distinguishing concurrent sound sources and understanding perceptual ambiguity.
+- Limitation: perceptual-science paper, not a film-sound production guide.
+
+#### 44. Hake et al. — Development of an Adaptive Test of Musical Scene Analysis Abilities
+
+- Paper: https://link.springer.com/article/10.3758/s13428-023-02279-y
+- Format: research paper.
+- Useful material: an adaptive listening test for detecting a target instrument inside popular-music mixtures.
+- Why useful: suggests a measurable practice model for training and evaluating source recognition in dense music.
+- Limitation: instrument detection in musical mixtures is narrower than identifying all soundtrack layers.
+
+#### 45. Motion Graphic Design: Applied History and Aesthetics — Jon Krasner
+
+- Publisher: https://www.routledge.com/
+- Format: specialist textbook; publisher access/purchase conditions apply.
+- Useful material: motion graphics history, motion literacy, kinetic images and typography, pictorial/sequential composition, animation processes, compositing and sequencing.
+- Why useful: an important specialist source for the visual language and structure of motion graphics.
+- Limitation: includes design and production teaching; extract critical/analytical material separately from creation instructions.
+
+#### 46. Ways of Reading a Film — University of York PDF
+
+- PDF: https://www.york.ac.uk/media/english/documents/writingresources/Ways%20of%20Reading%20a%20Film.pdf
+- Note: same resource as item 36, included here as a direct PDF access point; do not count it as a separate source.
+
+### H. Skills that appeared in search but are production-only (not adopted as identification-art sources)
+
+- motion-effects — https://www.skills.sh/charlie947/motion-graphics-skills/motion-effects
+- motion-broll — https://www.skills.sh/barty-bart/motion-graphics/motion-broll
+- sfx-picker — https://www.skills.sh/immamdouhaboammar/motion-graphics-skills/sfx-picker
+- cutagent-fusion-motion-graphics — https://www.skills.sh/jindratilk/cutagent-sdk/cutagent-fusion-motion-graphics
+- motion-director — https://www.skills.sh/frankxai/awesome-motion-design-agent-skills/motion-director
+- effectcraft-motion — https://www.skills.sh/dnviti/artcraft-skills/effectcraft-motion
+- motion-graphics-video — https://www.skills.sh/ericmjl/skills/motion-graphics-video
+
+These teach making, selecting, choreographing or implementing motion/audio. They are recorded to prevent accidental classification as recognition lessons. They may be useful later for the separate production-art track.
+
+## Updated assessment after the follow-up pass
+
+The strongest newly found skill candidates are:
+1. AlterLab film-analysis companion — broad formal, temporal and audiovisual analysis.
+2. OpenChatCut storyboard-shot-breakdown — shot-level reasoning about composition, lens, movement and cuts.
+3. CutAgent edit-style-learning — evidence-backed inference of editorial grammar.
+4. Video Expert Analyzer — structured audiovisual analysis based on editing criteria.
+5. Gooseworks pacing-rhythm review — narrow rhythm diagnostics.
+
+The strongest newly found teaching/research materials are:
+1. Film Education Thinking FILM — extracts, worksheets and teacher notes.
+2. University of York Ways of Reading a Film — formal-analysis method.
+3. WJEC film-form teaching guide — still-to-shot-to-sequence analysis.
+4. NOU Film Analysis and Criticism — courseware with cinematography, sound and editing units.
+5. MIT / auditory-scene-analysis research — overlapping sound-stream recognition.
+6. Krasner's Motion Graphic Design — specialist motion-graphics language and sequential composition.
+
+**Status remains: research collection in progress.** This is a larger source library, not a claim that every resource has been downloaded, read in full, or converted into lessons. The next step is source-by-source inspection and extraction, prioritising motion-graphics/VFX recognition and complex music/soundtrack identification.
