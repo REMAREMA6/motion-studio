@@ -531,3 +531,42 @@ The strongest newly found teaching/research materials are:
 - Iowa State Principles of Motion (43-minute video, CC BY-NC-SA 4.0): https://youtu.be/0aO3yrhjcIU
 - ADLAB Pictures painted in Words open online guideline: https://www.adlabproject.eu/Docs/adlab%20book/index.html
 - Film Education Thinking FILM package (1.3 GB; not archived automatically due to size and separate media rights): https://db.orangedox.com/FgFu1yh9N29gJrt9sX/TF_Language_download_1300mb.zip
+
+
+## Additional Stage 2 learning materials — visual literacy and audiovisual close reading
+
+These sources broaden the practical recognition curriculum beyond the sound track. They are selected for teaching observation, interpretation, movement, visual composition, sequence construction, and the interaction of image and sound. They are references for extracting identification lessons, not production tutorials.
+
+### 1. Duke Writing and Communication Center — Writing About Film (PDF)
+- Direct material: https://wrp.duke.edu/sites/wrp.duke.edu/files/documents/film.original%20%5BUpdated%20Oct%2026%5D.pdf
+- What it teaches: active viewing and visual literacy; close observation of image, movement and sound; how framing, camera movement, editing, optical effects and sound guide audience response.
+- Stage 2 use: build exercises that move from neutral observation to supported interpretation, and require repeated viewing rather than plot-only summaries.
+- Limitation: introductory analytical guide, not a specialist motion-graphics/VFX atlas.
+
+### 2. BFI / Screen Scotland — Moving Image in the Classroom (PDF)
+- Direct material: https://www.screen.scot/binaries/content/assets/screen-scot/film-education/frameworks-and-guides/bfi-education-moving-image-in-the-classroom-1.pdf
+- What it teaches: freeze-frame observation, shot order, image/sound separation, and comparison of how changing or removing shots, music, effects, voices or silence changes interpretation.
+- Stage 2 use: construct paired-viewing exercises for shot composition, sequence order, image-blind listening, and audiovisual counterfactual comparison.
+- Limitation: teaching framework; specialist motion-graphics and compositing recognition need more focused sources.
+
+### 3. University of Michigan Sweetland Center — Supporting Multimodal Literacy (PDF)
+- Direct material: https://prod.lsa.umich.edu/content/dam/sweetland-assets/sweetland-documents/teachingresources/SupportingMultimodalLiteracy/SupportingMultimodalLiteracy.pdf
+- What it teaches: analysing moving-image works across narrative, cinematic, dramatic and ideological dimensions, including image, movement and sound; modelling evidence-based arguments rather than relying on plot description.
+- Stage 2 use: strengthen the story-first analysis lessons and teach how formal choices affect narrative, character, metaphor and audience understanding.
+- Limitation: broader multimodal-literacy teaching resource, not a technical effect-recognition catalogue.
+
+### 4. Iowa State — Principles of Motion OER
+- Resource page: https://www.oer.iastate.edu/project/developing-oer-videos-3d-motion-graphics-principles-motion
+- What it teaches: motion hierarchy, unity in motion and variety in motion, supported by more than 35 animated examples in a 43-minute open educational video.
+- Stage 2 use: develop recognition exercises for how multiple moving elements establish hierarchy, coherence and contrast over time.
+- Limitation: the video is hosted externally; the current automated retriever does not archive YouTube video streams. The resource page is retained for manual study.
+
+### Extraction priority
+1. Visual observation and composition: identify what is visible, where it sits, how it changes, and what the frame makes salient.
+2. Camera and subject movement: distinguish camera movement from movement within the frame and from graphic movement added in post.
+3. Editing and sequence construction: inspect the lead-in, event, aftermath and neighbouring shots; test how order and omission alter the reading.
+4. Motion graphics and animation: follow individual elements over time; separate what moves, how it moves, its spatial relation, and its role in the composition.
+5. Narrative and performance: connect framing, movement, editing, performance, design and sound to what the audience learns or feels, while separating evidence from interpretation.
+6. Integrated audiovisual reading: analyse image and sound independently first, then examine synchronisation, counterpoint, anticipation, emphasis and mismatch.
+
+These additions expand the source base. They do not by themselves complete Stage 2: each source still needs inspection and conversion into teachable recognition lessons with examples, near-misses, counterexamples and answer keys.
