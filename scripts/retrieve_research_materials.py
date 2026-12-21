@@ -34,7 +34,7 @@ def candidates():
     found = []
     for line in text.splitlines():
         # Audit every referenced source, including HTML landing pages.
-        for raw in re.findall(r"https?://[^\\s)]+", line):
+        for raw in re.findall(r"https?://[^\\s)<>]+", line):
             url = raw.rstrip(".,;")
             p = urlparse(url)
             parts = [part for part in p.path.split("/") if part]
@@ -93,3 +93,5 @@ if __name__ == "__main__":
     main()
 
 # Push-trigger verification: workflow execution is initiated by a commit to this script.
+
+# URL extraction fix: exclude Markdown angle brackets as well as whitespace and closing parentheses.
