@@ -91,3 +91,5 @@ def main():
         print("No direct downloadable materials were found.")
 if __name__ == "__main__":
     main()
+
+# Push-trigger verification: workflow execution is initiated by a commit to this script.
