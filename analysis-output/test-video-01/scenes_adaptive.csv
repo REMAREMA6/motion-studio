@@ -1,0 +1,14 @@
+scene_index,start_seconds,end_seconds,duration_seconds,detector
+1,0.0,0.65,0.65,adaptive
+2,0.65,1.05,0.4,adaptive
+3,1.05,3.4,2.35,adaptive
+4,3.4,6.5,3.1,adaptive
+5,6.5,6.75,0.25,adaptive
+6,6.75,7.033333,0.283333,adaptive
+7,7.033333,9.4,2.366667,adaptive
+8,9.4,12.5,3.1,adaptive
+9,12.5,14.3,1.8,adaptive
+10,14.3,15.75,1.45,adaptive
+11,15.75,17.15,1.4,adaptive
+12,17.15,18.5,1.35,adaptive
+13,18.5,21.866667,3.366667,adaptive
