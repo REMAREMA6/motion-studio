@@ -418,7 +418,7 @@ A lesson must include positive examples, near-misses, counterexamples, and ambig
 The initial research library identifies these relevant sources:
 - Pressnitzer, Suied & Shamma, **Auditory Scene Analysis: The Sweet Music of Ambiguity** — perceptual grouping and separation of concurrent acoustic streams: https://pmc.ncbi.nlm.nih.gov/articles/PMC3237025/
 - Hake et al., **Development of an Adaptive Test of Musical Scene Analysis Abilities** — listening tests for detecting target instruments in musical mixtures: https://link.springer.com/article/10.3758/s13428-023-02279-y
-- MIT OpenCourseWare, **Auditory Scene Analysis** — auditory scene analysis learning material: https://ocw.mit.edu/courses/9-35-sensation-and-perception-fall-201感/
+- MIT OpenCourseWare, **Auditory Scene Analysis** — auditory scene analysis learning material: https://ocw.mit.edu/courses/9-35-sensation-and-perception-fall-2011/
 - University of Oldenburg, **Musical Scene Analysis** — research and teaching on musical auditory scenes: https://www.uni-oldenburg.de/en/
 - WJEC, **Teaching the Core Study Areas: Key Elements of Film Form** — sequence and sound analysis teaching guidance: https://www.wjec.co.uk/media/lenn1wjx/gcse-film-studies-teachers-guidance-18-01-23.pdf
 - National Open University of Nigeria, **Film Analysis and Criticism** — courseware covering sound, speech, effects, score, and editing: https://nou.edu.ng/coursewarecontent/FMC312_Film%20Analysis%20and%20Criticism_Course%20Material_Ogunyombo.pdf
