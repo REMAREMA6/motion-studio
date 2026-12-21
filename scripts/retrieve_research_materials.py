@@ -33,18 +33,18 @@ def candidates():
     text = INDEX.read_text(encoding="utf-8")
     found = []
     for line in text.splitlines():
-        if not re.search(r"Resource:|PDF:|Paper:|Skill:|Publisher:", line, re.I):
-            continue
-        for raw in re.findall(r"https?://[^\s)]+", line):
+        # Audit every referenced source, including HTML landing pages.
+        for raw in re.findall(r"https?://[^\\s)]+", line):
             url = raw.rstrip(".,;")
             p = urlparse(url)
-            if p.netloc == "github.com" and "/blob/" in p.path:
-                url = "https://raw.githubusercontent.com/" + p.path.split("/blob/", 1)[0] + "/" + p.path.split("/blob/", 1)[1]
-            if p.netloc == "github.com" and "/raw/" in p.path:
-                url = "https://raw.githubusercontent.com/" + p.path.split("/raw/", 1)[0] + "/" + p.path.split("/raw/", 1)[1]
-            path = urlparse(url).path.lower()
-            if path.endswith(EXTS) or "raw.githubusercontent.com/" in url:
-                found.append((line.strip(), url))
+            parts = [part for part in p.path.split("/") if part]
+            if p.netloc == "github.com" and "blob" in parts:
+                i = parts.index("blob")
+                url = "https://raw.githubusercontent.com/" + "/".join(parts[:i] + parts[i+1:])
+            elif p.netloc == "github.com" and "raw" in parts:
+                i = parts.index("raw")
+                url = "https://raw.githubusercontent.com/" + "/".join(parts[:i] + parts[i+1:])
+            found.append((line.strip(), url))
     seen, unique = set(), []
     for label, url in found:
         if url not in seen:
