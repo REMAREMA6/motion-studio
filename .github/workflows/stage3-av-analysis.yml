@@ -41,6 +41,13 @@ jobs:
         run: |
           python scripts/analyze_av_elements.py --input videos/test-video-01.mp4 --output analysis-output/test-video-01
 
+      - name: Upload full evidence bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage3-test-video-01-evidence
+          path: analysis-output/test-video-01/
+          retention-days: 30
+
       - name: Commit machine-readable report and metrics
         shell: bash
         run: |
@@ -52,11 +59,6 @@ jobs:
             echo "No report changes to commit."
             exit 0
           }
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
-
-      - name: Upload full evidence bundle
-        uses: actions/upload-artifact@v4
-        with:
-          name: stage3-test-video-01-evidence
-          path: analysis-output/test-video-01/
-          retention-days: 30
