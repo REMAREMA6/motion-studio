@@ -1,0 +1,156 @@
+                                                                                                                  Combining images
+
+                                                                                                                  ¥ In many contexts, itÕs useful to make new images by
+                                                                                                                    combining elements of several images
+                                                                                                                  ¥ Trivial example: video crossfade
+                                Digital compositing                                                                  Ð smooth transition from one scene to another
+                                                                                                                     Ð for several frames we compute
+
+                                        CS417 Lecture 3
+                                                                                                                     Ð note: weights sum to 1.0
+                                                                                                                        ¥ no unexpected brightening or darkening
+                                                                                                                        ¥ no out-of-range results
+
+
+Cornell CS417 Spring 2003 ¥ Lecture 3                      © 2003 Steve Marschner ¥ 1    Cornell CS417 Spring 2003 ¥ Lecture 3                                       © 2003 Steve Marschner ¥ 2
+
+
+
+
+     Foreground and background                                                                                    Compositing example: film effects
+
+     ¥ In many cases just adding is not enough
+     ¥ Example: compositing in film production
+           Ð shoot foreground and background separately
+           Ð also include CG elements
+
+
+
+
+                                                                                                                                                                                             [Titanic ; DigitalDomain; vfxhq.com]
+
+
+
+
+Cornell CS417 Spring 2003 ¥ Lecture 3                      © 2003 Steve Marschner ¥ 3    Cornell CS417 Spring 2003 ¥ Lecture 3                                       © 2003 Steve Marschner ¥ 4
+
+
+
+
+     Foreground and background                                                                                    Foreground and background
+
+     ¥ In many cases just adding is not enough                                                                    ¥ How we compute new image varies with position
+     ¥ Example: compositing in film production
+           Ð shoot foreground and background separately                                                                                                            use background
+           Ð also include CG elements                                                                              use foreground
+
+
+                                                                                        [Chuang et al. / Corel]
+           Ð this kind of thing has been done in analog for decades
+           Ð how should we do it digitally?
+
+
+
+                                                                                                                  ¥ Therefore, need to store some kind of tag to say what
+                                                                                                                    parts of the image are of interest
+
+Cornell CS417 Spring 2003 ¥ Lecture 3                      © 2003 Steve Marschner ¥ 5    Cornell CS417 Spring 2003 ¥ Lecture 3                                       © 2003 Steve Marschner ¥ 6
+
+
+
+
+                                                                                                                                                                                                                                    1
+                          Binary image mask                                                                                          Partial pixel coverage
+
+                          ¥ First idea: store one bit per pixel                                                                      ¥ The problem: pixels near boundary are not strictly
+                             Ð answers question Òis this pixel part of the foreground?Ó                                                foreground or background
+                                                                                                                                                                                               overlap
+
+
+
+
+[Chuang et al. / Corel]
+
+
+
+
+                             Ð does not work well near edges                                                                            Ð how to represent this simply?
+
+
+Cornell CS417 Spring 2003 ¥ Lecture 3                                         © 2003 Steve Marschner ¥ 7   Cornell CS417 Spring 2003 ¥ Lecture 3                                            © 2003 Steve Marschner ¥ 8
+
+
+
+
+                          Alpha compositing                                                                                          Independent coverage assumption
+
+                          ¥ Formalized in 1984 by Porter & Duff                                                                      ¥ Simplifying assumption: covered areas are independent
+                             Ð used in essentially identical form since                                                                 Ð that is, uncorrelated in the statistical sense
+                          ¥ Store fraction of pixel covered, called a
+
+
+                                                                                                                                                                                                                    [Porter & Duff 84]
+                           A covers
+                             area a
+                                                  B shows
+                                                  through
+                                                  area (1 - a)
+
+                             Ð nice clean implementation: 8 more bits makes 32
+                             Ð obviously works for image over solid background
+                             Ð what about image over image over imageÉ ?
+
+Cornell CS417 Spring 2003 ¥ Lecture 3                                         © 2003 Steve Marschner ¥ 9   Cornell CS417 Spring 2003 ¥ Lecture 3                                           © 2003 Steve Marschner ¥ 10
+
+
+
+
+                          Independent coverage assumption                                                                            Alpha compositingÑexample
+
+                          ¥ Holds in most but not all cases
+
+
+
+
+                                                                                                           [Chuang et al. / Corel]
+                                      this              not this            or this
+
+                          ¥ This will cause artifacts
+                             Ð but weÕll carry on anyway because it is simple and usually
+                               worksÉ
+
+
+Cornell CS417 Spring 2003 ¥ Lecture 3                                        © 2003 Steve Marschner ¥ 11   Cornell CS417 Spring 2003 ¥ Lecture 3                                           © 2003 Steve Marschner ¥ 12
+
+
+
+
+                                                                                                                                                                                                                                         2
+                          Alpha compositingÑfailures                                                Other compositing operations
+
+                                                                                                    ¥ Generalized form of
+                                                                                                      compositing equation:
+
+[Cornell PCG]
+
+
+
+
+[Chuang et al. / Corel]
+                                                                                                      A or 0                               A or B or 0
+                                                                                                                           A
+
+                                                                                                             0                         B   B or 0
+
+
+                                                                                                                                                                                  [Porter & Duff 84]
+                             positive correlation:
+                            too much foreground      negative correlation:                        1 x 2 x 3 x 2 = 12 reasonable choices
+                                                     too little foreground
+Cornell CS417 Spring 2003 ¥ Lecture 3                            © 2003 Steve Marschner ¥ 13   Cornell CS417 Spring 2003 ¥ Lecture 3                     © 2003 Steve Marschner ¥ 14
+
+
+
+
+                                                                                                                                                                                                       3
+
