@@ -252,7 +252,7 @@ For each reference video:
 
 The final report must explain the story and how the audiovisual construction communicates it. It must not stop at a list of detected elements.
 
-## 8. Source base and current limitations
+## 8. Practice workbook\n\nA first set of invented recognition scenarios, answer guides and a marking rubric is in [Stage 2 Recognition Practice Workbook](./STAGE_2_RECOGNITION_PRACTICE_WORKBOOK.md). These exercises teach the reasoning pattern; they are not substitutes for real reference clips. Each must later be paired with timestamped examples and validated against actual footage.\n\n## 9. Source base and current limitations
 
 This curriculum is grounded in the Stage 2 research library, including:
 - BFI and classroom film-analysis materials for close observation, shot/sequence comparison and image/sound relationships;
