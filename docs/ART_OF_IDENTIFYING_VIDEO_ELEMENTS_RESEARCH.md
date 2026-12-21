@@ -570,3 +570,26 @@ These sources broaden the practical recognition curriculum beyond the sound trac
 6. Integrated audiovisual reading: analyse image and sound independently first, then examine synchronisation, counterpoint, anticipation, emphasis and mismatch.
 
 These additions expand the source base. They do not by themselves complete Stage 2: each source still needs inspection and conversion into teachable recognition lessons with examples, near-misses, counterexamples and answer keys.
+
+
+## Further source leads — narrative ordering and compositing evidence
+
+### 1. University of Toronto Writing Advice — Film Analysis (PDF)
+- Direct material: https://advice.writing.utoronto.ca/wp-content/uploads/sites/2/film-analysis-u-of-t.pdf
+- Useful material: asks the analyst to examine event order, linear/nonlinear narration, point of view, restricted/unrestricted information, and how style and narrative work together.
+- Stage 2 use: strengthen the separation between presentation order, inferred story chronology, audience knowledge and stylistic evidence.
+- Limitation: a concise analysis guide rather than a shot-recognition atlas.
+
+### 2. Cornell University — Digital Compositing (lecture PDF)
+- Direct material: https://www.cs.cornell.edu/courses/cs417/2003sp/Lectures/Lecture3/03compositing.pdf
+- Useful material: explains image combination, crossfades, foreground/background separation and the basic logic of combining separately created image elements.
+- Stage 2 use: support the learner's understanding of why a finished frame can contain multiple image sources, and why edges, movement, lighting and depth relationships should be inspected together.
+- Limitation: a computer-graphics lecture, not a practical guide to spotting every kind of finished-film composite.
+
+### 3. National Taiwan University — Digital Visual Effects course
+- Course index: https://www.csie.ntu.edu.tw/~cyy/courses/vfx/25spring/lectures/
+- Useful material: a structured sequence of lessons on cameras, HDR imaging, tone mapping, image morphing, feature matching, image stitching, motion estimation, camera calibration, structure from motion, matting and compositing, image-based modelling and lighting.
+- Stage 2 use: identify the visual phenomena and production concepts that learners need to distinguish when examining camera changes, image alignment, motion, morphs and composites.
+- Limitation: primarily a technical VFX course. Use it to understand the phenomena and their visual consequences, not to replace observation-based recognition training.
+
+These sources broaden the current gaps in narrative ordering, camera/VFX literacy and composite-image reasoning. They remain leads until their downloadable materials are retrieved, inspected and converted into practical lessons.
