@@ -1,0 +1,42 @@
+name: Retrieve research materials into Git LFS
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-material-retrieval-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out selected branch with LFS
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          fetch-depth: 0
+
+      - name: Install Git LFS
+        run: |
+          git lfs install
+          git lfs track "*.pdf" "*.zip" "*.docx" "*.pptx" "*.xlsx" "*.epub" "*.rtf"
+          git add .gitattributes
+
+      - name: Retrieve directly downloadable materials
+        run: python3 scripts/retrieve_research_materials.py
+
+      - name: Commit downloaded files and retrieval report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research-materials
+          if git diff --cached --quiet; then
+            echo "No new material or report changes to commit."
+            exit 0
+          fi
+          git commit -m "Archive retrievable identification-art research materials"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
