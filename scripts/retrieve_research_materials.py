@@ -34,7 +34,7 @@ def candidates():
     found = []
     for line in text.splitlines():
         # Audit every referenced source, including HTML landing pages.
-        for raw in re.findall(r"https?://[^\\s)<>]+", line):
+        for raw in re.findall(r"https?://[^\s)<>]+", line):
             url = raw.rstrip(".,;")
             p = urlparse(url)
             parts = [part for part in p.path.split("/") if part]
