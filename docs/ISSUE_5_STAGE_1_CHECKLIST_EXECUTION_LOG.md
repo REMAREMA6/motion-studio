@@ -106,3 +106,14 @@ All **38/38 Category D names** were reviewed. Outcome counts:
 - not assessable from this clip: 3
 - not observed after adequate inspection: 14
 See [Category D item-by-item audit](./ISSUE_5_CATEGORY_D_COMPOSITION_LIGHTING_COLOUR_AUDIT.md). **Cumulative progress: 243/390 names reviewed (62.3%).** Categories E–F remain.
+
+## Execution pass 5 — Category E completed
+
+All **112/112 Category E names** were reviewed. Outcome counts:
+- not assessable from this clip: 90
+- unresolved: 11
+- observed and supported: 8
+- not observed after adequate inspection: 3
+Perceptual audio playback failed, so source identity, dialogue/music/FX character and musical structure remain not assessable rather than absent. Objective 1-second RMS and stereo measurements were recorded with their limits; they do not identify sound sources or prove beat synchronisation.
+
+See [Category E item-by-item audit](./ISSUE_5_CATEGORY_E_SOUND_MUSIC_RHYTHM_AUDIT.md). **Cumulative progress: 355/390 names reviewed (91.0%).** Category F remains.
