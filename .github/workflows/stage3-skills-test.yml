@@ -14,8 +14,9 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg tesseract-ocr
-          pip install -q numpy opencv-python-headless librosa soundfile
+          sudo apt-get install -y -qq ffmpeg tesseract-ocr python3-venv
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install -q numpy opencv-python-headless librosa soundfile
       - name: Run the tests three times
         continue-on-error: true
         run: |
@@ -23,7 +24,7 @@ jobs:
           : > tests/stage3-run-log.txt
           for i in 1 2 3; do
             echo "=== run $i ===" >> tests/stage3-run-log.txt
-            python3 tests/test_stage3.py >> tests/stage3-run-log.txt 2>&1
+            /tmp/venv/bin/python tests/test_stage3.py >> tests/stage3-run-log.txt 2>&1
             echo "exit code $?" >> tests/stage3-run-log.txt
           done
           cat tests/stage3-run-log.txt
