@@ -86,3 +86,14 @@ All **61/61 Category B names** were inspected and assigned explicit outcomes. Ou
 Evidence includes targeted boundary strips, with held frames at 2.400–3.288s and 20.500–21.513s, a straight-cut candidate at 3.288–3.583s, and terminal dimming at 21.513–21.850s. Continuous playback and perceptual audio listening remained unavailable, so audio bridges/J-L cuts/beat-sync and other motion-dependent details were not falsely marked absent.
 
 See [Category B item-by-item audit](./ISSUE_5_CATEGORY_B_EDITING_TEMPORAL_AUDIT.md). **Cumulative Stage 1 progress: 114/390 names reviewed (29.2%).** Categories C–F remain.
+
+## Execution pass 3 — Category C completed
+
+All **91/91 Category C names** were reviewed. Outcome counts:
+- unresolved: 10
+- not observed after adequate inspection: 49
+- not assessable from this clip: 21
+- observed and supported: 11
+The LOVE graphic is baked into the single video track. Its visible typography, type-on progression, compositing, glow, blur, motion blur, opacity fade, staging and spacing were assessed. Production methods such as masks/mattes, stroke paths, blend modes and exact keyframe behaviour were not claimed from the flattened output. Continuous playback remained unavailable.
+
+See [Category C item-by-item audit](./ISSUE_5_CATEGORY_C_MOTION_GRAPHICS_VFX_AUDIT.md). **Cumulative progress: 205/390 names reviewed (52.6%).** Categories D–F remain.
