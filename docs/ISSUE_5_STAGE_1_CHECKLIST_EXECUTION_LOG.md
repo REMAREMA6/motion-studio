@@ -55,3 +55,22 @@ That inspection also described a recurring per-letter “LOVE” graphic, a poss
 - Checklist status: **in progress; not complete**.
 
 The next recorded work must contain actual item-level observations, not another generic statement of intent.
+
+
+## Execution pass 1 — Category A completed
+
+**Evidence source:** Descript project `Motion Studio — Issue 5 Test Video 01 Analysis`, composition `Test Video 01` (21.8667s). Agent Underlord inspected the composition structure and sampled 18 frames: 10 uniform screenshots from 0.000s–21.850s and 8 media inspections from 0.5s–21.5s.
+
+**Important limitation:** continuous playback could not be rendered (`take_clip` returned `Forbidden`). Motion-dependent operations therefore remain unresolved or not assessable. This pass did not claim audio observations.
+
+| Category A outcome | Count |
+|---|---:|
+| Observed and supported | 21 |
+| Not observed after adequate inspection | 12 |
+| Unresolved | 6 |
+| Not assessable from this clip | 14 |
+| **Total reviewed** | **53/53** |
+
+The 53 Category A checklist rows now have explicit outcomes and link to [the full item-by-item audit](./ISSUE_5_CATEGORY_A_CAMERA_FRAMING_AUDIT.md). The audit includes timestamps, visible evidence, observation method, recognition cues, alternatives, confidence and qualified function where applicable.
+
+**Overall Stage 1 progress: 53/390 names reviewed (13.6%).** Categories B–F remain unreviewed in this execution pass. A checked box means the item was assessed and assigned an outcome; it does not mean the technique was detected. Issues #4 and #5 remain open.
