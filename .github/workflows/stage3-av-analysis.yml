@@ -37,6 +37,24 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install "numpy<2" "opencv-python-headless==4.11.0.86" "scenedetect[opencv]>=0.6.4" "librosa>=0.10.2,<0.12" soundfile pytesseract
 
+      - name: Install and execute the community video-frames skill
+        run: |
+          set -euo pipefail
+          npx --yes skills add https://github.com/mugnimaestra/video-frames-skill --skill video-frames -a codex -y
+          SKILL_SCRIPT=".agents/skills/video-frames/scripts/extract_frames.py"
+          test -f "$SKILL_SCRIPT"
+          python3 "$SKILL_SCRIPT" videos/test-video-01.mp4 --max-frames 30 --preset detailed --target-model openai --timestamps --output-dir analysis-output/test-video-01/video-frames-skill/max-frames > analysis-output/test-video-01/video-frames-skill/max-frames.json
+          python3 "$SKILL_SCRIPT" videos/test-video-01.mp4 --scene-threshold 0.3 --min-scene-interval 0.5 --preset detailed --timestamps --output-dir analysis-output/test-video-01/video-frames-skill/scene-detection > analysis-output/test-video-01/video-frames-skill/scene-detection.json
+          python3 - <<'PY'
+          import json, pathlib
+          root=pathlib.Path('analysis-output/test-video-01/video-frames-skill')
+          for name in ('max-frames','scene-detection'):
+              data=json.loads((root/f'{name}.json').read_text())
+              assert data.get('summary',{}).get('frames_extracted',0)>0, f'{name}: no frames extracted'
+              assert len(data.get('frames',[]))==data['summary']['frames_extracted'], f'{name}: frame count mismatch'
+              print(name, json.dumps(data['summary'], sort_keys=True))
+          PY
+
       - name: Run evidence-first analysis on Issue 5 video
         run: |
           python scripts/analyze_av_elements.py --input videos/test-video-01.mp4 --output analysis-output/test-video-01
