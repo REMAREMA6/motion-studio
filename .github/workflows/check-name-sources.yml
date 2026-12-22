@@ -1,0 +1,26 @@
+name: Check name index against sources
+on:
+  workflow_dispatch:
+  push:
+    branches: [name-index-third-pass]
+    paths:
+      - scripts/check_name_sources.py
+      - .github/workflows/check-name-sources.yml
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils && pip install requests
+      - run: python3 scripts/check_name_sources.py
+      - name: Commit results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add research-materials/name-sources docs/NAME_INDEX_THIRD_PASS_SOURCE_CHECK_ACTIONS.md
+          git commit -m "Add name source check results (Actions run)" || echo "nothing to commit"
+          git push

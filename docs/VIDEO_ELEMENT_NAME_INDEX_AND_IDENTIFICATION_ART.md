@@ -350,3 +350,53 @@ These axes are not all mutually exclusive and not every event needs every axis. 
 The name aspect now has a stronger starting reference base: the Cinema Language Atlas, OmniEdit editing catalogue, Motion Prompt's 216-name moving-example library, an animation reverse-lookup skill, a motion-graphics type catalogue, a 330-term computer-graphics glossary, a filmmaking knowledge map, and specialist animation/sound/motion-design glossaries.
 
 **Status: PARTIAL — useful and expandable, not exhaustive.** The next additions can be made whenever analysis of a new reference video reveals an unnamed or ambiguous phenomenon. We should add terms with their aliases and source links, rather than attempting to declare the index finished.
+
+<!-- THIRD-PASS-START -->
+
+---
+
+## Third-pass additions (2026-12-22): 614 new names
+
+These names are now part of the Stage 1 index. With them it holds about 1,005 distinct names (about 390 in sections A to F plus these 614). Names already listed above were removed before adding.
+
+**Source status:** each name was checked against about 75 downloaded glossary and reference pages and the film-school texts stored in this repository. 283 were found as an exact phrase in at least one page and 331 were not. Single common words can match by accident, so 283 is an upper bound, and "not found" means not on these pages. The split for every name is in [VIDEO_ELEMENT_NAME_INDEX_THIRD_PASS_STATUS.md](./VIDEO_ELEMENT_NAME_INDEX_THIRD_PASS_STATUS.md). Every name, found or not, has a definition and recognition entry in Stage 2 (`docs/stage2/`).
+
+### G. Camera, framing and aspect additions (122)
+
+Continues section A (camera).
+
+medium long shot, cowboy shot, medium wide shot, big close-up, choker shot, group shot, three-shot, clean single, dirty single, over-the-hip shot, reaction shot, reverse angle, plan-sequence, aerial shot, helicopter shot, overhead shot, top-down shot, god's-eye view, canted frame, hero shot, eye-level shot, shoulder-level shot, hip-level shot, knee-level shot, ground-level shot, through-the-window shot, keyhole shot, silhouette framing, multi-screen, picture-in-picture, triptych, letterbox, pillarbox, windowbox, aspect ratio, 16:9, 9:16 vertical, 1:1 square, 4:5, 2.39:1, 4:3, safe area, title-safe area, action-safe area, dolly out, dolly zoom, vertigo effect, truck, crab move, arc shot, jib shot, crane down, lateral tracking shot, follow shot, lead shot, trailing shot, pull-back, zoom out, snap zoom, slow zoom, creeping zoom, whip zoom, whip tilt, swish pan, flash pan, reveal pan, tilt up, tilt down, camera roll, barrel roll, shaky cam, drone fly-through, FPV shot, slider move, parallax slide, 360-degree rotation, bullet time, camera shake, digital zoom, punch-in, crop-in, digital reframing, Ken Burns effect, pan-and-scan, simulated camera move, virtual camera, wide-angle lens, telephoto lens, fisheye lens, anamorphic lens, macro lens, tilt-shift lens, long lens, prime lens, zoom lens, focal length, aperture, f-stop, deep focus, soft focus, pull focus, follow focus, focus stack, defocus, anamorphic flare, vignetting, barrel distortion, pincushion distortion, lens breathing, swirl bokeh, rolling shutter, shutter angle, shutter speed, ISO, sensor noise, exposure, overexposure, underexposure, blown highlights, crushed blacks, dynamic range, white balance
+
+### H. Editing and transition additions (120)
+
+Continues section B (editing).
+
+cut on action, cut on movement, cut on dialogue, reaction cut, invisible cut, hidden cut, seamless cut, whip-pan transition, swish transition, zoom transition, spin transition, slide transition, push transition, page peel, flip transition, cube transition, glitch transition, light leak transition, flash transition, flash frame, white flash, dip to black, dip to white, fade to white, fade from black, fade to black, film burn, luma fade, iris in, iris out, clock wipe, barn door wipe, radial wipe, split wipe, star wipe, object wipe, morph cut, smooth cut, form cut, shape cut, sound cut, concept cut, cheat cut, match dissolve, motion match, colour match, sound match, thematic match, pickup shot, Soviet montage, Kuleshov effect, intellectual montage, classical montage, associative montage, parallel montage, intercutting, split-screen montage, time-lapse montage, training montage, music-video montage, supercut, fast cutting, rapid cutting, flash cut, stutter edit, strobe cut, beat-synced cut, hit frame, impact frame, hold frame, extended hold, step printing, frame skipping, frame drop, boomerang, seamless loop, rewind effect, speed up, speed ramp up, speed ramp down, slow-fast-slow, time remapping, variable speed, ramping, freeze-and-hold, still-frame insertion, photo montage, assembly cut, rough cut, fine cut, picture lock, ripple edit, roll edit, slip edit, slide edit, three-point edit, four-point edit, overwrite edit, lift edit, extract edit, insert edit, lap dissolve, B-roll, A-roll, cold open, teaser, title card, end card, bumper, stinger transition, buffer shot, ultra slow motion, high-speed capture, overcranking, undercranking, pixel motion interpolation, near-freeze, crawl-speed motion, time slice, time freeze
+
+### I. Motion graphics, typography and compositing additions (144)
+
+Continues section C (motion graphics).
+
+per-letter animation, letter-by-letter reveal, typewriter effect, word pop, pop-up, scale-in, overshoot pop, bounce-in, elastic animation, spring animation, drop-in, slide-in, wipe-in, fade-in text, blur-in, tracking-in, tracking-out, text tilt, rotated text, random rotation, jitter text, shake text, text glow, outer glow, drop shadow, stroke text, outline text, hand-drawn font, marker font, brush font, handwriting animation, write-on, text highlight, underline draw, strike-through animation, text box, caption, subtitle, karaoke captions, lyric captions, word-highlight captions, animated captions, end title, credits roll, crawl, ticker, decode effect, glitch text, flicker text, neon text, 3D text, extruded text, text on path, text behind subject, depth text, text occlusion, tracked text, text collage, stacked type, typographic poster, cut-out lettering, ransom-note typography, precomp, nested composition, chroma key, green screen, luma key, difference key, subject isolation, background removal, background replacement, double exposure, multiple exposure, screen blend, multiply blend, add blend, soft light blend, light leak, film burn overlay, dust and scratches, film grain overlay, VHS effect, CRT effect, scanlines, TV static, analog glitch, datamosh, RGB split, channel shift, ghosting, duplicate layers, mirror effect, tile effect, zoom blur, radial blur, directional blur, gaussian blur, lens blur, motion trails, screen shake, flash, strobe, colour flash, invert, solarize, duotone, tritone, threshold, halftone, mosaic, scale animation, zoom punch, zoom pulse, bounce on beat, shake on beat, flash on beat, scale on beat, glow pulse, wobble, slow drift, idle motion, easing in, easing out, ease-in-out, linear motion, hold keyframe, bezier easing, anticipation pop, ripple, shockwave, speed lines, sunburst, radial rays, confetti, sparkle, shine sweep, glint, lens streak, spotlight, reveal wipe, shutter reveal, split reveal, curtain reveal, iris reveal
+
+### J. Image treatment, grade and reframing additions (47)
+
+Continues section D (image).
+
+colour grade, LUT, colour correction, primary correction, secondary correction, saturation, S-curve, lift/gamma/gain, midtones, highlights, black point, white point, tint, teal and orange, bleach bypass, cross processing, sepia, monochrome, black and white, high contrast, faded look, matte look, sharpen, unsharp mask, clarity, denoise, upscale, super-resolution, stabilisation, warp stabiliser, crop and reframe, auto reframe, scale-to-fill, blurred background fill, mirrored fill, black bars, mixed frame rates, mixed resolutions, mixed aspect ratios, resolution mismatch, compression artefacts, banding, interlacing artefacts, watermark, broadcast graphics, scoreboard graphic, channel logo
+
+### K. Sound, music and mixing additions (140)
+
+Continues section E (sound).
+
+whoosh, hit, sub drop, braam, stinger, swell, reverse cymbal, reverse reverb, cymbal crash, snare roll, drum fill, build-up, tape stop, record scratch, vinyl crackle, glitch sound, stutter, white-noise sweep, click, pop, ding, shutter sound, crowd roar, stadium ambience, chant, cheering, applause, whistle, commentary, play-by-play, broadcast audio, vocal, lead vocal, backing vocals, ad-lib, call and response, refrain, melisma, vibrato, a cappella, vocal chop, vocal sample, pitch-shifted vocal, slowed and reverb, sped-up version, nightcore, instrumental, piano, organ, strings, pads, bass, sub-bass, drums, kick, snare, hi-hat, claps, percussion, 808, arpeggio, chord progression, key change, modulation, minor key, major key, tempo change, accelerando, ritardando, rubato, fermata, stop-time, cold ending, button ending, loop point, edit point, gain, level, LUFS, peak level, limiter, de-esser, noise reduction, noise gate, low-pass filter, high-pass filter, band-pass filter, notch filter, shelf EQ, mid/side, mono, spatialisation, binaural, surround, reverb tail, plate reverb, hall reverb, room reverb, slapback, ping-pong delay, chorus effect, flanger, phaser, tremolo, bit-crush, vocoder, auto-tune, pitch correction, formant shift, synchresis, added value, diegetic sound, non-diegetic sound, trans-diegetic sound, on-screen sound, underscore, needle drop, temp music, mickey-mousing, parallel scoring, anempathetic sound, sound motif, leitmotif, sound perspective, audio hook, sound cue, hit point, spotting, cue sheet, lip sync, audio-led edit, picture-led edit, beat-matched edit, phrase-matched edit, lyric-matched edit, visual rhythm, sound-picture lock, music-driven pacing, silence under picture, audio dropout
+
+### L. Narrative, culture and format additions (41)
+
+Continues section F (narrative).
+
+setup, inciting moment, rising action, climax, denouement, epilogue, prologue, tension and release, catharsis, irony, dramatic irony, parody, satire, pastiche, quotation, callback, parallelism, bookend structure, frame story, nostalgia, homage, memorial, celebration, meme format, remix, reaction edit, fan edit, hype edit, highlight reel, mixtape edit, compilation, AMV, velocity edit, cinematic edit, speed edit, edit culture, short-form vertical video, looping short, trend audio, sound-led meme, template edit
+
+**Status: PARTIAL.** Not every possible audiovisual element has a name here, and new elements can still be added.
+
+<!-- THIRD-PASS-END -->
