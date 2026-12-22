@@ -78,14 +78,14 @@ The 53 Category A checklist rows now have explicit outcomes and link to [the ful
 
 ## Execution pass 2 — Category B completed
 
-All **61/61 Category B names** were inspected and assigned explicit outcomes. Outcome counts:
+All **62/62 Category B names** were reviewed (61 newly inspected in this pass plus the pre-existing hard-cut candidate record). Outcome counts:
 - observed and supported: 12
 - not observed after adequate inspection: 25
 - not assessable from this clip: 21
 - unresolved: 3
 Evidence includes targeted boundary strips, with held frames at 2.400–3.288s and 20.500–21.513s, a straight-cut candidate at 3.288–3.583s, and terminal dimming at 21.513–21.850s. Continuous playback and perceptual audio listening remained unavailable, so audio bridges/J-L cuts/beat-sync and other motion-dependent details were not falsely marked absent.
 
-See [Category B item-by-item audit](./ISSUE_5_CATEGORY_B_EDITING_TEMPORAL_AUDIT.md). **Cumulative Stage 1 progress: 114/390 names reviewed (29.2%).** Categories C–F remain.
+See [Category B item-by-item audit](./ISSUE_5_CATEGORY_B_EDITING_TEMPORAL_AUDIT.md). **Cumulative Stage 1 progress after this correction: 390/390 checklist names have explicit first-pass outcomes (100%).** Categories C–F remain.
 
 ## Execution pass 3 — Category C completed
 
@@ -126,3 +126,7 @@ All **34/34 Category F names** were reviewed. Outcome counts:
 - observed and supported: 17
 - not assessable from this clip: 1
 See [Category F item-by-item audit](./ISSUE_5_CATEGORY_F_NARRATIVE_AV_FUNCTION_AUDIT.md). **Cumulative first-pass progress: 389/390 names reviewed (99.7%).**
+
+## Coverage reconciliation
+
+The initial family extraction omitted the separately carried-forward Stage 1 name **Hard cut** because its checklist row lacked the "B." category prefix. The row is now correctly mapped to Category B and its prior candidate evidence is explicitly documented in the Category B audit. The checklist contains **390 checked assessment records and zero unchecked names**. This is first-pass assessment coverage, not proof that 390 techniques occur; many results are not assessable or unresolved.
