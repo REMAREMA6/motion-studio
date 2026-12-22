@@ -17,11 +17,19 @@ jobs:
           sudo apt-get install -y -qq ffmpeg tesseract-ocr
           pip install -q numpy opencv-python-headless librosa soundfile
       - name: Run the tests three times
+        continue-on-error: true
         run: |
-          for i in 1 2 3; do python3 tests/test_stage3.py || echo "run $i had failures"; cp tests/stage3-test-report.md /tmp/r$i.md; done
-          { echo "# Stage 3 test report (3 runs on GitHub Actions)"; for i in 1 2 3; do echo; echo "## Run $i"; tail -n +3 /tmp/r$i.md; done; } > tests/stage3-test-report.md
-          cat tests/stage3-test-report.md
-      - name: Save report
+          set +e
+          : > tests/stage3-run-log.txt
+          for i in 1 2 3; do
+            echo "=== run $i ===" >> tests/stage3-run-log.txt
+            python3 tests/test_stage3.py >> tests/stage3-run-log.txt 2>&1
+            echo "exit code $?" >> tests/stage3-run-log.txt
+          done
+          cat tests/stage3-run-log.txt
+      - name: Save log
+        if: always()
         run: |
+          rm -f tests/stage3-test-report.md
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tests/stage3-test-report.md; git commit -m "Stage 3 test report" || true; git push || true
+          git add tests/stage3-run-log.txt; git commit -m "Stage 3 test log" || true; git push || true
