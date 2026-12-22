@@ -316,3 +316,13 @@ The 21.8667s montage contains at least 8 distinct shots across different matches
 ## Limits and follow-up
 
 The targeted strips establish held frames at 2.400–3.288s and 20.500–21.513s, a clean straight-cut candidate at 3.288–3.583s, and terminal dimming at 21.513–21.850s. They do not provide continuous playback. Revisit motion-dependent and rhythm-dependent classifications when playback is available. Audio-related names remain not assessable, not absent.
+
+
+### 62. Hard cut — LIKELY CANDIDATE (prior evidence; not re-certified in this pass)
+
+- **Evidence**: The earlier Stage 3 run reported eight likely hard-cut boundaries, with agreement between PySceneDetect AdaptiveDetector and ContentDetector. The manual inspection comment lists approximate windows: 3.3–3.6s, 6.3–6.6s, 9.3–9.6s, 12.3–12.6s, 14.1–14.4s, 15.6–15.9s, 17.1–17.4s, and 18.3–18.6s.
+- **Method**: FFmpeg/FFprobe frame access, PySceneDetect candidate detectors, OpenCV frame comparison, and sampled-frame manual review (per the existing Stage 3 run/report).
+- **Stage 2 cue**: Abrupt replacement of one shot by another without a visible blended transition. Compare with flash, rapid motion, graphic change, and dissolve; inspect the complete boundary.
+- **Nearest alternative**: A generic straight cut is the same basic transition class; do not count “hard cut” and “straight cut” as two different edit events at the same boundary. A flash/rapid image change can trigger a detector and must be ruled out visually.
+- **Confidence**: Likely candidate only. The eight boundaries were not all inspected frame-by-frame at exact frame precision in the cited prior run. Keep as a candidate, not a fully confirmed list of edit points.
+- **Possible function**: Crisp separation between montage shots; sequence-level effect depends on context.
