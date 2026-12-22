@@ -1,0 +1,27 @@
+name: stage3-skills-test
+on:
+  workflow_dispatch:
+  push:
+    branches: [stage3-skills]
+    paths: ['skills/**', 'tests/**.py', '.github/workflows/stage3-skills-test.yml']
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg tesseract-ocr
+          pip install -q numpy opencv-python-headless librosa soundfile
+      - name: Run the tests three times
+        run: |
+          for i in 1 2 3; do python3 tests/test_stage3.py || echo "run $i had failures"; cp tests/stage3-test-report.md /tmp/r$i.md; done
+          { echo "# Stage 3 test report (3 runs on GitHub Actions)"; for i in 1 2 3; do echo; echo "## Run $i"; tail -n +3 /tmp/r$i.md; done; } > tests/stage3-test-report.md
+          cat tests/stage3-test-report.md
+      - name: Save report
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/stage3-test-report.md; git commit -m "Stage 3 test report" || true; git push || true
