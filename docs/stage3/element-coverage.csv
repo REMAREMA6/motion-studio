@@ -1,0 +1,1005 @@
+section,element,bucket,rule
+A,extreme wide/long shot,NONE,no skill found or built
+A,wide shot,NONE,no skill found or built
+A,full shot,NONE,no skill found or built
+A,medium shot,NONE,no skill found or built
+A,medium close-up,NONE,no skill found or built
+A,close-up,NONE,no skill found or built
+A,extreme close-up,NONE,no skill found or built
+A,insert shot,NONE,no skill found or built
+A,cut-in,NONE,no skill found or built
+A,cutaway,NONE,no skill found or built
+A,establishing shot,NONE,no skill found or built
+A,master shot,NONE,no skill found or built
+A,two-shot,NONE,no skill found or built
+A,over-the-shoulder,NONE,no skill found or built
+A,point-of-view (POV),NONE,no skill found or built
+A,bird's-eye view,NONE,no skill found or built
+A,worm's-eye view,NONE,no skill found or built
+A,high angle,NONE,no skill found or built
+A,low angle,NONE,no skill found or built
+A,Dutch angle,NONE,no skill found or built
+A,profile,NONE,no skill found or built
+A,frontal composition,NONE,no skill found or built
+A,pan,NONE,no skill found or built
+A,tilt,NONE,no skill found or built
+A,tracking/dolly,NONE,no skill found or built
+A,push-in,NONE,no skill found or built
+A,pull-out,NONE,no skill found or built
+A,crane/boom,NONE,no skill found or built
+A,handheld,NONE,no skill found or built
+A,Steadicam/gimbal movement,NONE,no skill found or built
+A,orbit,NONE,no skill found or built
+A,whip pan,NONE,no skill found or built
+A,crash zoom,NONE,no skill found or built
+A,rack focus,NONE,no skill found or built
+A,zoom,NONE,no skill found or built
+A,static/locked-off shot,NONE,no skill found or built
+A,one-er/oner,BUILT,shot length numbers
+A,shallow/deep depth of field,NONE,no skill found or built
+A,selective focus,NONE,no skill found or built
+A,split diopter,NONE,no skill found or built
+A,lens distortion,NONE,no skill found or built
+A,compression,NONE,no skill found or built
+A,bokeh,NONE,no skill found or built
+A,focus breathing,NONE,no skill found or built
+A,reframing,NONE,no skill found or built
+A,reveal,NONE,no skill found or built
+A,occlusion,NONE,no skill found or built
+A,foreground wipe,NONE,no skill found or built
+A,screen direction,NONE,no skill found or built
+A,headroom,NONE,no skill found or built
+A,lead room,NONE,no skill found or built
+A,negative space,NONE,no skill found or built
+A,depth staging,NONE,no skill found or built
+B,hard cut,BUILT,hard cut found by picture difference
+B,straight cut,BUILT,hard cut found by picture difference
+B,fade-in,BUILT,fade to or from black found by brightness
+B,fade-out,BUILT,fade to or from black found by brightness
+B,dissolve,NONE,no skill found or built
+B,cross-dissolve,NONE,no skill found or built
+B,wipe,NONE,no skill found or built
+B,dip to colour,PARTIAL,"fade or dip found, style needs a look"
+B,iris,NONE,no skill found or built
+B,J-cut,PARTIAL,level and onset measures; the role needs listening
+B,L-cut,PARTIAL,level and onset measures; the role needs listening
+B,combined J+L,NONE,no skill found or built
+B,sound bridge,PARTIAL,level and onset measures; the role needs listening
+B,music bridge,NONE,no skill found or built
+B,dialogue bridge,NONE,no skill found or built
+B,other-source bridge,NONE,no skill found or built
+B,match cut,NONE,no skill found or built
+B,graphic match,NONE,no skill found or built
+B,match-on-action,NONE,no skill found or built
+B,eyeline match,NONE,no skill found or built
+B,action match,NONE,no skill found or built
+B,screen-direction match,NONE,no skill found or built
+B,shot/reverse-shot,NONE,no skill found or built
+B,180-degree rule,NONE,no skill found or built
+B,30-degree rule,NONE,no skill found or built
+B,insert,NONE,no skill found or built
+B,jump cut,NONE,no skill found or built
+B,smash cut,NONE,no skill found or built
+B,contrast cut,NONE,no skill found or built
+B,collision montage,NONE,no skill found or built
+B,discontinuous editing,NONE,no skill found or built
+B,deliberate axis break,NONE,no skill found or built
+B,freeze frame,BUILT,freeze found by held-frame test
+B,slow motion,PARTIAL,slow or fast motion hint
+B,fast motion,PARTIAL,slow or fast motion hint
+B,speed ramp,PARTIAL,slow or fast motion hint
+B,time-lapse,PARTIAL,slow or fast motion hint
+B,hyperlapse,PARTIAL,slow or fast motion hint
+B,reverse motion,PARTIAL,slow or fast motion hint
+B,freeze,BUILT,freeze found by held-frame test
+B,frame hold,BUILT,freeze found by held-frame test
+B,optical-flow interpolation,NONE,no skill found or built
+B,echo/trails,NONE,no skill found or built
+B,time displacement,NONE,no skill found or built
+B,ellipsis,NONE,no skill found or built
+B,flashback,NONE,no skill found or built
+B,flash-forward,NONE,no skill found or built
+B,parallel editing,NONE,no skill found or built
+B,cross-cutting,NONE,no skill found or built
+B,repetition,NONE,no skill found or built
+B,loop,NONE,no skill found or built
+B,temporal compression/expansion,NONE,no skill found or built
+B,cutting on the beat,BUILT,cuts against sound onsets and beats
+B,cutting on action,NONE,no skill found or built
+B,rhythmic montage,PARTIAL,level and onset measures; the role needs listening
+B,metric/rhythmic/tonal/overtonal montage,PARTIAL,level and onset measures; the role needs listening
+B,acceleration,BUILT,shot length numbers
+B,deceleration,BUILT,shot length numbers
+B,pause,BUILT,silence found by level
+B,hold,BUILT,freeze found by held-frame test
+B,staccato cutting,BUILT,shot length numbers
+B,long take,BUILT,shot length numbers
+C,position/translation,NONE,no skill found or built
+C,scale,NONE,no skill found or built
+C,rotation,NONE,no skill found or built
+C,anchor/pivot,NONE,no skill found or built
+C,skew,NONE,no skill found or built
+C,perspective,NONE,no skill found or built
+C,2D/3D camera movement,NONE,no skill found or built
+C,mask reveal,NONE,no skill found or built
+C,matte reveal,NONE,no skill found or built
+C,track matte,NONE,no skill found or built
+C,luma matte,NONE,no skill found or built
+C,alpha matte,NONE,no skill found or built
+C,clipping,NONE,no skill found or built
+C,wipe-on,NONE,no skill found or built
+C,draw-on,NONE,no skill found or built
+C,stroke reveal,NONE,no skill found or built
+C,line reveal,NONE,no skill found or built
+C,shape reveal,NONE,no skill found or built
+C,kinetic typography,PARTIAL,text is read on screen; its motion style needs a look
+C,type-on,NONE,no skill found or built
+C,character/word/line animation,NONE,no skill found or built
+C,tracking animation,NONE,no skill found or built
+C,text morph,PARTIAL,text is read on screen; its motion style needs a look
+C,text displacement,PARTIAL,text is read on screen; its motion style needs a look
+C,text masking,PARTIAL,text is read on screen; its motion style needs a look
+C,title build,PARTIAL,text is read on screen; its motion style needs a look
+C,lower-third animation,PARTIAL,text is read on screen; its motion style needs a look
+C,shape morph,NONE,no skill found or built
+C,path animation,NONE,no skill found or built
+C,trim paths,NONE,no skill found or built
+C,stroke animation,NONE,no skill found or built
+C,shape repeater,NONE,no skill found or built
+C,booleans,NONE,no skill found or built
+C,procedural patterns,NONE,no skill found or built
+C,geometric transitions,NONE,no skill found or built
+C,keying,NONE,no skill found or built
+C,rotoscoping,NONE,no skill found or built
+C,matte painting,NONE,no skill found or built
+C,compositing,NONE,no skill found or built
+C,blending modes,NONE,no skill found or built
+C,opacity animation,NONE,no skill found or built
+C,light wrap,NONE,no skill found or built
+C,glow,NONE,no skill found or built
+C,bloom,NONE,no skill found or built
+C,lens flare,NONE,no skill found or built
+C,chromatic aberration,NONE,no skill found or built
+C,vignette,NONE,no skill found or built
+C,grain,NONE,no skill found or built
+C,halation,NONE,no skill found or built
+C,blur,NONE,no skill found or built
+C,distortion,NONE,no skill found or built
+C,displacement,NONE,no skill found or built
+C,glitch,NONE,no skill found or built
+C,particle system,NONE,no skill found or built
+C,emitter,NONE,no skill found or built
+C,turbulence,NONE,no skill found or built
+C,trails,NONE,no skill found or built
+C,fluid/smoke/fire simulation,NONE,no skill found or built
+C,debris,NONE,no skill found or built
+C,sparks,NONE,no skill found or built
+C,cloth,NONE,no skill found or built
+C,rigid-body dynamics,NONE,no skill found or built
+C,motion blur,NONE,no skill found or built
+C,frame blending,NONE,no skill found or built
+C,optical flow,NONE,no skill found or built
+C,frame interpolation,NONE,no skill found or built
+C,strobing,NONE,no skill found or built
+C,posterization,NONE,no skill found or built
+C,pixel sorting,NONE,no skill found or built
+C,parallax,NONE,no skill found or built
+C,depth map,NONE,no skill found or built
+C,projection mapping,NONE,no skill found or built
+C,camera projection,NONE,no skill found or built
+C,2.5D layers,NONE,no skill found or built
+C,volumetrics,NONE,no skill found or built
+C,reflections,NONE,no skill found or built
+C,refractions,NONE,no skill found or built
+C,shadows,NONE,no skill found or built
+C,environment lighting,NONE,no skill found or built
+C,anticipation,NONE,no skill found or built
+C,follow-through,NONE,no skill found or built
+C,overlap,NONE,no skill found or built
+C,squash and stretch,NONE,no skill found or built
+C,easing,NONE,no skill found or built
+C,overshoot,NONE,no skill found or built
+C,settle,NONE,no skill found or built
+C,secondary action,NONE,no skill found or built
+C,arcs,NONE,no skill found or built
+C,staging,NONE,no skill found or built
+C,timing,NONE,no skill found or built
+C,spacing,NONE,no skill found or built
+D,rule of thirds,NONE,no skill found or built
+D,symmetry,NONE,no skill found or built
+D,asymmetry,NONE,no skill found or built
+D,leading lines,NONE,no skill found or built
+D,framing within frame,NONE,no skill found or built
+D,depth layers,NONE,no skill found or built
+D,balance,NONE,no skill found or built
+D,visual hierarchy,NONE,no skill found or built
+D,visual weight,NONE,no skill found or built
+D,visual motif,NONE,no skill found or built
+D,key/fill/backlight,NONE,no skill found or built
+D,three-point lighting,NONE,no skill found or built
+D,high-key,PARTIAL,brightness and colour numbers
+D,low-key,PARTIAL,brightness and colour numbers
+D,chiaroscuro,NONE,no skill found or built
+D,Rembrandt lighting,NONE,no skill found or built
+D,silhouette,NONE,no skill found or built
+D,practical lighting,NONE,no skill found or built
+D,motivated lighting,NONE,no skill found or built
+D,hard/soft light,NONE,no skill found or built
+D,rim/kicker light,NONE,no skill found or built
+D,bounce light,NONE,no skill found or built
+D,volumetric light,NONE,no skill found or built
+D,palette,NONE,no skill found or built
+D,colour contrast,NONE,no skill found or built
+D,complementary/analogous schemes,NONE,no skill found or built
+D,colour script,NONE,no skill found or built
+D,warm/cool contrast,PARTIAL,brightness and colour numbers
+D,selective colour,NONE,no skill found or built
+D,colour grading,NONE,no skill found or built
+D,split toning,NONE,no skill found or built
+D,desaturation,PARTIAL,brightness and colour numbers
+D,hue shift,NONE,no skill found or built
+D,colour isolation,NONE,no skill found or built
+D,texture,NONE,no skill found or built
+D,diffusion,NONE,no skill found or built
+D,sharpening,NONE,no skill found or built
+D,film emulation,NONE,no skill found or built
+E,dialogue,FOUND,transcription tool found (Whisper-based skills)
+E,voice-over,FOUND,transcription tool found (Whisper-based skills)
+E,narration,FOUND,transcription tool found (Whisper-based skills)
+E,ADR,NONE,no skill found or built
+E,production/location sound,NONE,no skill found or built
+E,Foley,NONE,no skill found or built
+E,hard effects,NONE,no skill found or built
+E,designed sound effects,NONE,no skill found or built
+E,impacts,PARTIAL,level and onset measures; the role needs listening
+E,whooshes,PARTIAL,level and onset measures; the role needs listening
+E,risers,PARTIAL,level and onset measures; the role needs listening
+E,hits,PARTIAL,level and onset measures; the role needs listening
+E,stingers,PARTIAL,level and onset measures; the role needs listening
+E,drones,NONE,no skill found or built
+E,textures,NONE,no skill found or built
+E,transitions,NONE,no skill found or built
+E,ambience,PARTIAL,level and onset measures; the role needs listening
+E,room tone,PARTIAL,level and onset measures; the role needs listening
+E,environmental sound,NONE,no skill found or built
+E,crowd,NONE,no skill found or built
+E,atmospheres,NONE,no skill found or built
+E,diegetic,NONE,no skill found or built
+E,non-diegetic,NONE,no skill found or built
+E,source music,NONE,no skill found or built
+E,score,NONE,no skill found or built
+E,subjective sound,NONE,no skill found or built
+E,off-screen sound,NONE,no skill found or built
+E,synchronous and asynchronous sound,NONE,no skill found or built
+E,beat,BUILT,tempo and beats measured
+E,pulse,BUILT,tempo and beats measured
+E,tempo,BUILT,tempo and beats measured
+E,BPM,BUILT,tempo and beats measured
+E,meter/time signature,NONE,no skill found or built
+E,subdivision,NONE,no skill found or built
+E,bar,NONE,no skill found or built
+E,phrase,NONE,no skill found or built
+E,downbeat,BUILT,tempo and beats measured
+E,upbeat,NONE,no skill found or built
+E,syncopation,PARTIAL,level and onset measures; the role needs listening
+E,accent,NONE,no skill found or built
+E,swing,NONE,no skill found or built
+E,groove,PARTIAL,level and onset measures; the role needs listening
+E,ostinato,NONE,no skill found or built
+E,motif,NONE,no skill found or built
+E,rhythmic pattern,PARTIAL,level and onset measures; the role needs listening
+E,intro,NONE,no skill found or built
+E,verse,NONE,no skill found or built
+E,chorus,NONE,no skill found or built
+E,bridge,NONE,no skill found or built
+E,pre-chorus,NONE,no skill found or built
+E,breakdown,NONE,no skill found or built
+E,drop,PARTIAL,level and onset measures; the role needs listening
+E,build,PARTIAL,level and onset measures; the role needs listening
+E,outro,NONE,no skill found or built
+E,turnaround,NONE,no skill found or built
+E,fill,NONE,no skill found or built
+E,pickup,NONE,no skill found or built
+E,cadence,NONE,no skill found or built
+E,transition phrase,NONE,no skill found or built
+E,musical arrangement,NONE,no skill found or built
+E,orchestration,NONE,no skill found or built
+E,instrumentation,NONE,no skill found or built
+E,layering,NONE,no skill found or built
+E,counter-rhythm,PARTIAL,level and onset measures; the role needs listening
+E,polyrhythm,NONE,no skill found or built
+E,rhythmic displacement,PARTIAL,level and onset measures; the role needs listening
+E,variation,NONE,no skill found or built
+E,sampling,NONE,no skill found or built
+E,mashup,NONE,no skill found or built
+E,medley,NONE,no skill found or built
+E,collage,NONE,no skill found or built
+E,stem,FOUND,stem separation tool found (Demucs)
+E,splice,NONE,no skill found or built
+E,edit,NONE,no skill found or built
+E,time-stretch,NONE,no skill found or built
+E,pitch-shift,NONE,no skill found or built
+E,stacking,NONE,no skill found or built
+E,crossfade,PARTIAL,"fade or dip found, style needs a look"
+E,hard edit,BUILT,hard cut found by picture difference
+E,reordering,NONE,no skill found or built
+E,filtering,NONE,no skill found or built
+E,EQ,NONE,no skill found or built
+E,ducking,PARTIAL,level and onset measures; the role needs listening
+E,sidechain,PARTIAL,level and onset measures; the role needs listening
+E,panning,NONE,no skill found or built
+E,stereo width,NONE,no skill found or built
+E,reverb,NONE,no skill found or built
+E,delay,NONE,no skill found or built
+E,transient shaping,PARTIAL,level and onset measures; the role needs listening
+E,prelap,NONE,no skill found or built
+E,postlap,NONE,no skill found or built
+E,audio match,NONE,no skill found or built
+E,audio counterpoint,NONE,no skill found or built
+E,audio-visual synchronisation,NONE,no skill found or built
+E,sync point,BUILT,cuts against sound onsets and beats
+E,impact sync,PARTIAL,level and onset measures; the role needs listening
+E,rhythmic alignment,PARTIAL,level and onset measures; the role needs listening
+E,silence,BUILT,silence found by level
+E,drop-out,PARTIAL,level and onset measures; the role needs listening
+E,mute,NONE,no skill found or built
+E,noise floor,NONE,no skill found or built
+E,dynamic contrast,NONE,no skill found or built
+E,density curve,NONE,no skill found or built
+E,crescendo,NONE,no skill found or built
+E,decrescendo,NONE,no skill found or built
+E,fade,PARTIAL,"fade or dip found, style needs a look"
+E,tail,NONE,no skill found or built
+E,decay,NONE,no skill found or built
+E,transient,PARTIAL,level and onset measures; the role needs listening
+E,sustain,NONE,no skill found or built
+E,envelope,NONE,no skill found or built
+E,point of audition/listening point,NONE,no skill found or built
+F,Hook,NONE,no skill found or built
+F,withheld information,NONE,no skill found or built
+F,foreshadowing,NONE,no skill found or built
+F,payoff,NONE,no skill found or built
+F,reversal,NONE,no skill found or built
+F,escalation,NONE,no skill found or built
+F,resolution,NONE,no skill found or built
+F,cliffhanger,NONE,no skill found or built
+F,loop ending,NONE,no skill found or built
+F,in medias res,NONE,no skill found or built
+F,parallel narrative,NONE,no skill found or built
+F,non-linear chronology,NONE,no skill found or built
+F,subjective viewpoint,NONE,no skill found or built
+F,unreliable perspective,NONE,no skill found or built
+F,Juxtaposition,NONE,no skill found or built
+F,analogy,NONE,no skill found or built
+F,contrast,NONE,no skill found or built
+F,visual metaphor,NONE,no skill found or built
+F,symbolic repetition,NONE,no skill found or built
+F,thematic echo,NONE,no skill found or built
+F,Orientation,NONE,no skill found or built
+F,attention routing,NONE,no skill found or built
+F,information release,NONE,no skill found or built
+F,suspense,NONE,no skill found or built
+F,surprise,NONE,no skill found or built
+F,emotional beat,NONE,no skill found or built
+F,reaction,NONE,no skill found or built
+F,consequence,NONE,no skill found or built
+F,causal continuity,NONE,no skill found or built
+F,comparison,NONE,no skill found or built
+F,accumulation,NONE,no skill found or built
+F,association,NONE,no skill found or built
+F,rhythmic intensification,PARTIAL,level and onset measures; the role needs listening
+F,emotional progression,NONE,no skill found or built
+G,medium long shot,NONE,no skill found or built
+G,cowboy shot,NONE,no skill found or built
+G,medium wide shot,NONE,no skill found or built
+G,big close-up,NONE,no skill found or built
+G,choker shot,NONE,no skill found or built
+G,group shot,NONE,no skill found or built
+G,three-shot,NONE,no skill found or built
+G,clean single,NONE,no skill found or built
+G,dirty single,NONE,no skill found or built
+G,over-the-hip shot,NONE,no skill found or built
+G,reaction shot,NONE,no skill found or built
+G,reverse angle,NONE,no skill found or built
+G,plan-sequence,NONE,no skill found or built
+G,aerial shot,NONE,no skill found or built
+G,helicopter shot,NONE,no skill found or built
+G,overhead shot,NONE,no skill found or built
+G,top-down shot,NONE,no skill found or built
+G,god's-eye view,NONE,no skill found or built
+G,canted frame,NONE,no skill found or built
+G,hero shot,NONE,no skill found or built
+G,eye-level shot,NONE,no skill found or built
+G,shoulder-level shot,NONE,no skill found or built
+G,hip-level shot,NONE,no skill found or built
+G,knee-level shot,NONE,no skill found or built
+G,ground-level shot,NONE,no skill found or built
+G,through-the-window shot,NONE,no skill found or built
+G,keyhole shot,NONE,no skill found or built
+G,silhouette framing,NONE,no skill found or built
+G,multi-screen,NONE,no skill found or built
+G,picture-in-picture,NONE,no skill found or built
+G,triptych,NONE,no skill found or built
+G,letterbox,BUILT,aspect and bars measured
+G,pillarbox,BUILT,aspect and bars measured
+G,windowbox,NONE,no skill found or built
+G,aspect ratio,BUILT,aspect and bars measured
+G,16:9,BUILT,aspect and bars measured
+G,9:16 vertical,BUILT,aspect and bars measured
+G,1:1 square,BUILT,aspect and bars measured
+G,4:5,NONE,no skill found or built
+G,2.39:1,BUILT,aspect and bars measured
+G,4:3,BUILT,aspect and bars measured
+G,safe area,NONE,no skill found or built
+G,title-safe area,NONE,looks like a match but is not (visual or layout term)
+G,action-safe area,NONE,no skill found or built
+G,dolly out,NONE,no skill found or built
+G,dolly zoom,NONE,no skill found or built
+G,vertigo effect,NONE,no skill found or built
+G,truck,NONE,no skill found or built
+G,crab move,NONE,no skill found or built
+G,arc shot,NONE,no skill found or built
+G,jib shot,NONE,no skill found or built
+G,crane down,NONE,no skill found or built
+G,lateral tracking shot,NONE,no skill found or built
+G,follow shot,NONE,no skill found or built
+G,lead shot,NONE,no skill found or built
+G,trailing shot,NONE,no skill found or built
+G,pull-back,NONE,no skill found or built
+G,zoom out,NONE,no skill found or built
+G,snap zoom,NONE,no skill found or built
+G,slow zoom,NONE,no skill found or built
+G,creeping zoom,NONE,no skill found or built
+G,whip zoom,NONE,no skill found or built
+G,whip tilt,NONE,no skill found or built
+G,swish pan,NONE,no skill found or built
+G,flash pan,NONE,no skill found or built
+G,reveal pan,NONE,no skill found or built
+G,tilt up,NONE,no skill found or built
+G,tilt down,NONE,no skill found or built
+G,camera roll,NONE,no skill found or built
+G,barrel roll,NONE,no skill found or built
+G,shaky cam,NONE,no skill found or built
+G,drone fly-through,NONE,no skill found or built
+G,FPV shot,NONE,no skill found or built
+G,slider move,NONE,no skill found or built
+G,parallax slide,NONE,no skill found or built
+G,360-degree rotation,NONE,no skill found or built
+G,bullet time,NONE,no skill found or built
+G,camera shake,NONE,no skill found or built
+G,digital zoom,NONE,no skill found or built
+G,punch-in,NONE,no skill found or built
+G,crop-in,NONE,no skill found or built
+G,digital reframing,NONE,no skill found or built
+G,Ken Burns effect,NONE,no skill found or built
+G,pan-and-scan,NONE,no skill found or built
+G,simulated camera move,NONE,no skill found or built
+G,virtual camera,NONE,no skill found or built
+G,wide-angle lens,NONE,no skill found or built
+G,telephoto lens,NONE,no skill found or built
+G,fisheye lens,NONE,no skill found or built
+G,anamorphic lens,NONE,no skill found or built
+G,macro lens,NONE,no skill found or built
+G,tilt-shift lens,NONE,no skill found or built
+G,long lens,NONE,no skill found or built
+G,prime lens,NONE,no skill found or built
+G,zoom lens,NONE,no skill found or built
+G,focal length,NONE,no skill found or built
+G,aperture,NONE,no skill found or built
+G,f-stop,NONE,no skill found or built
+G,deep focus,NONE,no skill found or built
+G,soft focus,NONE,no skill found or built
+G,pull focus,NONE,no skill found or built
+G,follow focus,NONE,no skill found or built
+G,focus stack,NONE,no skill found or built
+G,defocus,NONE,no skill found or built
+G,anamorphic flare,NONE,no skill found or built
+G,vignetting,NONE,no skill found or built
+G,barrel distortion,NONE,no skill found or built
+G,pincushion distortion,NONE,no skill found or built
+G,lens breathing,NONE,no skill found or built
+G,swirl bokeh,NONE,no skill found or built
+G,rolling shutter,NONE,no skill found or built
+G,shutter angle,NONE,no skill found or built
+G,shutter speed,NONE,no skill found or built
+G,ISO,NONE,no skill found or built
+G,sensor noise,NONE,no skill found or built
+G,exposure,PARTIAL,brightness and colour numbers
+G,overexposure,PARTIAL,brightness and colour numbers
+G,underexposure,PARTIAL,brightness and colour numbers
+G,blown highlights,PARTIAL,brightness and colour numbers
+G,crushed blacks,NONE,no skill found or built
+G,dynamic range,PARTIAL,level and onset measures; the role needs listening
+G,white balance,NONE,no skill found or built
+H,cut on action,NONE,no skill found or built
+H,cut on movement,NONE,no skill found or built
+H,cut on dialogue,NONE,no skill found or built
+H,reaction cut,NONE,no skill found or built
+H,invisible cut,NONE,no skill found or built
+H,hidden cut,NONE,no skill found or built
+H,seamless cut,NONE,no skill found or built
+H,whip-pan transition,NONE,no skill found or built
+H,swish transition,NONE,no skill found or built
+H,zoom transition,NONE,no skill found or built
+H,spin transition,NONE,no skill found or built
+H,slide transition,NONE,no skill found or built
+H,push transition,NONE,no skill found or built
+H,page peel,NONE,no skill found or built
+H,flip transition,NONE,no skill found or built
+H,cube transition,NONE,no skill found or built
+H,glitch transition,NONE,no skill found or built
+H,light leak transition,NONE,no skill found or built
+H,flash transition,NONE,no skill found or built
+H,flash frame,NONE,no skill found or built
+H,white flash,NONE,no skill found or built
+H,dip to black,PARTIAL,"fade or dip found, style needs a look"
+H,dip to white,PARTIAL,"fade or dip found, style needs a look"
+H,fade to white,BUILT,fade to or from black found by brightness
+H,fade from black,BUILT,fade to or from black found by brightness
+H,fade to black,BUILT,fade to or from black found by brightness
+H,film burn,NONE,no skill found or built
+H,luma fade,PARTIAL,"fade or dip found, style needs a look"
+H,iris in,NONE,no skill found or built
+H,iris out,NONE,no skill found or built
+H,clock wipe,NONE,no skill found or built
+H,barn door wipe,NONE,no skill found or built
+H,radial wipe,NONE,no skill found or built
+H,split wipe,NONE,no skill found or built
+H,star wipe,NONE,no skill found or built
+H,object wipe,NONE,no skill found or built
+H,morph cut,NONE,no skill found or built
+H,smooth cut,NONE,no skill found or built
+H,form cut,NONE,no skill found or built
+H,shape cut,NONE,no skill found or built
+H,sound cut,NONE,no skill found or built
+H,concept cut,NONE,no skill found or built
+H,cheat cut,NONE,no skill found or built
+H,match dissolve,NONE,no skill found or built
+H,motion match,NONE,no skill found or built
+H,colour match,NONE,no skill found or built
+H,sound match,NONE,no skill found or built
+H,thematic match,NONE,no skill found or built
+H,pickup shot,NONE,no skill found or built
+H,Soviet montage,NONE,no skill found or built
+H,Kuleshov effect,NONE,no skill found or built
+H,intellectual montage,NONE,no skill found or built
+H,classical montage,NONE,no skill found or built
+H,associative montage,NONE,no skill found or built
+H,parallel montage,NONE,no skill found or built
+H,intercutting,NONE,no skill found or built
+H,split-screen montage,NONE,no skill found or built
+H,time-lapse montage,PARTIAL,slow or fast motion hint
+H,training montage,NONE,no skill found or built
+H,music-video montage,NONE,no skill found or built
+H,supercut,NONE,no skill found or built
+H,fast cutting,NONE,no skill found or built
+H,rapid cutting,NONE,no skill found or built
+H,flash cut,NONE,no skill found or built
+H,stutter edit,NONE,no skill found or built
+H,strobe cut,NONE,no skill found or built
+H,beat-synced cut,NONE,no skill found or built
+H,hit frame,NONE,looks like a match but is not (visual or layout term)
+H,impact frame,NONE,looks like a match but is not (visual or layout term)
+H,hold frame,BUILT,freeze found by held-frame test
+H,extended hold,NONE,no skill found or built
+H,step printing,NONE,no skill found or built
+H,frame skipping,NONE,no skill found or built
+H,frame drop,NONE,looks like a match but is not (visual or layout term)
+H,boomerang,NONE,no skill found or built
+H,seamless loop,NONE,no skill found or built
+H,rewind effect,NONE,no skill found or built
+H,speed up,NONE,no skill found or built
+H,speed ramp up,PARTIAL,slow or fast motion hint
+H,speed ramp down,PARTIAL,slow or fast motion hint
+H,slow-fast-slow,NONE,no skill found or built
+H,time remapping,PARTIAL,slow or fast motion hint
+H,variable speed,NONE,no skill found or built
+H,ramping,NONE,no skill found or built
+H,freeze-and-hold,NONE,no skill found or built
+H,still-frame insertion,NONE,no skill found or built
+H,photo montage,NONE,no skill found or built
+H,assembly cut,NONE,no skill found or built
+H,rough cut,NONE,no skill found or built
+H,fine cut,NONE,no skill found or built
+H,picture lock,NONE,no skill found or built
+H,ripple edit,NONE,no skill found or built
+H,roll edit,NONE,no skill found or built
+H,slip edit,NONE,no skill found or built
+H,slide edit,NONE,no skill found or built
+H,three-point edit,NONE,no skill found or built
+H,four-point edit,NONE,no skill found or built
+H,overwrite edit,NONE,no skill found or built
+H,lift edit,NONE,no skill found or built
+H,extract edit,NONE,no skill found or built
+H,insert edit,NONE,no skill found or built
+H,lap dissolve,NONE,no skill found or built
+H,B-roll,NONE,no skill found or built
+H,A-roll,NONE,no skill found or built
+H,cold open,NONE,no skill found or built
+H,teaser,NONE,no skill found or built
+H,title card,PARTIAL,text is read on screen; its motion style needs a look
+H,end card,NONE,no skill found or built
+H,bumper,NONE,no skill found or built
+H,stinger transition,NONE,looks like a match but is not (visual or layout term)
+H,buffer shot,NONE,no skill found or built
+H,ultra slow motion,NONE,no skill found or built
+H,high-speed capture,NONE,no skill found or built
+H,overcranking,NONE,no skill found or built
+H,undercranking,NONE,no skill found or built
+H,pixel motion interpolation,NONE,no skill found or built
+H,near-freeze,NONE,no skill found or built
+H,crawl-speed motion,NONE,no skill found or built
+H,time slice,NONE,no skill found or built
+H,time freeze,NONE,no skill found or built
+I,per-letter animation,NONE,no skill found or built
+I,letter-by-letter reveal,NONE,no skill found or built
+I,typewriter effect,PARTIAL,text is read on screen; its motion style needs a look
+I,word pop,NONE,no skill found or built
+I,pop-up,NONE,no skill found or built
+I,scale-in,NONE,no skill found or built
+I,overshoot pop,NONE,no skill found or built
+I,bounce-in,NONE,no skill found or built
+I,elastic animation,NONE,no skill found or built
+I,spring animation,NONE,no skill found or built
+I,drop-in,NONE,looks like a match but is not (visual or layout term)
+I,slide-in,NONE,no skill found or built
+I,wipe-in,NONE,no skill found or built
+I,fade-in text,PARTIAL,"fade or dip found, style needs a look"
+I,blur-in,NONE,no skill found or built
+I,tracking-in,NONE,no skill found or built
+I,tracking-out,NONE,no skill found or built
+I,text tilt,PARTIAL,text is read on screen; its motion style needs a look
+I,rotated text,PARTIAL,text is read on screen; its motion style needs a look
+I,random rotation,NONE,no skill found or built
+I,jitter text,PARTIAL,text is read on screen; its motion style needs a look
+I,shake text,PARTIAL,text is read on screen; its motion style needs a look
+I,text glow,PARTIAL,text is read on screen; its motion style needs a look
+I,outer glow,NONE,no skill found or built
+I,drop shadow,NONE,looks like a match but is not (visual or layout term)
+I,stroke text,PARTIAL,text is read on screen; its motion style needs a look
+I,outline text,PARTIAL,text is read on screen; its motion style needs a look
+I,hand-drawn font,PARTIAL,text is read on screen; its motion style needs a look
+I,marker font,PARTIAL,text is read on screen; its motion style needs a look
+I,brush font,PARTIAL,text is read on screen; its motion style needs a look
+I,handwriting animation,NONE,no skill found or built
+I,write-on,NONE,no skill found or built
+I,text highlight,PARTIAL,text is read on screen; its motion style needs a look
+I,underline draw,NONE,no skill found or built
+I,strike-through animation,NONE,no skill found or built
+I,text box,PARTIAL,text is read on screen; its motion style needs a look
+I,caption,PARTIAL,text is read on screen; its motion style needs a look
+I,subtitle,PARTIAL,text is read on screen; its motion style needs a look
+I,karaoke captions,PARTIAL,text is read on screen; its motion style needs a look
+I,lyric captions,PARTIAL,text is read on screen; its motion style needs a look
+I,word-highlight captions,PARTIAL,text is read on screen; its motion style needs a look
+I,animated captions,PARTIAL,text is read on screen; its motion style needs a look
+I,end title,PARTIAL,text is read on screen; its motion style needs a look
+I,credits roll,PARTIAL,text is read on screen; its motion style needs a look
+I,crawl,NONE,no skill found or built
+I,ticker,NONE,no skill found or built
+I,decode effect,NONE,no skill found or built
+I,glitch text,PARTIAL,text is read on screen; its motion style needs a look
+I,flicker text,PARTIAL,text is read on screen; its motion style needs a look
+I,neon text,PARTIAL,text is read on screen; its motion style needs a look
+I,3D text,PARTIAL,text is read on screen; its motion style needs a look
+I,extruded text,PARTIAL,text is read on screen; its motion style needs a look
+I,text on path,PARTIAL,text is read on screen; its motion style needs a look
+I,text behind subject,NONE,looks like a match but is not (visual or layout term)
+I,depth text,PARTIAL,text is read on screen; its motion style needs a look
+I,text occlusion,NONE,looks like a match but is not (visual or layout term)
+I,tracked text,PARTIAL,text is read on screen; its motion style needs a look
+I,text collage,PARTIAL,text is read on screen; its motion style needs a look
+I,stacked type,NONE,no skill found or built
+I,typographic poster,NONE,no skill found or built
+I,cut-out lettering,NONE,no skill found or built
+I,ransom-note typography,PARTIAL,text is read on screen; its motion style needs a look
+I,precomp,NONE,no skill found or built
+I,nested composition,NONE,no skill found or built
+I,chroma key,NONE,no skill found or built
+I,green screen,NONE,no skill found or built
+I,luma key,NONE,no skill found or built
+I,difference key,NONE,no skill found or built
+I,subject isolation,NONE,no skill found or built
+I,background removal,NONE,no skill found or built
+I,background replacement,NONE,no skill found or built
+I,double exposure,NONE,no skill found or built
+I,multiple exposure,NONE,no skill found or built
+I,screen blend,NONE,no skill found or built
+I,multiply blend,NONE,no skill found or built
+I,add blend,NONE,no skill found or built
+I,soft light blend,NONE,no skill found or built
+I,light leak,NONE,no skill found or built
+I,film burn overlay,NONE,no skill found or built
+I,dust and scratches,NONE,no skill found or built
+I,film grain overlay,NONE,no skill found or built
+I,VHS effect,NONE,no skill found or built
+I,CRT effect,NONE,no skill found or built
+I,scanlines,NONE,no skill found or built
+I,TV static,NONE,no skill found or built
+I,analog glitch,NONE,no skill found or built
+I,datamosh,NONE,no skill found or built
+I,RGB split,NONE,no skill found or built
+I,channel shift,NONE,no skill found or built
+I,ghosting,NONE,no skill found or built
+I,duplicate layers,NONE,no skill found or built
+I,mirror effect,NONE,no skill found or built
+I,tile effect,NONE,no skill found or built
+I,zoom blur,NONE,no skill found or built
+I,radial blur,NONE,no skill found or built
+I,directional blur,NONE,no skill found or built
+I,gaussian blur,NONE,no skill found or built
+I,lens blur,NONE,no skill found or built
+I,motion trails,NONE,no skill found or built
+I,screen shake,NONE,no skill found or built
+I,flash,NONE,no skill found or built
+I,strobe,NONE,no skill found or built
+I,colour flash,NONE,no skill found or built
+I,invert,NONE,no skill found or built
+I,solarize,NONE,no skill found or built
+I,duotone,NONE,no skill found or built
+I,tritone,NONE,no skill found or built
+I,threshold,NONE,no skill found or built
+I,halftone,NONE,no skill found or built
+I,mosaic,NONE,no skill found or built
+I,scale animation,NONE,no skill found or built
+I,zoom punch,NONE,no skill found or built
+I,zoom pulse,NONE,no skill found or built
+I,bounce on beat,NONE,no skill found or built
+I,shake on beat,NONE,no skill found or built
+I,flash on beat,NONE,no skill found or built
+I,scale on beat,NONE,no skill found or built
+I,glow pulse,NONE,no skill found or built
+I,wobble,NONE,no skill found or built
+I,slow drift,NONE,no skill found or built
+I,idle motion,NONE,no skill found or built
+I,easing in,NONE,no skill found or built
+I,easing out,NONE,no skill found or built
+I,ease-in-out,NONE,no skill found or built
+I,linear motion,NONE,no skill found or built
+I,hold keyframe,NONE,no skill found or built
+I,bezier easing,NONE,no skill found or built
+I,anticipation pop,NONE,no skill found or built
+I,ripple,NONE,no skill found or built
+I,shockwave,NONE,no skill found or built
+I,speed lines,NONE,no skill found or built
+I,sunburst,NONE,no skill found or built
+I,radial rays,NONE,no skill found or built
+I,confetti,NONE,no skill found or built
+I,sparkle,NONE,no skill found or built
+I,shine sweep,NONE,no skill found or built
+I,glint,NONE,no skill found or built
+I,lens streak,NONE,no skill found or built
+I,spotlight,NONE,no skill found or built
+I,reveal wipe,NONE,no skill found or built
+I,shutter reveal,NONE,no skill found or built
+I,split reveal,NONE,no skill found or built
+I,curtain reveal,NONE,no skill found or built
+I,iris reveal,NONE,no skill found or built
+J,colour grade,PARTIAL,brightness and colour numbers
+J,LUT,NONE,no skill found or built
+J,colour correction,NONE,no skill found or built
+J,primary correction,NONE,no skill found or built
+J,secondary correction,NONE,no skill found or built
+J,saturation,PARTIAL,brightness and colour numbers
+J,S-curve,NONE,no skill found or built
+J,lift/gamma/gain,NONE,no skill found or built
+J,midtones,PARTIAL,brightness and colour numbers
+J,highlights,PARTIAL,brightness and colour numbers
+J,black point,PARTIAL,brightness and colour numbers
+J,white point,PARTIAL,brightness and colour numbers
+J,tint,PARTIAL,brightness and colour numbers
+J,teal and orange,PARTIAL,brightness and colour numbers
+J,bleach bypass,PARTIAL,brightness and colour numbers
+J,cross processing,NONE,no skill found or built
+J,sepia,PARTIAL,brightness and colour numbers
+J,monochrome,PARTIAL,brightness and colour numbers
+J,black and white,PARTIAL,brightness and colour numbers
+J,high contrast,PARTIAL,brightness and colour numbers
+J,faded look,NONE,no skill found or built
+J,matte look,NONE,no skill found or built
+J,sharpen,NONE,no skill found or built
+J,unsharp mask,NONE,no skill found or built
+J,clarity,NONE,no skill found or built
+J,denoise,NONE,no skill found or built
+J,upscale,NONE,no skill found or built
+J,super-resolution,NONE,no skill found or built
+J,stabilisation,NONE,no skill found or built
+J,warp stabiliser,NONE,no skill found or built
+J,crop and reframe,NONE,no skill found or built
+J,auto reframe,NONE,no skill found or built
+J,scale-to-fill,NONE,no skill found or built
+J,blurred background fill,NONE,no skill found or built
+J,mirrored fill,NONE,no skill found or built
+J,black bars,BUILT,aspect and bars measured
+J,mixed frame rates,NONE,no skill found or built
+J,mixed resolutions,NONE,no skill found or built
+J,mixed aspect ratios,BUILT,aspect and bars measured
+J,resolution mismatch,NONE,no skill found or built
+J,compression artefacts,NONE,no skill found or built
+J,banding,NONE,no skill found or built
+J,interlacing artefacts,NONE,no skill found or built
+J,watermark,NONE,no skill found or built
+J,broadcast graphics,NONE,no skill found or built
+J,scoreboard graphic,NONE,no skill found or built
+J,channel logo,NONE,no skill found or built
+K,whoosh,PARTIAL,level and onset measures; the role needs listening
+K,hit,PARTIAL,level and onset measures; the role needs listening
+K,sub drop,PARTIAL,level and onset measures; the role needs listening
+K,braam,NONE,no skill found or built
+K,stinger,PARTIAL,level and onset measures; the role needs listening
+K,swell,PARTIAL,level and onset measures; the role needs listening
+K,reverse cymbal,NONE,no skill found or built
+K,reverse reverb,NONE,no skill found or built
+K,cymbal crash,NONE,no skill found or built
+K,snare roll,NONE,no skill found or built
+K,drum fill,NONE,no skill found or built
+K,build-up,PARTIAL,level and onset measures; the role needs listening
+K,tape stop,NONE,no skill found or built
+K,record scratch,NONE,no skill found or built
+K,vinyl crackle,NONE,no skill found or built
+K,glitch sound,NONE,no skill found or built
+K,stutter,NONE,no skill found or built
+K,white-noise sweep,NONE,no skill found or built
+K,click,NONE,no skill found or built
+K,pop,NONE,no skill found or built
+K,ding,NONE,no skill found or built
+K,shutter sound,NONE,no skill found or built
+K,crowd roar,NONE,no skill found or built
+K,stadium ambience,PARTIAL,level and onset measures; the role needs listening
+K,chant,NONE,no skill found or built
+K,cheering,NONE,no skill found or built
+K,applause,NONE,no skill found or built
+K,whistle,NONE,no skill found or built
+K,commentary,FOUND,transcription tool found (Whisper-based skills)
+K,play-by-play,FOUND,transcription tool found (Whisper-based skills)
+K,broadcast audio,NONE,no skill found or built
+K,vocal,FOUND,stem separation tool found (Demucs)
+K,lead vocal,FOUND,stem separation tool found (Demucs)
+K,backing vocals,FOUND,stem separation tool found (Demucs)
+K,ad-lib,NONE,no skill found or built
+K,call and response,NONE,no skill found or built
+K,refrain,NONE,no skill found or built
+K,melisma,NONE,no skill found or built
+K,vibrato,NONE,no skill found or built
+K,a cappella,FOUND,stem separation tool found (Demucs)
+K,vocal chop,NONE,no skill found or built
+K,vocal sample,NONE,no skill found or built
+K,pitch-shifted vocal,NONE,no skill found or built
+K,slowed and reverb,NONE,no skill found or built
+K,sped-up version,NONE,no skill found or built
+K,nightcore,NONE,no skill found or built
+K,instrumental,FOUND,stem separation tool found (Demucs)
+K,piano,NONE,no skill found or built
+K,organ,NONE,no skill found or built
+K,strings,NONE,no skill found or built
+K,pads,NONE,no skill found or built
+K,bass,FOUND,stem separation tool found (Demucs)
+K,sub-bass,NONE,no skill found or built
+K,drums,FOUND,stem separation tool found (Demucs)
+K,kick,NONE,no skill found or built
+K,snare,NONE,no skill found or built
+K,hi-hat,NONE,no skill found or built
+K,claps,NONE,no skill found or built
+K,percussion,FOUND,stem separation tool found (Demucs)
+K,808,NONE,no skill found or built
+K,arpeggio,NONE,no skill found or built
+K,chord progression,NONE,no skill found or built
+K,key change,NONE,no skill found or built
+K,modulation,NONE,no skill found or built
+K,minor key,NONE,no skill found or built
+K,major key,NONE,no skill found or built
+K,tempo change,NONE,no skill found or built
+K,accelerando,NONE,no skill found or built
+K,ritardando,NONE,no skill found or built
+K,rubato,NONE,no skill found or built
+K,fermata,NONE,no skill found or built
+K,stop-time,NONE,no skill found or built
+K,cold ending,NONE,no skill found or built
+K,button ending,NONE,no skill found or built
+K,loop point,NONE,no skill found or built
+K,edit point,NONE,no skill found or built
+K,gain,NONE,no skill found or built
+K,level,NONE,no skill found or built
+K,LUFS,NONE,no skill found or built
+K,peak level,NONE,no skill found or built
+K,limiter,NONE,no skill found or built
+K,de-esser,NONE,no skill found or built
+K,noise reduction,NONE,no skill found or built
+K,noise gate,NONE,no skill found or built
+K,low-pass filter,NONE,no skill found or built
+K,high-pass filter,NONE,no skill found or built
+K,band-pass filter,NONE,no skill found or built
+K,notch filter,NONE,no skill found or built
+K,shelf EQ,NONE,no skill found or built
+K,mid/side,NONE,no skill found or built
+K,mono,NONE,no skill found or built
+K,spatialisation,NONE,no skill found or built
+K,binaural,NONE,no skill found or built
+K,surround,NONE,no skill found or built
+K,reverb tail,NONE,no skill found or built
+K,plate reverb,NONE,no skill found or built
+K,hall reverb,NONE,no skill found or built
+K,room reverb,NONE,no skill found or built
+K,slapback,NONE,no skill found or built
+K,ping-pong delay,NONE,no skill found or built
+K,chorus effect,NONE,no skill found or built
+K,flanger,NONE,no skill found or built
+K,phaser,NONE,no skill found or built
+K,tremolo,NONE,no skill found or built
+K,bit-crush,NONE,no skill found or built
+K,vocoder,NONE,no skill found or built
+K,auto-tune,NONE,no skill found or built
+K,pitch correction,NONE,no skill found or built
+K,formant shift,NONE,no skill found or built
+K,synchresis,NONE,no skill found or built
+K,added value,NONE,no skill found or built
+K,diegetic sound,NONE,no skill found or built
+K,non-diegetic sound,NONE,no skill found or built
+K,trans-diegetic sound,NONE,no skill found or built
+K,on-screen sound,NONE,no skill found or built
+K,underscore,NONE,no skill found or built
+K,needle drop,PARTIAL,level and onset measures; the role needs listening
+K,temp music,NONE,no skill found or built
+K,mickey-mousing,NONE,no skill found or built
+K,parallel scoring,NONE,no skill found or built
+K,anempathetic sound,NONE,no skill found or built
+K,sound motif,NONE,no skill found or built
+K,leitmotif,NONE,no skill found or built
+K,sound perspective,NONE,no skill found or built
+K,audio hook,NONE,no skill found or built
+K,sound cue,NONE,no skill found or built
+K,hit point,PARTIAL,level and onset measures; the role needs listening
+K,spotting,NONE,no skill found or built
+K,cue sheet,NONE,no skill found or built
+K,lip sync,NONE,no skill found or built
+K,audio-led edit,NONE,no skill found or built
+K,picture-led edit,NONE,no skill found or built
+K,beat-matched edit,NONE,no skill found or built
+K,phrase-matched edit,NONE,no skill found or built
+K,lyric-matched edit,NONE,no skill found or built
+K,visual rhythm,PARTIAL,level and onset measures; the role needs listening
+K,sound-picture lock,NONE,no skill found or built
+K,music-driven pacing,NONE,no skill found or built
+K,silence under picture,NONE,no skill found or built
+K,audio dropout,NONE,no skill found or built
+L,setup,NONE,no skill found or built
+L,inciting moment,NONE,no skill found or built
+L,rising action,NONE,no skill found or built
+L,climax,NONE,no skill found or built
+L,denouement,NONE,no skill found or built
+L,epilogue,NONE,no skill found or built
+L,prologue,NONE,no skill found or built
+L,tension and release,NONE,no skill found or built
+L,catharsis,NONE,no skill found or built
+L,irony,NONE,no skill found or built
+L,dramatic irony,NONE,no skill found or built
+L,parody,NONE,no skill found or built
+L,satire,NONE,no skill found or built
+L,pastiche,NONE,no skill found or built
+L,quotation,NONE,no skill found or built
+L,callback,NONE,no skill found or built
+L,parallelism,NONE,no skill found or built
+L,bookend structure,NONE,no skill found or built
+L,frame story,NONE,no skill found or built
+L,nostalgia,NONE,no skill found or built
+L,homage,NONE,no skill found or built
+L,memorial,NONE,no skill found or built
+L,celebration,NONE,no skill found or built
+L,meme format,NONE,no skill found or built
+L,remix,NONE,no skill found or built
+L,reaction edit,NONE,no skill found or built
+L,fan edit,NONE,no skill found or built
+L,hype edit,NONE,no skill found or built
+L,highlight reel,NONE,no skill found or built
+L,mixtape edit,NONE,no skill found or built
+L,compilation,NONE,no skill found or built
+L,AMV,NONE,no skill found or built
+L,velocity edit,PARTIAL,slow or fast motion hint
+L,cinematic edit,NONE,no skill found or built
+L,speed edit,NONE,no skill found or built
+L,edit culture,NONE,no skill found or built
+L,short-form vertical video,BUILT,aspect and bars measured
+L,looping short,NONE,no skill found or built
+L,trend audio,NONE,no skill found or built
+L,sound-led meme,NONE,no skill found or built
+L,template edit,NONE,no skill found or built
