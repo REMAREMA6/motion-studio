@@ -1,0 +1,206 @@
+# Name index third pass: source check run by GitHub Actions
+
+Names checked: 614. Found in at least one source: 166. Not found: 448.
+
+Matching is an exact phrase (plurals and hyphens ignored). Single common words can match by accident, so treat one-word matches as weak.
+
+## Sources
+
+- snowfrost-vocabulary-index: ok, 95149 characters (https://raw.githubusercontent.com/snowfrost/skill-movie/main/cinema-language-atlas/references/cinematic-vocabulary-index.json)
+- snowfrost-shot-language: ok, 29431 characters (https://raw.githubusercontent.com/snowfrost/skill-movie/main/cinema-language-atlas/references/shot-language.md)
+- snowfrost-sound-editing-rhythm: ok, 40243 characters (https://raw.githubusercontent.com/snowfrost/skill-movie/main/cinema-language-atlas/references/sound-editing-rhythm.md)
+- motion-prompt-camera: ok, 5382 characters (https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/packs/camera/README.md)
+- motion-prompt-camera2: ok, 5805 characters (https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/packs/camera2/README.md)
+- motion-prompt-motion: ok, 6005 characters (https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/packs/motion/README.md)
+- motion-prompt-motion2: ok, 6221 characters (https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/packs/motion2/README.md)
+- emilkowalski-animation-vocabulary: ok, 13186 characters (https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animation-vocabulary/SKILL.md)
+- h3-motion-graphics-type-catalog: ok, 20435 characters (https://raw.githubusercontent.com/mxfo998-web/h3-talking-head-motion-graphics-director/main/references/motion-graphics-type-catalog.md)
+- 100x-cg-glossary: ok, 67495 characters (https://raw.githubusercontent.com/cemergin/100x-computer-graphics-guide/main/appendices/appendix-glossary.md)
+- nodetool-filmmaking-knowledge: ok, 10513 characters (https://raw.githubusercontent.com/nodetool-ai/nodetool/main/docs/plans/filmmaking-knowledge-skills.md)
+- toonboom-harmony-glossary: FAILED HTTP 404 (https://docs.toonboom.com/help/harmony/glossary/glossary/glossary.html)
+- schoolofmotion-dictionary: ok, 18901 characters (https://schoolofmotion.com/blog/motion-design-dictionary)
+- riot-motion-design-glossary: ok, 14604 characters (https://riot.nyc/glossary/motion-design/)
+- avid-master-glossary-pdf: ok, 171219 characters (https://resources.avid.com/SupportFiles/attach/MasterGlossary.pdf)
+- adobe-premiere-elements-glossary: ok, 117623 characters (https://helpx.adobe.com/premiere-elements/desktop/using/glossary.html)
+- tutsplus-editing-terms: FAILED HTTP 403 (https://photography.tutsplus.com/articles/video-film-editing-terms-beginners-glossary--cms-108567)
+- wikipedia-glossary-motion-picture: FAILED HTTP 404 (https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terminology)
+- wikipedia-film-editing: ok, 62878 characters (https://en.wikipedia.org/wiki/Film_editing)
+- wikipedia-cinematography: ok, 80661 characters (https://en.wikipedia.org/wiki/Cinematography)
+- wikipedia-montage: ok, 19430 characters (https://en.wikipedia.org/wiki/Montage_(filmmaking))
+- wikipedia-motion-graphics: ok, 19375 characters (https://en.wikipedia.org/wiki/Motion_graphics)
+- wikipedia-kinetic-typography: ok, 13797 characters (https://en.wikipedia.org/wiki/Kinetic_typography)
+- wikipedia-color-grading: ok, 25633 characters (https://en.wikipedia.org/wiki/Color_grading)
+- wikipedia-audio-mixing: ok, 29324 characters (https://en.wikipedia.org/wiki/Audio_mixing_(recorded_music))
+
+## Found (name: sources)
+
+- medium long shot: snowfrost-shot-language
+- cowboy shot: snowfrost-vocabulary-index
+- medium wide shot: snowfrost-shot-language, snowfrost-sound-editing-rhythm
+- choker shot: snowfrost-vocabulary-index
+- three-shot: snowfrost-vocabulary-index
+- reaction shot: snowfrost-vocabulary-index, wikipedia-film-editing, wikipedia-montage
+- reverse angle: wikipedia-film-editing
+- aerial shot: snowfrost-vocabulary-index
+- overhead shot: snowfrost-vocabulary-index
+- eye-level shot: snowfrost-vocabulary-index
+- picture-in-picture: avid-master-glossary-pdf, adobe-premiere-elements-glossary
+- triptych: wikipedia-montage
+- letterbox: adobe-premiere-elements-glossary
+- aspect ratio: snowfrost-sound-editing-rhythm, h3-motion-graphics-type-catalog, 100x-cg-glossary, schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography
+- 16:9: schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography
+- 4:5: wikipedia-film-editing, wikipedia-cinematography, wikipedia-audio-mixing
+- 4:3: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography
+- dolly out: snowfrost-shot-language, avid-master-glossary-pdf
+- dolly zoom: snowfrost-shot-language, motion-prompt-camera, avid-master-glossary-pdf, wikipedia-film-editing, wikipedia-cinematography
+- vertigo effect: snowfrost-vocabulary-index
+- truck: snowfrost-shot-language
+- arc shot: motion-prompt-camera
+- jib shot: wikipedia-film-editing, wikipedia-cinematography
+- follow shot: snowfrost-shot-language, motion-prompt-camera2
+- pull-back: motion-prompt-motion2
+- zoom out: snowfrost-shot-language
+- tilt up: motion-prompt-camera
+- barrel roll: motion-prompt-camera2
+- bullet time: motion-prompt-camera2, wikipedia-film-editing, wikipedia-cinematography
+- camera shake: adobe-premiere-elements-glossary
+- digital zoom: nodetool-filmmaking-knowledge
+- punch-in: wikipedia-audio-mixing
+- virtual camera: riot-motion-design-glossary, avid-master-glossary-pdf
+- wide-angle lens: avid-master-glossary-pdf, wikipedia-cinematography
+- macro lens: wikipedia-cinematography
+- long lens: snowfrost-shot-language
+- prime lens: wikipedia-cinematography
+- zoom lens: snowfrost-shot-language, wikipedia-film-editing, wikipedia-cinematography
+- focal length: snowfrost-shot-language, avid-master-glossary-pdf, wikipedia-cinematography
+- aperture: snowfrost-shot-language, 100x-cg-glossary, avid-master-glossary-pdf, wikipedia-cinematography, wikipedia-color-grading
+- f-stop: wikipedia-cinematography
+- deep focus: snowfrost-vocabulary-index, motion-prompt-camera2, wikipedia-cinematography
+- defocus: 100x-cg-glossary
+- vignetting: adobe-premiere-elements-glossary
+- ISO: snowfrost-vocabulary-index, avid-master-glossary-pdf, wikipedia-cinematography
+- exposure: 100x-cg-glossary, nodetool-filmmaking-knowledge, schoolofmotion-dictionary, adobe-premiere-elements-glossary, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage, wikipedia-color-grading
+- overexposure: wikipedia-cinematography
+- dynamic range: 100x-cg-glossary, avid-master-glossary-pdf, wikipedia-audio-mixing
+- white balance: schoolofmotion-dictionary, wikipedia-color-grading
+- cut on action: wikipedia-film-editing, wikipedia-montage
+- invisible cut: wikipedia-film-editing, wikipedia-montage
+- push transition: motion-prompt-motion2
+- cube transition: motion-prompt-motion2
+- flash frame: avid-master-glossary-pdf
+- fade to black: motion-prompt-camera2
+- luma fade: adobe-premiere-elements-glossary
+- iris out: motion-prompt-camera2
+- morph cut: motion-prompt-camera2
+- motion match: motion-prompt-camera
+- Soviet montage: wikipedia-film-editing, wikipedia-montage
+- Kuleshov effect: wikipedia-film-editing, wikipedia-montage
+- intellectual montage: wikipedia-film-editing
+- training montage: motion-prompt-camera2, wikipedia-montage
+- supercut: wikipedia-film-editing, wikipedia-montage
+- fast cutting: wikipedia-film-editing, wikipedia-montage
+- hold frame: adobe-premiere-elements-glossary
+- slow-fast-slow: emilkowalski-animation-vocabulary
+- time remapping: adobe-premiere-elements-glossary
+- variable speed: avid-master-glossary-pdf
+- ramping: wikipedia-film-editing, wikipedia-cinematography
+- freeze-and-hold: adobe-premiere-elements-glossary
+- rough cut: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-film-editing
+- picture lock: wikipedia-film-editing
+- ripple edit: adobe-premiere-elements-glossary
+- slip edit: adobe-premiere-elements-glossary
+- slide edit: adobe-premiere-elements-glossary
+- B-roll: avid-master-glossary-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage
+- A-roll: avid-master-glossary-pdf, wikipedia-film-editing
+- typewriter effect: motion-prompt-motion
+- pop-up: avid-master-glossary-pdf
+- scale-in: emilkowalski-animation-vocabulary
+- spring animation: emilkowalski-animation-vocabulary
+- slide-in: emilkowalski-animation-vocabulary
+- drop shadow: avid-master-glossary-pdf
+- text box: avid-master-glossary-pdf
+- caption: h3-motion-graphics-type-catalog, wikipedia-kinetic-typography
+- subtitle: h3-motion-graphics-type-catalog, wikipedia-kinetic-typography
+- crawl: wikipedia-kinetic-typography
+- ticker: emilkowalski-animation-vocabulary, avid-master-glossary-pdf
+- nested composition: schoolofmotion-dictionary
+- chroma key: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-film-editing, wikipedia-cinematography
+- green screen: schoolofmotion-dictionary, avid-master-glossary-pdf
+- double exposure: adobe-premiere-elements-glossary, wikipedia-cinematography, wikipedia-montage
+- multiple exposure: wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage
+- mirror effect: avid-master-glossary-pdf
+- flash: snowfrost-sound-editing-rhythm, avid-master-glossary-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-motion-graphics, wikipedia-kinetic-typography
+- threshold: snowfrost-sound-editing-rhythm, 100x-cg-glossary, wikipedia-audio-mixing
+- mosaic: motion-prompt-motion2
+- wobble: motion-prompt-motion2
+- ease-in-out: emilkowalski-animation-vocabulary, 100x-cg-glossary
+- ripple: emilkowalski-animation-vocabulary, avid-master-glossary-pdf, adobe-premiere-elements-glossary
+- shockwave: wikipedia-cinematography
+- sunburst: wikipedia-color-grading
+- spotlight: avid-master-glossary-pdf
+- LUT: nodetool-filmmaking-knowledge, adobe-premiere-elements-glossary
+- colour correction: wikipedia-color-grading
+- saturation: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing
+- S-curve: 100x-cg-glossary
+- highlights: motion-prompt-motion, motion-prompt-motion2, 100x-cg-glossary, avid-master-glossary-pdf
+- black point: avid-master-glossary-pdf
+- white point: avid-master-glossary-pdf
+- tint: 100x-cg-glossary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography, wikipedia-color-grading
+- bleach bypass: wikipedia-cinematography
+- cross processing: wikipedia-cinematography
+- sepia: snowfrost-vocabulary-index
+- monochrome: wikipedia-cinematography
+- black and white: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography
+- high contrast: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography
+- sharpen: 100x-cg-glossary, wikipedia-color-grading
+- clarity: snowfrost-sound-editing-rhythm, avid-master-glossary-pdf, wikipedia-cinematography, wikipedia-audio-mixing
+- super-resolution: wikipedia-color-grading
+- black bars: adobe-premiere-elements-glossary
+- banding: emilkowalski-animation-vocabulary
+- broadcast graphics: h3-motion-graphics-type-catalog, wikipedia-motion-graphics
+- hit: snowfrost-sound-editing-rhythm, 100x-cg-glossary, schoolofmotion-dictionary, wikipedia-film-editing, wikipedia-cinematography, wikipedia-audio-mixing
+- build-up: wikipedia-montage
+- stutter: emilkowalski-animation-vocabulary
+- click: snowfrost-sound-editing-rhythm, schoolofmotion-dictionary, avid-master-glossary-pdf, wikipedia-audio-mixing
+- pop: motion-prompt-motion, emilkowalski-animation-vocabulary, 100x-cg-glossary, schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary
+- whistle: snowfrost-sound-editing-rhythm
+- vocal: h3-motion-graphics-type-catalog, wikipedia-audio-mixing
+- backing vocals: wikipedia-audio-mixing
+- vibrato: wikipedia-audio-mixing
+- piano: wikipedia-audio-mixing
+- bass: wikipedia-motion-graphics, wikipedia-kinetic-typography, wikipedia-audio-mixing
+- drums: wikipedia-cinematography, wikipedia-audio-mixing
+- snare: wikipedia-audio-mixing
+- key change: wikipedia-motion-graphics
+- edit point: avid-master-glossary-pdf
+- gain: avid-master-glossary-pdf, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing
+- level: snowfrost-vocabulary-index, snowfrost-shot-language, snowfrost-sound-editing-rhythm, motion-prompt-camera, motion-prompt-camera2, 100x-cg-glossary, schoolofmotion-dictionary, riot-motion-design-glossary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-film-editing, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing
+- limiter: wikipedia-audio-mixing
+- noise reduction: adobe-premiere-elements-glossary
+- noise gate: wikipedia-audio-mixing
+- low-pass filter: wikipedia-audio-mixing
+- high-pass filter: wikipedia-audio-mixing
+- band-pass filter: wikipedia-audio-mixing
+- mono: snowfrost-vocabulary-index, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-audio-mixing
+- surround: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-color-grading, wikipedia-audio-mixing
+- chorus effect: wikipedia-audio-mixing
+- phaser: wikipedia-audio-mixing
+- tremolo: wikipedia-audio-mixing
+- auto-tune: wikipedia-audio-mixing
+- sound perspective: snowfrost-sound-editing-rhythm
+- sound cue: snowfrost-shot-language, snowfrost-sound-editing-rhythm
+- cue sheet: snowfrost-sound-editing-rhythm
+- setup: snowfrost-shot-language, snowfrost-sound-editing-rhythm, 100x-cg-glossary, nodetool-filmmaking-knowledge, schoolofmotion-dictionary, avid-master-glossary-pdf, wikipedia-film-editing, wikipedia-cinematography
+- irony: snowfrost-sound-editing-rhythm, wikipedia-montage
+- parody: wikipedia-montage
+- pastiche: wikipedia-motion-graphics
+- parallelism: 100x-cg-glossary
+- nostalgia: wikipedia-cinematography
+- homage: wikipedia-montage
+- remix: adobe-premiere-elements-glossary, wikipedia-audio-mixing
+- highlight reel: adobe-premiere-elements-glossary
+- compilation: snowfrost-sound-editing-rhythm
+
+## Not found (unverified)
+
+big close-up, group shot, clean single, dirty single, over-the-hip shot, plan-sequence, helicopter shot, top-down shot, god's-eye view, canted frame, hero shot, shoulder-level shot, hip-level shot, knee-level shot, ground-level shot, through-the-window shot, keyhole shot, silhouette framing, multi-screen, pillarbox, windowbox, 9:16 vertical, 1:1 square, 2.39:1, safe area, title-safe area, action-safe area, crab move, crane down, lateral tracking shot, lead shot, trailing shot, snap zoom, slow zoom, creeping zoom, whip zoom, whip tilt, swish pan, flash pan, reveal pan, tilt down, camera roll, shaky cam, drone fly-through, FPV shot, slider move, parallax slide, 360-degree rotation, crop-in, digital reframing, Ken Burns effect, pan-and-scan, simulated camera move, telephoto lens, fisheye lens, anamorphic lens, tilt-shift lens, soft focus, pull focus, follow focus, focus stack, anamorphic flare, barrel distortion, pincushion distortion, lens breathing, swirl bokeh, rolling shutter, shutter angle, shutter speed, sensor noise, underexposure, blown highlights, crushed blacks, cut on movement, cut on dialogue, reaction cut, hidden cut, seamless cut, whip-pan transition, swish transition, zoom transition, spin transition, slide transition, page peel, flip transition, glitch transition, light leak transition, flash transition, white flash, dip to black, dip to white, fade to white, fade from black, film burn, iris in, clock wipe, barn door wipe, radial wipe, split wipe, star wipe, object wipe, smooth cut, form cut, shape cut, sound cut, concept cut, cheat cut, match dissolve, colour match, sound match, thematic match, pickup shot, classical montage, associative montage, parallel montage, intercutting, split-screen montage, time-lapse montage, music-video montage, rapid cutting, flash cut, stutter edit, strobe cut, beat-synced cut, hit frame, impact frame, extended hold, step printing, frame skipping, frame drop, boomerang, seamless loop, rewind effect, speed up, speed ramp up, speed ramp down, still-frame insertion, photo montage, assembly cut, fine cut, roll edit, three-point edit, four-point edit, overwrite edit, lift edit, extract edit, insert edit, lap dissolve, cold open, teaser, title card, end card, bumper, stinger transition, buffer shot, ultra slow motion, high-speed capture, overcranking, undercranking, pixel motion interpolation, near-freeze, crawl-speed motion, time slice, time freeze, per-letter animation, letter-by-letter reveal, word pop, overshoot pop, bounce-in, elastic animation, drop-in, wipe-in, fade-in text, blur-in, tracking-in, tracking-out, text tilt, rotated text, random rotation, jitter text, shake text, text glow, outer glow, stroke text, outline text, hand-drawn font, marker font, brush font, handwriting animation, write-on, text highlight, underline draw, strike-through animation, karaoke captions, lyric captions, word-highlight captions, animated captions, end title, credits roll, decode effect, glitch text, flicker text, neon text, 3D text, extruded text, text on path, text behind subject, depth text, text occlusion, tracked text, text collage, stacked type, typographic poster, cut-out lettering, ransom-note typography, precomp, luma key, difference key, subject isolation, background removal, background replacement, screen blend, multiply blend, add blend, soft light blend, light leak, film burn overlay, dust and scratches, film grain overlay, VHS effect, CRT effect, scanlines, TV static, analog glitch, datamosh, RGB split, channel shift, ghosting, duplicate layers, tile effect, zoom blur, radial blur, directional blur, gaussian blur, lens blur, motion trails, screen shake, strobe, colour flash, invert, solarize, duotone, tritone, halftone, scale animation, zoom punch, zoom pulse, bounce on beat, shake on beat, flash on beat, scale on beat, glow pulse, slow drift, idle motion, easing in, easing out, linear motion, hold keyframe, bezier easing, anticipation pop, speed lines, radial rays, confetti, sparkle, shine sweep, glint, lens streak, reveal wipe, shutter reveal, split reveal, curtain reveal, iris reveal, colour grade, primary correction, secondary correction, lift/gamma/gain, midtones, teal and orange, faded look, matte look, unsharp mask, denoise, upscale, stabilisation, warp stabiliser, crop and reframe, auto reframe, scale-to-fill, blurred background fill, mirrored fill, mixed frame rates, mixed resolutions, mixed aspect ratios, resolution mismatch, compression artefacts, interlacing artefacts, watermark, scoreboard graphic, channel logo, whoosh, sub drop, braam, stinger, swell, reverse cymbal, reverse reverb, cymbal crash, snare roll, drum fill, tape stop, record scratch, vinyl crackle, glitch sound, white-noise sweep, ding, shutter sound, crowd roar, stadium ambience, chant, cheering, applause, commentary, play-by-play, broadcast audio, lead vocal, ad-lib, call and response, refrain, melisma, a cappella, vocal chop, vocal sample, pitch-shifted vocal, slowed and reverb, sped-up version, nightcore, instrumental, organ, strings, pads, sub-bass, kick, hi-hat, claps, percussion, 808, arpeggio, chord progression, modulation, minor key, major key, tempo change, accelerando, ritardando, rubato, fermata, stop-time, cold ending, button ending, loop point, LUFS, peak level, de-esser, notch filter, shelf EQ, mid/side, spatialisation, binaural, reverb tail, plate reverb, hall reverb, room reverb, slapback, ping-pong delay, flanger, bit-crush, vocoder, pitch correction, formant shift, synchresis, added value, diegetic sound, non-diegetic sound, trans-diegetic sound, on-screen sound, underscore, needle drop, temp music, mickey-mousing, parallel scoring, anempathetic sound, sound motif, leitmotif, audio hook, hit point, spotting, lip sync, audio-led edit, picture-led edit, beat-matched edit, phrase-matched edit, lyric-matched edit, visual rhythm, sound-picture lock, music-driven pacing, silence under picture, audio dropout, inciting moment, rising action, climax, denouement, epilogue, prologue, tension and release, catharsis, dramatic irony, satire, quotation, callback, bookend structure, frame story, memorial, celebration, meme format, reaction edit, fan edit, hype edit, mixtape edit, AMV, velocity edit, cinematic edit, speed edit, edit culture, short-form vertical video, looping short, trend audio, sound-led meme, template edit

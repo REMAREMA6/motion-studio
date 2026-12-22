@@ -1,0 +1,634 @@
+ 
+ 
+ 
+     
+          
+	             
+             
+             
+             
+                 
+     
+ 
+ 
+ 
+	 
+ 
+ 
+ 
+
+ 
+ Motion Design, defined | RIOT creative agency glossary 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+		 
+				 
+				 
+				 
+			 
+			 
+							 
+			 
+	 
+ 
+
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+   
+ 
+ 
+ 
+ 
+ 
+   
+ 
+		 
+				 
+		 
+     
+    
+		 
+		 
+		 
+		
+
+
+		 
+		 
+		 
+
+		
+ 
+ 
+ 
+ 
+ 
+	 
+ 
+	         
+         
+             
+                 
+                     
+                         
+                                                     
+                                                 
+                                                     
+                                             
+                 
+                 
+                        RIOT: NYC Creative Agency    
+  
+	  Services  
+	  What is a Creative Agency?  
+  
+ 
+  Culture  
+  Creations    
+  
+	  All  
+	  Luxury  
+	  Fashion  
+	  Sports & Fitness  
+	  Beauty & Wellness  
+	  Business & Technology  
+	  Music & Entertainment  
+  
+ 
+  Journal  
+  Shop  
+  Friends  
+  Say Hi  
+                                                               
+                     
+                         
+                             
+                             
+                              
+                         
+                     
+                     
+                      
+                 
+                  
+             
+         
+     
+      
+      
+            
+
+	 
+				 
+			  Creative agency glossary    Video and Post-Production  
+			 Motion Design 
+			 Motion design is the craft of bringing graphic design into movement, animating type, shapes, illustration and interface elements so that they communicate over time rather than in a single frame. 			 
+				 Browse the glossary 
+				 Talk to RIOT 
+			 
+		 
+	 
+
+	 
+		 
+
+						 
+								 
+					 What is motion design? 
+					  Motion design is graphic design with a timeline. Where a designer composes a frame, a motion designer composes a sequence: how a logo arrives, how a chart builds, how a headline lands, how a product's features reveal themselves one by one. The material is the same as print and digital design (type, shape, color, image) but the dimension of time changes everything, because now the designer also controls pace, rhythm, easing and the order in which the audience sees things.  
+					  The field covers a lot. Title sequences and brand idents. Explainer films and product walkthroughs. Animated logos and social templates. Data visualization. The transitions and micro-interactions in an app. Kinetic typography. The common thread is that nothing is filmed; it is designed and then moved.  				 
+										 
+					  Why it matters  Why motion design matters  
+					  Screens are where brands live now, and screens move. A static logo on a phone looks inert next to one that arrives with intent, and a product feature explained in motion is understood faster than one explained in a paragraph. Motion design is how a brand's visual identity behaves, and behavior is as much a part of recognition as color or type.  It is also the most flexible production tool in a campaign. A motion piece can be re-versioned for every size, every language and every platform without a reshoot, which makes it the workhorse of social, digital advertising and anything that has to exist in twenty formats by Friday.  
+				 
+										 
+					 In practice 
+					 How motion design works in practice 
+					 
+						  01  Motion design begins as design. A brief becomes a script or a content outline, then style frames: still images that establish the look, the palette, the type and the level of detail. A storyboard or an animatic follows, blocking out the timing with rough movement and the audio, so that the structure is approved before the expensive work starts.    02  Animation comes next, built in motion graphics software, with the designer refining the easing, the transitions and the relationship between elements until the piece feels inevitable. Sound design is added, because motion without sound feels unfinished, and the piece is exported in every format the campaign needs. Revisions are easiest at the animatic stage and most expensive at the end.  					 
+				 
+										 
+					 At RIOT 
+					 Motion design at RIOT 
+					  The new identity trailer we made for  the Washington Commanders  was, at its core, a motion design problem: a new name and a new mark introduced to an audience in a way that felt like the team rather than a slideshow. That is what motion design does for an identity. It gives a static system a way of moving.  
+					  See the work  →   
+				 
+										 
+					 Watch out 
+					 What people get wrong about motion design 
+					  Treating it as decoration. Motion that exists to be busy competes with the message; motion that explains, emphasizes or guides makes the message land. Every movement should have a reason. The other mistake is skipping the animatic. Clients who approve style frames and then see finished animation for the first time tend to ask for changes that would have taken an hour at the rough stage and take days at the end.  
+				 
+										 
+					 Related terms 
+					  Motion Graphics  Motion Graphics Designer  Kinetic Typography  Animation (2D and 3D)  
+				 
+									 
+			
+						 
+				 Questions 
+				 People also ask 
+								  What is the difference between motion design and animation?     Animation is the broader craft of making anything move, including characters and stories. Motion design is animation applied to graphic design: type, logos, interfaces, information. A motion designer is a designer first; a character animator is a performer first. 
+  
+								  What does a motion designer do?     Takes a brief, a script or a brand system and turns it into moving graphics: style frames, storyboards, animation, and the exports for every platform. Many also handle sound design and the templating that lets a brand produce variations quickly. 
+  
+								  How long does a motion design project take?     A short animated logo takes days; a sixty-second explainer with custom illustration takes several weeks, most of it in design and animatic approval. Projects move fastest when the script is final before design starts and the feedback happens at the animatic stage. 
+  
+							 
+			
+						 
+				 Next to it in the glossary 
+				 More Video and Post-Production terms 
+				 
+										   Mixing  Mixing is the stage of audio post-production where dialogue, music, effects and atmospheres are balanced, placed and shaped into a single finished soundtrack.   
+										   Motion Capture Cinematography  Motion capture cinematography is the craft of recording real human or camera movement as data and using it to drive digital characters, virtual cameras and effects that move the way the real thing did.   
+										   Motion Control Rig  A motion control rig is a motorized camera support that stores a camera move as data and replays it exactly, so every take follows the same path at the same speed.   
+										   Motion Graphics Design  Motion graphics design is the craft of animating type, shapes, illustration and imagery to carry a message on screen, from a title sequence to a product explainer to a logo that moves.   
+										   Motion Path Programming  Motion path programming is the plotting of a camera's or an animated element's movement through space as a defined, repeatable path, so a move can be timed to the frame and performed exactly the same way every time.   
+										   Motion-Controlled Camera Systems  A motion-controlled camera system is a computer-driven rig that moves a camera along a programmed path, so the same move can be repeated exactly, take after take.   
+									 
+				  Every Video and Post-Production term  →   
+			 
+			
+						 
+				 In the work 
+				 Where it shows up 
+				 
+										 
+						   
+						 Coach: Planting Trees in a Market Full of Grass 
+						 Coach · 2026 
+					 
+										 
+						   
+						 Bogg: GO TOTE, Goes Wherever You Go 
+						 Bogg · 2026 
+					 
+										 
+						   
+						 e.l.f. Mirror Mix 
+						 Day One Agency · 2026 
+					 
+									 
+																  All 134 motion graphics projects  →   
+							 
+			
+						 
+				 From the journal 
+				 Read around it 
+				 
+										 
+						   
+						 Alexander Girard: Revolutionizing Mid-Century Modern Design Through Color and Culture 
+						 Architecture · Sep 2024 
+					 
+										 
+						   
+						 Unveiling the Power of Graphic Design Services in Digital Storytelling 
+						 Behind The Scenes · Jul 2024 
+					 
+										 
+						   
+						 Revolutionizing the Reel: Cinematic Motion Control Robots and the Cinebot Mini 
+						 Featured · Nov 2023 
+					 
+									 
+				  The journal  →   
+			 
+			
+						 
+				 
+									  Previous  Motion Control Rig  Video and Post-Production  
+									  Next  Motion Graphics  Content and Creative Development  
+								 
+			 
+
+		 
+
+		 
+			 
+				 
+					 Search the glossary 
+					    →  
+				 
+
+				 
+					 A to Z 
+					 
+													  A  
+														  B  
+														  C  
+														  D  
+														  E  
+														  F  
+														  G  
+														  H  
+														  I  
+														  J  
+														  K  
+														  L  
+														  M  
+														  N  
+														  O  
+														  P  
+														  Q  
+														  R  
+														  S  
+														  T  
+														  U  
+														  V  
+														  W  
+														  X  
+														  Y  
+														  Z  
+														  #  
+												 
+				 
+
+								 
+					 By subject 
+					 
+												  Advertising and Marketing 65   
+												  Branding and Identity 35   
+												  Business and Clients 39   
+												  Content and Creative Development 58   
+												  Core Concepts 57   
+												  Digital Marketing and Strategy 52   
+												  Finance and Billing 72   
+												  Miscellaneous 9   
+												  Project Management and Workflow 95   
+												  Public Relations and Outreach 20   
+												  Roles and Job Titles 87   
+												  SEO and Analytics 283   
+												  Social Media and Engagement 31   
+												  Technology and Innovation 40   
+												  Video and Post-Production 79   
+												  Web, UX/UI, and Design 72   
+											 
+				 
+							 
+		 
+	 
+
+		 
+		 		  
+			 
+				 Talking the talk is one thing 
+				 We make the work. 
+				 RIOT is a creative agency and production studio in New York. Strategy, brand, film, photography, design and the campaigns that carry them, made by one team. A few lines is enough to start: we read every brief the same day. 
+			 
+			 
+ 
+       
+ 
+       
+ 
+  Leave this empty      
+	   Your name * 
+       Your email * 
+     
+	 
+ 
+   Company or brand 
+     
+ 
+ 
+	   What do you need? * 
+   A campaign  A rebrand or new identity  A film, documentary or series  Photography  Animation or motion  Social content  A website or digital product  A sizzle reel  Something else       When do you need it? 
+     
+	 
+ 
+ 
+	 Footage
+	 
+	       We have footage       We need a shoot       Some of both     
+	 
+ 
+   Anything we should watch first? 
+     
+ 
+   Tell us about it 
+      
+ 
+       Keep me posted. New work lands here first.      
+ 
+   
+ 
+ 
+ 
+		  
+	 
+	 
+
+
+
+      
+
+	 
+ 
+
+	 
+		 
+			  
+		 
+		 
+			  Inspired?  
+			 
+				 Join the list and the new work finds you first: films, campaigns and the odd idea from our  creative agency .  Got a project?  Say hi →   
+				 
+ 
+       
+ 
+       
+ 
+  Leave this empty        Your email * 
+     
+ 
+       Keep me posted. New work lands here first.     
+ 
+  
+   
+ 
+ 
+ 
+			 
+		 
+	 
+
+	 
+		                                                                                                                          	 
+
+	 
+		 
+			   
+			 Get creatively inspired  →  
+			 
+				 New Noize 
+				 Shuffle Classics 
+				 Genres 
+				 Directors 
+			 
+		 
+	 
+
+	 
+	 
+		 
+			 
+								 Around RIOT 
+								 Our creations 
+								 Our friends 
+								 Services 
+								 Sizzle reels 
+								 Journal 
+								 Shop 
+								 Say hi 
+							 
+			 
+				 Creative inspiration 
+								 
+					 					 
+						 From the journal 
+						 The Lazy Man’s Load 
+						 Oct 2026  →  
+					 
+				 
+								 
+					 					 
+						 From the journal 
+						 Stanley Donwood, Thom Yorke and the Good Librarian 
+						 Oct 2026  →  
+					 
+				 
+								 
+					 					 
+						 From the journal 
+						 When MTV stopped playing music, we didn’t 
+						 Mar 2026  →  
+					 
+				 
+								 
+					 					 
+						 From the journal 
+						 The RIOT Doctrine: 5 Things I Wish Someone Told Me When I Started 
+						 Mar 2026  →  
+					 
+				 
+							 
+			 
+				 Our creative agency 
+				 
+					  
+					 Open in Google Maps ↗ 
+				 
+				 438 W 37th St New York, NY 10018 
+				     in New York 
+				   
+			 
+		 
+
+		 
+			 Back the RIOT, buy a tee 
+			 
+				 
+					   
+					 vandal_ is our collection of creative gear: tees, tools and drops made by RIOT for the people who make things. 
+					 Shop at vandal_  →  
+				 
+				  
+			 
+		 
+
+		 
+			   © 2012–2026 RIOT Creative Agency  
+			 
+								    
+								    
+								    
+								    
+								    
+								    
+								    
+							 
+		 
+		 
+						 Glossary 
+						 Sitemap 
+						 Privacy 
+						 Terms 
+						 LLM info 
+						 Carbon neutral site 
+						 Cookie settings 
+		 
+	 
+	 
+ 
+ 
+	 
+	
+
+    	 
+				 
+			  Featured Work  
+			     2026   Bogg: GO TOTE, Goes Wherever You Go       2026   e.l.f. Mirror Mix       2026   AltSounds: The Music Video Channel, Reborn       2026   Bogg: Real Life, Worry Free       2026   Bleed Electric: Gravity (Official Music Video)       Documentary   Kate Hawley: The First Part Is the Dreaming    
+		 
+		
+				 
+			  From the Journal  
+			      Claudio Sanchez of Coheed and Cambria: The Music Feeds the Story  Dec 11, 2026        The Weight in Your Left Hand: The Art of Reading Physical Books  Dec 7, 2026        We Fed the Machine  Dec 4, 2026        The First Piece  Dec 4, 2026        What We Saw While It Was Here  Dec 2, 2026        Maynard James Keenan and the Discipline of Becoming Impossible to Categorize  Dec 1, 2026    
+		 
+		
+		
+		 
+			  Find Us  
+			 438 W 37th St, Hudson Yards New York, NY 10018 
+		 
+		 
+							    
+							    
+							    
+							    
+							    
+							    
+					 
+		 
+			  —  New York  
+			  —  London  
+			  —  Amsterdam  
+			  —  Tokyo  
+		 
+	 
+	 
+ 
+	 
+ 
+     
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+	 
+	 
+	 
+ 
+ 
+ 
+ 
