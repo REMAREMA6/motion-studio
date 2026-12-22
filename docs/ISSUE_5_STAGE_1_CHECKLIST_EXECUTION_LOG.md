@@ -97,3 +97,12 @@ All **91/91 Category C names** were reviewed. Outcome counts:
 The LOVE graphic is baked into the single video track. Its visible typography, type-on progression, compositing, glow, blur, motion blur, opacity fade, staging and spacing were assessed. Production methods such as masks/mattes, stroke paths, blend modes and exact keyframe behaviour were not claimed from the flattened output. Continuous playback remained unavailable.
 
 See [Category C item-by-item audit](./ISSUE_5_CATEGORY_C_MOTION_GRAPHICS_VFX_AUDIT.md). **Cumulative progress: 205/390 names reviewed (52.6%).** Categories D–F remain.
+
+## Execution pass 4 — Category D completed
+
+All **38/38 Category D names** were reviewed. Outcome counts:
+- observed and supported: 17
+- unresolved: 4
+- not assessable from this clip: 3
+- not observed after adequate inspection: 14
+See [Category D item-by-item audit](./ISSUE_5_CATEGORY_D_COMPOSITION_LIGHTING_COLOUR_AUDIT.md). **Cumulative progress: 243/390 names reviewed (62.3%).** Categories E–F remain.
