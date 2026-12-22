@@ -1,397 +1,416 @@
 # Issue #5 — Stage 1 complete-name verification checklist
 
-**Source:** `docs/VIDEO_ELEMENT_NAME_INDEX_AND_IDENTIFICATION_ART.md` on `add-sonar-video`.
-**Recognition method:** follow Stage 2: describe neutrally → determine scope → compare candidate names → inspect lead-in/event/aftermath → test nearest alternative → record confidence → state story/audience function separately.
-**Rule:** `[x]` means checked against the actual video and evidence recorded. `[ ]` means not yet checked. A tool output alone does not confirm an artistic label. Do not mark absence unless the relevant full sequence/audio was inspected.
-**Current status:** INCOMPLETE. Existing automated run only established candidate scene boundaries and basic frame/audio measurements; it did not validate every Stage 1 name.
+**Vocabulary source:** `docs/VIDEO_ELEMENT_NAME_INDEX_AND_IDENTIFICATION_ART.md` on `add-sonar-video`.
+**Counting rule:** the Stage 1 index contains 423 category placements. 33 are repeated names across categories, leaving **390 unique names**. This checklist records each unique name once and preserves every category in which it appears.
+**Recognition rule:** use Stage 2: describe neutrally → decide scope → compare candidate names → inspect lead-in/event/aftermath → test the nearest alternative → record confidence → explain story/audience function separately.
+**Ticking rule:** tick only after inspecting the actual video and recording evidence. A tool candidate is not automatically a confirmed artistic label. Use “not assessable” rather than “absent” where the video or available evidence cannot establish the term.
+**Status:** IN PROGRESS. Only hard cut has prior candidate evidence; all other names remain unchecked pending term-by-term inspection.
 
-## A. Camera, framing, and cinematography
+## Checklist (390 unique Stage 1 names)
 
-### Shot scale
-- [ ] **extreme wide/long shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **wide shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **full shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **medium shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **medium close-up** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **close-up** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **extreme close-up** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **insert shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cut-in** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cutaway** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
+- [ ] **extreme wide/long shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **wide shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **full shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **medium shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **medium close-up** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **close-up** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **extreme close-up** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **insert shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cut-in** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cutaway** — Categories: A. Camera, framing, and cinematography; B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **establishing shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **master shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **two-shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **over-the-shoulder** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **point-of-view (POV)** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **bird's-eye view** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **worm's-eye view** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **high angle** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **low angle** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Dutch angle** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **profile** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **frontal composition** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pan** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **tilt** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **tracking/dolly** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **push-in** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pull-out** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **crane/boom** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **handheld** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Steadicam/gimbal movement** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **orbit** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **whip pan** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **crash zoom** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rack focus** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **zoom** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **static/locked-off shot** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **one-er/oner** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **shallow/deep depth of field** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **selective focus** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **split diopter** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **lens distortion** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **compression** — Categories: A. Camera, framing, and cinematography; E. Sound, music, rhythm, and soundtrack construction; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **bokeh** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **focus breathing** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reframing** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reveal** — Categories: A. Camera, framing, and cinematography; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **occlusion** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **foreground wipe** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **screen direction** — Categories: A. Camera, framing, and cinematography; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **headroom** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **lead room** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **negative space** — Categories: A. Camera, framing, and cinematography; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **depth staging** — Categories: A. Camera, framing, and cinematography. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [x] **Hard cut** — Categories: Editing, transitions, and temporal construction. Evidence: candidate boundaries from PySceneDetect AdaptiveDetector and ContentDetector, cross-checked against sampled frames; eight likely hard-cut boundaries reported in the Stage 3 run. Method: inspect adjacent frames for abrupt shot-content replacement and compare detector outputs. Stage 2 distinction: test against flash/rapid motion/graphic change and inspect the full boundary. Confidence: likely, not individually confirmed as final edit labels. Timestamps/evidence details must be attached from the run report.
+- [ ] **straight cut** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **fade-in** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **fade-out** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **dissolve** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cross-dissolve** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **wipe** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **dip to colour** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **iris** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **J-cut** — Categories: B. Editing, transitions, and temporal construction; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **L-cut** — Categories: B. Editing, transitions, and temporal construction; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **combined J+L** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sound bridge** — Categories: B. Editing, transitions, and temporal construction; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **music bridge** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **dialogue bridge** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **other-source bridge** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **match cut** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **graphic match** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **match-on-action** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **eyeline match** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **action match** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **screen-direction match** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **shot/reverse-shot** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **180-degree rule** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **30-degree rule** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **insert** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **jump cut** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **smash cut** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **contrast cut** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **collision montage** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **discontinuous editing** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **deliberate axis break** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **freeze frame** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **slow motion** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **fast motion** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **speed ramp** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **time-lapse** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hyperlapse** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reverse motion** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **freeze** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **frame hold** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **optical-flow interpolation** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **echo/trails** — Categories: B. Editing, transitions, and temporal construction; C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **time displacement** — Categories: B. Editing, transitions, and temporal construction; C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **ellipsis** — Categories: B. Editing, transitions, and temporal construction; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **flashback** — Categories: B. Editing, transitions, and temporal construction; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **flash-forward** — Categories: B. Editing, transitions, and temporal construction; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **parallel editing** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cross-cutting** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **repetition** — Categories: B. Editing, transitions, and temporal construction; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **loop** — Categories: B. Editing, transitions, and temporal construction; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **temporal compression/expansion** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cutting on the beat** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cutting on action** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rhythmic montage** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **metric/rhythmic/tonal/overtonal montage** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **acceleration** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **deceleration** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pause** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hold** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **staccato cutting** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **long take** — Categories: B. Editing, transitions, and temporal construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **position/translation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **scale** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rotation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **anchor/pivot** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **skew** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **perspective** — Categories: C. Motion graphics, animation, and visual effects; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **2D/3D camera movement** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **mask reveal** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **matte reveal** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **track matte** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **luma matte** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **alpha matte** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **clipping** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **wipe-on** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **draw-on** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **stroke reveal** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **line reveal** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **shape reveal** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **kinetic typography** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **type-on** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **character/word/line animation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **tracking animation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **text morph** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **text displacement** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **text masking** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **title build** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **lower-third animation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **shape morph** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **path animation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **trim paths** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **stroke animation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **shape repeater** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **booleans** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **procedural patterns** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **geometric transitions** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **keying** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rotoscoping** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **matte painting** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **compositing** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **blending modes** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **opacity animation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **light wrap** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **glow** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **bloom** — Categories: C. Motion graphics, animation, and visual effects; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **lens flare** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **chromatic aberration** — Categories: C. Motion graphics, animation, and visual effects; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **vignette** — Categories: C. Motion graphics, animation, and visual effects; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **grain** — Categories: C. Motion graphics, animation, and visual effects; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **halation** — Categories: C. Motion graphics, animation, and visual effects; D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **blur** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **distortion** — Categories: C. Motion graphics, animation, and visual effects; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **displacement** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **glitch** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **particle system** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **emitter** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **turbulence** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **trails** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **fluid/smoke/fire simulation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **debris** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sparks** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cloth** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rigid-body dynamics** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **motion blur** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **frame blending** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **optical flow** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **frame interpolation** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **strobing** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **posterization** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pixel sorting** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **parallax** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **depth map** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **projection mapping** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **camera projection** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **2.5D layers** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **volumetrics** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reflections** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **refractions** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **shadows** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **environment lighting** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **anticipation** — Categories: C. Motion graphics, animation, and visual effects; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **follow-through** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **overlap** — Categories: C. Motion graphics, animation, and visual effects; E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **squash and stretch** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **easing** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **overshoot** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **settle** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **secondary action** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **arcs** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **staging** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **timing** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **spacing** — Categories: C. Motion graphics, animation, and visual effects. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rule of thirds** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **symmetry** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **asymmetry** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **leading lines** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **framing within frame** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **depth layers** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **balance** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **visual hierarchy** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **visual weight** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **visual motif** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **key/fill/backlight** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **three-point lighting** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **high-key** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **low-key** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **chiaroscuro** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Rembrandt lighting** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **silhouette** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **practical lighting** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **motivated lighting** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hard/soft light** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rim/kicker light** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **bounce light** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **volumetric light** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **palette** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **colour contrast** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **complementary/analogous schemes** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **colour script** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **warm/cool contrast** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **selective colour** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **colour grading** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **split toning** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **desaturation** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hue shift** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **colour isolation** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **texture** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **diffusion** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sharpening** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **film emulation** — Categories: D. Composition, lighting, colour, and visual design. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **dialogue** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **voice-over** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **narration** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **ADR** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **production/location sound** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Foley** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hard effects** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **designed sound effects** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **impacts** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **whooshes** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **risers** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hits** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **stingers** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **drones** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **textures** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **transitions** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **ambience** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **room tone** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **environmental sound** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **crowd** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **atmospheres** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **diegetic** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **non-diegetic** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **source music** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **score** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **subjective sound** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **off-screen sound** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **synchronous and asynchronous sound** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **beat** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pulse** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **tempo** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **BPM** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **meter/time signature** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **subdivision** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **bar** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **phrase** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **downbeat** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **upbeat** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **syncopation** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **accent** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **swing** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **groove** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **ostinato** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **motif** — Categories: E. Sound, music, rhythm, and soundtrack construction; F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rhythmic pattern** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **intro** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **verse** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **chorus** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **bridge** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pre-chorus** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **breakdown** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **drop** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **build** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **outro** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **turnaround** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **fill** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pickup** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cadence** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **transition phrase** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **musical arrangement** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **orchestration** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **instrumentation** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **layering** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **counter-rhythm** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **polyrhythm** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rhythmic displacement** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **variation** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sampling** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **mashup** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **medley** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **collage** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **stem** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **splice** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **edit** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **time-stretch** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **pitch-shift** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **stacking** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **crossfade** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **hard edit** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reordering** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **filtering** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **EQ** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **ducking** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sidechain** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **panning** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **stereo width** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reverb** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **delay** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **transient shaping** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **prelap** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **postlap** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **audio match** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **audio counterpoint** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **audio-visual synchronisation** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sync point** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **impact sync** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rhythmic alignment** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **silence** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **drop-out** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **mute** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **noise floor** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **dynamic contrast** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **density curve** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **crescendo** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **decrescendo** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **fade** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **tail** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **decay** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **transient** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **sustain** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **envelope** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **point of audition/listening point** — Categories: E. Sound, music, rhythm, and soundtrack construction. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Hook** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **withheld information** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **foreshadowing** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **payoff** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reversal** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **escalation** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **resolution** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **cliffhanger** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **loop ending** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **in medias res** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **parallel narrative** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **non-linear chronology** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **subjective viewpoint** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **unreliable perspective** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Juxtaposition** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **analogy** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **contrast** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **visual metaphor** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **symbolic repetition** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **thematic echo** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **Orientation** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **attention routing** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **information release** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **suspense** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **surprise** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **emotional beat** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **reaction** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **consequence** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **causal continuity** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **comparison** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **accumulation** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **association** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **rhythmic intensification** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
+- [ ] **emotional progression** — Categories: F. Narrative and audiovisual functions. Result: NOT CHECKED. Observation/method: pending. Timestamp/evidence: pending. Stage 2 cue and nearest alternative: pending. Confidence/function: pending.
 
-### Composition and viewpoint
-- [ ] **establishing shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **master shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **two-shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **over-the-shoulder** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **point-of-view (POV)** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **bird's-eye view** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **worm's-eye view** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **high angle** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **low angle** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **Dutch angle** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **profile** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **frontal composition** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
+## Required record for every checked item
 
-### Camera movement
-- [ ] **pan** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **tilt** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **tracking/dolly** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **push-in** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **pull-out** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **crane/boom** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **handheld** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **Steadicam/gimbal movement** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **orbit** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **whip pan** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **crash zoom** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rack focus** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **zoom** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **static/locked-off shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **one-er/oner** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
+1. Timestamp or interval.
+2. Neutral description of what is seen/heard.
+3. Exact tool and/or human observation method used.
+4. Stage 2 identifying cue that supports the name.
+5. Nearest alternative tested and why it was rejected or retained.
+6. Confidence: confirmed, likely, possible, or unresolved.
+7. Separate explanation of possible story/audience function.
 
-### Lens and focus
-- [ ] **shallow/deep depth of field** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **selective focus** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rack focus** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **split diopter** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **lens distortion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **compression** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **bokeh** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **focus breathing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
+Where a flattened video shows the result but cannot reveal the production method, record **visible result identified / production method unresolved**.
 
-### Framing behaviour
-- [ ] **reframing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **occlusion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **foreground wipe** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **screen direction** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **headroom** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **lead room** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **negative space** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **depth staging** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
+## Coverage rule
 
-## B. Editing, transitions, and temporal construction
-
-### Basic transitions
-- [ ] **hard cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **straight cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **fade-in** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **fade-out** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **dissolve** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cross-dissolve** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **wipe** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **dip to colour** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **iris** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Split edits and bridges
-- [ ] **J-cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **L-cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **combined J+L** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **sound bridge** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **music bridge** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **dialogue bridge** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **other-source bridge** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Continuity and matching
-- [ ] **match cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **graphic match** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **match-on-action** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **eyeline match** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **action match** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **screen-direction match** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **shot/reverse-shot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **180-degree rule** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **30-degree rule** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **insert** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cutaway** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Discontinuity and contrast
-- [ ] **jump cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **smash cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **contrast cut** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **collision montage** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **discontinuous editing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **deliberate axis break** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **freeze frame** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Time manipulation
-- [ ] **slow motion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **fast motion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **speed ramp** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **time-lapse** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **hyperlapse** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **reverse motion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **freeze** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **frame hold** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **optical-flow interpolation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **echo/trails** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **time displacement** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **ellipsis** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **flashback** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **flash-forward** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **parallel editing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cross-cutting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **repetition** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **loop** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **temporal compression/expansion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Rhythm and pacing
-- [ ] **cutting on the beat** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cutting on action** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rhythmic montage** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **metric/rhythmic/tonal/overtonal montage** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **acceleration** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **deceleration** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **pause** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **hold** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **staccato cutting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **long take** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-## C. Motion graphics, animation, and visual effects
-
-### Transform motion
-- [ ] **position/translation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **scale** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rotation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **anchor/pivot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **skew** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **perspective** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **2D/3D camera movement** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Reveals and masks
-- [ ] **mask reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **matte reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **track matte** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **luma matte** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **alpha matte** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **clipping** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **wipe-on** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **draw-on** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **stroke reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **line reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **shape reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Typography motion
-- [ ] **kinetic typography** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **type-on** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **character/word/line animation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **tracking animation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **text morph** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **text displacement** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **text masking** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **title build** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **lower-third animation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Shape and graphic animation
-- [ ] **shape morph** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **path animation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **trim paths** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **stroke animation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **shape repeater** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **booleans** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **procedural patterns** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **geometric transitions** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Compositing and optical effects
-- [ ] **keying** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rotoscoping** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **matte painting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **compositing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **blending modes** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **opacity animation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **light wrap** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **glow** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **bloom** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **lens flare** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **chromatic aberration** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **vignette** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **grain** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **halation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **blur** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **distortion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **displacement** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **glitch** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Particles and simulations
-- [ ] **particle system** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **emitter** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **turbulence** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **trails** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **fluid/smoke/fire simulation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **debris** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **sparks** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cloth** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rigid-body dynamics** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Temporal image effects
-- [ ] **motion blur** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **frame blending** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **optical flow** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **frame interpolation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **strobing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **echo/trails** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **posterization** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **time displacement** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **pixel sorting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### 3D and spatial effects
-- [ ] **parallax** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **depth map** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **projection mapping** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **camera projection** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **2.5D layers** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **volumetrics** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **reflections** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **refractions** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **shadows** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **environment lighting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Animation principles
-- [ ] **anticipation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **follow-through** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **overlap** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **squash and stretch** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **easing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **overshoot** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **settle** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **secondary action** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **arcs** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **staging** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **timing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **spacing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-## D. Composition, lighting, colour, and visual design
-
-### Composition
-- [ ] **rule of thirds** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **symmetry** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **asymmetry** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **leading lines** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **framing within frame** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **depth layers** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **balance** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **visual hierarchy** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **negative space** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **visual weight** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **screen direction** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **visual motif** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Lighting
-- [ ] **key/fill/backlight** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **three-point lighting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **high-key** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **low-key** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **chiaroscuro** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **Rembrandt lighting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **silhouette** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **practical lighting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **motivated lighting** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **hard/soft light** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rim/kicker light** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **bounce light** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **volumetric light** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Colour
-- [ ] **palette** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **colour contrast** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **complementary/analogous schemes** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **colour script** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **warm/cool contrast** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **selective colour** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **colour grading** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **split toning** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **desaturation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **hue shift** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **colour isolation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Image treatment
-- [ ] **texture** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **grain** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **halation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **bloom** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **diffusion** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **vignette** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **sharpening** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **chromatic aberration** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **film emulation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-## E. Sound, music, rhythm, and soundtrack construction
-
-### Sound-source and role vocabulary
-- [ ] **dialogue, voice-over, narration, ADR, production/location sound, Foley, hard effects, designed sound effects, impacts, whooshes, risers, hits, stingers, drones, textures, transitions, ambience, room tone, environmental sound, crowd, atmospheres, diegetic, non-diegetic, source music, score, subjective sound, off-screen sound, synchronous and asynchronous sound** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Music and rhythmic vocabulary
-- [ ] **beat, pulse, tempo, BPM, meter/time signature, subdivision, bar, phrase, downbeat, upbeat, syncopation, accent, swing, groove, ostinato, motif, rhythmic pattern, intro, verse, chorus, bridge, pre-chorus, breakdown, drop, build, outro, turnaround, fill, pickup, cadence, transition phrase, musical arrangement, orchestration, instrumentation, layering, counter-rhythm, polyrhythm, rhythmic displacement, repetition, variation, sampling, mashup, medley, collage, stem, loop, splice, edit, time-stretch, pitch-shift** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Soundtrack editing and mixing vocabulary
-- [ ] **layering, stacking, overlap, crossfade, hard edit, splice, loop, repetition, reordering, time-stretch, pitch-shift, filtering, EQ, compression, ducking, sidechain, panning, stereo width, reverb, delay, distortion, transient shaping, sound bridge, J-cut, L-cut, prelap, postlap, audio match, audio counterpoint, audio-visual synchronisation, sync point, impact sync, rhythmic alignment, silence, drop-out, mute, noise floor, dynamic contrast, density curve, crescendo, decrescendo, fade, tail, decay, transient, sustain, envelope, perspective, point of audition/listening point** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-## F. Narrative and audiovisual functions
-
-### Narrative and audiovisual functions
-- [ ] **Hook** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **reveal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **withheld information** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **foreshadowing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **payoff** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **reversal** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **escalation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **resolution** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **cliffhanger** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **loop ending** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Narrative and audiovisual functions
-- [ ] **Flashback** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **flash-forward** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **in medias res** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **parallel narrative** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **non-linear chronology** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **subjective viewpoint** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **unreliable perspective** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **ellipsis** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Narrative and audiovisual functions
-- [ ] **Juxtaposition** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **analogy** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **contrast** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **visual metaphor** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **motif** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **symbolic repetition** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **thematic echo** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Narrative and audiovisual functions
-- [ ] **Orientation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **attention routing** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **information release** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **suspense** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **anticipation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **surprise** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **emotional beat** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **reaction** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **consequence** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **causal continuity** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-### Narrative and audiovisual functions
-- [ ] **Montage functions: comparison** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **accumulation** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **compression** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **association** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **rhythmic intensification** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-- [ ] **emotional progression** — Result: NOT CHECKED; observation/tool: pending; evidence/timestamp: pending; Stage 2 distinction/function: pending.
-
-## Existing evidence to carry forward (not a complete check)
-
-- [x] Candidate hard-cut boundaries were generated by independent scene detectors and compared with the earlier manual sampled-frame review. These are **likely hard cuts**, not a complete edit taxonomy validation. Evidence: Stage 3 report from Actions run #50854793822.
-- [ ] All other editing names: not individually checked yet.
-- [ ] Camera/framing/lens names: not individually checked yet.
-- [ ] Motion graphics/animation/VFX names: not individually checked yet.
-- [ ] Composition/lighting/colour names: not individually checked yet.
-- [ ] Sound/music/rhythm names: not perceptually checked across the full soundtrack yet.
-- [ ] Narrative/audiovisual-function names: not checked across the full sequence yet.
-
-## Required evidence record per checked item
-
-For each `[x]` item, add: (1) timestamp or interval; (2) neutral observation; (3) exact tool and/or human observation method; (4) Stage 2 identifying cue used; (5) nearest alternative tested and why it was rejected; (6) confidence; (7) separate story/audience function. If the video cannot reveal the production method, record **visible result identified / method unresolved**. If not assessable from this clip, record **not assessable**, not absent.
-
-**This checklist is a working verification record, not a claim that every term occurs in the video.**
+Every one of the 390 unique names above must receive an explicit result: observed and supported, not observed after adequate inspection, or not assessable from this clip. Do not silently skip names. The checklist is a working verification record, not a claim that every technique occurs in this video.
