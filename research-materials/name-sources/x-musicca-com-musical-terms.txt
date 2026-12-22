@@ -1,0 +1,726 @@
+ 
+ 
+	 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 Italian musical terms | Musicca 
+		 
+		 
+		 
+		 
+
+		 
+		 
+		 
+		 
+		 
+		  
+	 
+	 
+		 
+			 
+				 
+					 
+						 
+							 
+								 
+							 
+						 	
+						    Exercises    Instruments    Tools    More        Lessons    Dictionary    Schools    About        
+						 
+							                                                                                              							
+							 
+								 
+									 
+										  
+									 
+								 
+								 
+									 
+										 
+											     Bahasa Indonesia        Български        Dansk        Deutsch        English        Español        Français        한국어        हिन्दी        Italiano        日本語        Polski        Português        Русский        Svenska        Tiếng Việt        Türkçe        Українська        简体中文        繁體中文   
+										 
+									 
+								 
+							 
+														
+							 
+								 
+									  Menu  
+								 
+							 
+							 
+								 
+									  Create account    Log in  
+								 
+							 
+													 
+					 
+				 
+			 
+			 
+				 
+					  Create account    Log in    Exercises    Notes    Rhythms    Intervals    Chords    Scales    Key signatures    Instruments    Genres          Instruments    Piano    Synthesizer    Guitar    Bass guitar    Ukulele    Violin    Drum kit    Drum machine    Glockenspiel    Xylophone          Tools    Chord player    Metronome    Tuner    Note finder    Interval finder    Chord finder    Scale finder    Circle of fifths    Musical terms    Interval song chart    Staff paper          Lessons    Notes    The staff    Clefs    Accidentals    Intervals    Chords    Scales    Keys          Dictionary    Search    English terms    Italian terms    French terms    German terms    Latin terms          Schools    Create class        Introduction    Help          About    Company    Mission    Contribute    Press    Contact    Help        
+				 
+			 
+		 
+		 
+	     
+											 
+					 
+						 
+							 
+								 
+								     
+						 
+							  Tools  
+                         
+ 
+									  
+             Equipment         
+				 
+					  Chord player    Metronome    Tuner  
+				  
+ 
+             Finders         
+				 
+					  Note finder    Interval finder    Chord finder    Scale finder  
+				  
+ 
+             Other         
+				 
+					  Circle of fifths    Musical terms    Interval song chart    Staff paper  
+				  
+ 
+								 
+															 
+																					 
+								
+								
+	 
+		 
+												 
+							 
+					Italian musical terms				 
+														 
+																																			
+				 
+					 
+						 Italian words are commonly used in music notation to instruct performers on how to play a piece of music. First used by 17th-century Italian composers, the terminology has since spread to the rest of the world. This page covers the most common terms. A full list of more than 6,000 terms can be found in the  dictionary . 
+
+	 
+		 Contents 
+		 
+			  Tempo  
+			  Dynamics  
+			  Techniques  
+			  Moods  
+			  Repeats  
+			  General  
+		 
+	 
+
+  
+  1.  Tempo 
+ List of tempo markings. The specified number of beats-per-minute (BPM) is only a general guide. In modern music, a  metronome mark  indicating the number of BPM (such as  ♩= 120 ) may supplement or replace the tempo marking. 
+
+ 
+     
+    	 
+        	 Term 
+             Meaning 
+             BPM 
+         
+     
+     
+    	 
+            adagietto  
+           rather slow, slightly faster than adagio 
+           40–100 
+         
+    	 
+            adagio  
+           slow 
+           35–75 
+         
+    	 
+            allegretto  
+           moderately fast, slightly slower than allegro 
+           70–150 
+         
+    	 
+            allegrissimo  
+           very fast, faster than allegro 
+           110–190 
+         
+    	 
+            allegro  
+           fast 
+           100–160 
+         
+    	 
+            allegro moderato  
+           moderately fast, slightly slower than allegro 
+           60–150 
+         
+    	 
+            andante  
+           walking pace 
+           40–90 
+         
+    	 
+            andante moderato  
+           moderate walking pace, faster than andante 
+           40–90 
+         
+    	 
+            andantino  
+           moderate tempo, slightly faster than andante 
+           40–100 
+         
+    	 
+            grave  
+           very slow 
+           20–75 
+         
+    	 
+            larghetto  
+           rather slow and broad, slightly faster than largo 
+           30–90 
+         
+    	 
+            larghissimo  
+           extremely slow, slower than largo 
+           20–50 
+         
+    	 
+            largo  
+           very slow and broad 
+           20–70 
+         
+    	 
+            lento  
+           slow 
+           30–70 
+         
+    	 
+            moderato  
+           moderately 
+           50–120 
+         
+    	 
+            prestissimo  
+           extremely fast, faster than presto 
+           140–220 
+         
+    	 
+            presto  
+           very fast 
+           110–190 
+         
+    	 
+            vivace  
+           fast and lively 
+           90–190 
+         
+    	 
+            vivacissimo  
+           very fast and lively, faster than vivace 
+           110–200 
+         
+   
+ 
+
+ Tempo changes 
+ List of tempo changes. Words for gradual changes can be extended with dashes to indicate the duration of the change, for example " rit.  _  _  _ ". 
+ 
+     
+    	 
+        	 Term 
+             Abbreviation 
+             Meaning 
+         
+     
+     
+    	 
+            a piacere  
+            
+           at pleasure, the tempo may be decided by the performer 
+         
+    	 
+            a tempo  
+            
+           resume previous tempo 
+         
+    	 
+            accelerando  
+           accel. 
+           gradually faster 
+         
+    	 
+            rallentando  
+           rall. 
+           gradually slower 
+         
+    	 
+            ritardando  
+           rit., ritard. 
+           gradually slower 
+         
+    	 
+            ritenuto  
+           riten. 
+           immediately slower 
+         
+    	 
+            rubato  
+            
+           in free time, no steady beat 
+         
+    	 
+            stringendo  
+            
+           gradually faster, literally "tightening" 
+         
+   
+ 
+
+  
+  2.  Dynamics 
+ List of dynamic markings. The markings indicate the relative variation in loudness and do not refer to specific volume levels. Contrary to other italian markings, dynamic markings are usually written below the staff or centered between the two staves in the grand staff. 
+  
+ 
+     
+    	 
+        	 Term 
+             Symbol 
+             Meaning 
+         
+     
+     
+    	 
+            pianississimo  
+              ppp    
+           as soft as possible 
+         
+    	 
+            pianissimo  
+              pp    
+           very soft 
+         
+    	 
+            piano  
+              p    
+           soft 
+         
+    	 
+            mezzo piano  
+              mp    
+           moderately soft 
+         
+    	 
+            mezzo forte  
+              mf    
+           moderately loud 
+         
+    	 
+            forte  
+              f    
+           loud 
+         
+    	 
+            fortissimo  
+              ff    
+           very loud 
+         
+    	 
+            fortississimo  
+              fff    
+           as loud as possible 
+         
+   
+ 
+
+ Dynamic changes 
+ List of dynamic changes. The hairpins (   ) are used for dynamic changes over just a few bars, while  cresc.  and  dim.  are used for changes over a longer period. Word directions can be extended with dashes to indicate the duration of the change. 
+
+ 
+     
+    	 
+        	 Term 
+             Symbol 
+             Meaning 
+         
+     
+     
+    	 
+            crescendo  
+              cresc.    or   
+           gradually louder 
+         
+    	 
+            diminuendo  
+              dim.    or   
+           gradually softer 
+         
+    	 
+            fortepiano  
+              fp    
+           loud, then immediately soft 
+         
+    	 
+            sforzando, forzando, sforzato  
+              sfz   ,    sf    or    fz    
+           suddenly accented (applied to a note or chord) 
+         
+    	 
+            rinforzando  
+              rfz    or    rf    
+           reinforced (applied to a note, chord or phrase) 
+       
+   
+ 
+
+  
+  3.  Techniques 
+ List of common terms for playing techniques. The terms instruct the performer to use a certain playing technique in order to produce the desired sound. 
+
+ 
+     
+    	 
+        	 Term 
+             Abbreviation 
+             Meaning 
+         
+     
+     
+    	 
+            arpeggio  
+           arp. 
+           chord notes played in succession rather than simultaneously 
+         
+    	 
+            glissando  
+           gliss. 
+           a continuous slide from one note to another 
+         
+    	 
+            legato  
+            
+           notes played with a smooth connection between them 
+         
+    	 
+            mano destra  
+           m.d. 
+           right hand 
+         
+    	 
+            mano sinistra  
+           m.s. 
+           left hand 
+         
+    	 
+            con sordino  
+            
+           with a mute or (on piano) without the sustain pedal 
+         
+    	 
+            senza sordino  
+            
+           without a mute or (on piano) with the sustain pedal pressed 
+         
+    	 
+            pizzicato  
+           pizz. 
+           plucked with the finger rather than bowed 
+         
+    	 
+            portamento  
+           port. 
+           a smooth slide from one note to another 
+         
+    	 
+            tutti  
+            
+           performed by the entire ensemble 
+         
+    	 
+            staccato  
+           stacc. 
+           shortened and sharply separated notes 
+         
+    	 
+            staccatissimo  
+           staccatiss. 
+           shortened and extremely separated notes 
+         
+    	 
+            vibrato  
+            
+           a rapid repeated slight change in the pitch of a note 
+         
+   
+ 
+
+  
+  4.  Moods 
+ List of common mood terms. The terms help the performer to capture the mood of a piece through variations in tempo, dynamics and articulation. 
+
+ 
+     
+    	 
+        	 Term 
+             Meaning 
+         
+     
+     
+    	 
+            agitato  
+           agitated 
+         
+    	 
+            animato  
+           animated, lively 
+         
+    	 
+            cantabile  
+           in a singing style 
+         
+    	 
+            con amore  
+           with love 
+         
+    	 
+            con brio  
+           with spirit, with vigor 
+         
+    	 
+            con fuoco  
+           with fiery manner 
+         
+    	 
+            con moto  
+           with movement 
+         
+    	 
+            dolce  
+           sweet 
+         
+    	 
+            doloroso  
+           sorrowful 
+         
+    	 
+            energico  
+           energetic 
+         
+    	 
+            espressivo  
+           expressive 
+         
+    	 
+            grazioso  
+           graceful 
+         
+    	 
+            leggiero  
+           light, nimble 
+         
+    	 
+            maestoso  
+           majestic 
+         
+    	 
+            marcato  
+           marked, accented 
+         
+    	 
+            risoluto  
+           decisive, strong 
+         
+    	 
+            scherzando  
+           playful 
+         
+    	 
+            sostenuto  
+           sustained 
+         
+    	 
+            tenuto  
+           held, sustained 
+         
+    	 
+            tranquillo  
+           calm 
+         
+   
+ 
+
+  
+  5.  Repeats 
+ List of directions for repeats. The directions are used as navigation markers to instruct the performer to repeat a certain section of the piece. 
+
+ 
+     
+    	 
+        	 Term 
+             Symbol 
+        	 Meaning 
+         
+     
+     
+    	 
+            Fine  
+            
+           the end of a piece 
+         
+    	 
+            Coda  
+             
+           the concluding passage of a piece 
+         
+    	 
+            Segno  
+             
+           the beginning or end of a repeat 
+         
+    	 
+            Da Capo  
+           D.C. 
+           repeat from the beginning 
+         
+    	 
+            Da Capo al Fine  
+           D.C. al Fine 
+           repeat from the beginning to the word  Fine  
+         
+    	 
+            Da Capo al Coda  
+           D.C. al Coda 
+           repeat from the beginning to the sign   (sometimes replaced by  To Coda ), then jump to the concluding Coda passage 
+         
+    	 
+            Da Capo al Segno  
+           D.C. al Segno 
+           repeat from the beginning to the sign   
+         
+    	 
+            Dal Segno  
+           D.S. 
+           repeat from the sign   
+         
+    	 
+            Dal Segno al Fine  
+           D.S. al Fine 
+           repeat from the sign   to the word  Fine  
+         
+    	 
+            Dal Segno al Coda  
+           D.S. al Coda 
+           repeat from the sign   to the sign   (sometimes replaced by  To Coda ), then jump to the concluding Coda passage 
+         
+   
+ 
+
+  
+  6.  General 
+ List of general terms. The terms are commonly used in conjunction with other terms, such as  allegro molto  (very fast) and  con amore  (with love). 
+
+ 
+     
+    	 
+        	 Term 
+             Meaning 
+         
+     
+     
+    	 
+            ad libitum  
+           at pleasure (often in regard to tempo and style) 
+         
+    	 
+            assai  
+           very 
+         
+    	 
+            con  
+           with 
+         
+    	 
+            ma  
+           but 
+         
+    	 
+            ma non tanto  
+           but not so much 
+         
+    	 
+            ma non troppo  
+           but not too much 
+         
+    	 
+            meno  
+           less 
+         
+    	 
+            molto  
+           very 
+         
+    	 
+            non  
+           not 
+         
+    	 
+            più  
+           more 
+         
+    	 
+            poco   
+           little 
+         
+    	 
+            poco a poco  
+           little by little 
+         
+    	 
+            senza  
+           without 
+         
+    	 
+            simile  
+           in a similar way 
+         
+    	 
+            subito  
+           suddenly, quickly 
+         
+   
+ 					 
+		 
+																									 
+								 
+									
+								 
+							 
+						 
+					 
+				 
+					 	
+             
+                 
+                     
+									  About    Help    Terms    Privacy    Contact  
+								 
+                 
+             
+         
+	 
+ 

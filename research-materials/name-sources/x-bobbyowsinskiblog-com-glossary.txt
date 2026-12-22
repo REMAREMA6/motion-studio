@@ -1,0 +1,1005 @@
+ 
+ 
+ 
+		 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	
+			
+ 
+ 
+ 	
+		 
+
+	 
+	 A Glossary Of Mixing Terms - Part 1 - Bobby Owsinski's Music Production Blog 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+
+
+ 
+ 
+ 
+ 
+  
+		 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+
+   
+
+ 
+ 
+
+ 
+
+ 
+   
+   
+		 
+		  		 
+		   
+	       
+	  
+ 
+ 
+ 
+			 
+			 
+ 
+
+ 
+	 
+				 
+									 
+				 
+												 
+								 
+									 
+								 
+							 
+																 
+						  
+						  
+					 
+					 
+																									 
+							    Home  
+  Bobby’s Site  
+  Online Courses  
+  Music 3.0 Blog  
+  Inner Circle Podcast  
+  											 
+										  
+				 
+			 
+					 
+			 
+	
+		 
+		 
+							 
+					   Home /         Production /        A Glossary Of Mixing Terms – Part 1    				 
+					 
+	 
+		  
+		 
+	 	 
+	 
+
+													 
+		 
+									 
+															 
+						 
+							 
+																																			in
+																													 
+										 Production 
+										 																																																		by  Bobby Owsinski 
+							 
+														
+																				 
+					 
+					  
+				 
+										  A Glossary Of Mixing Terms – Part 1  
+						
+ Lately I’ve been getting some questions regarding some of the terms I use during song critiques, so that means it’s probably a good time to break out the mixing glossary from my  Mixing Engineer’s Handbook . 
+
+
+ 
+   
+ 
+
+
+  0dB Full Scale . Abbreviated FS, it’s the highest level that can be recorded in the digital domain. Recording beyond 0dBFS can result in severe distortion. 
+
+
+
+  5.1.  A speaker system that uses three speakers across the front soundfield and two stereo speakers in the rear of the listener, along with a subwoofer. 
+
+
+
+  808 . One of the early drum machines made by Roland favored for many years in hip-hop and EDM. 
+
+
+
+  air . Frequencies above 10kHz that are more felt than heard. These frequencies can provide more realism to a sound used in the correct proportion. 
+
+
+
+  airplay . When a song gets played on the radio. 
+
+
+
+  ambience . The background noise of an environment. 
+
+
+
+  arpeggio . The notes of a chord played in quick succession. 
+
+
+
+  arrangement . The way the instruments are combined in a song. 
+
+
+
+  articulations . The way a note or phrase is played or sung in terms of attack, release and duration. 
+
+
+
+  Atmos  (see Dolby Atmos) 
+
+
+
+  attack . The first part of a sound. On a compressor/limiter, a control that affects how quickly that device will respond to the attack of a sound. 
+
+
+
+  attenuation . A decrease in level. 
+
+
+
+  attenuation pad  (sometimes just called a  pad ). A circuit that decreases the input level by a set amount. The amount of attenuation is usually in 10dB or 20dB increments. 
+
+
+
+  automation . A system that memorizes and then plays back the position of all faders and mutes on a console. In a DAW, the automation can also record and play back other parameters, including sends, returns, panning, and plugin parameters. 
+
+
+
+  B-section (also known as a pre-chorus) . A section of a song between the verse and chorus sections. Not found in every song. 
+
+
+
+  bandwidth . The number of frequencies that a device will pass before the signal degrades. A human being can supposedly hear from 20Hz to 20kHz (although in reality our hearing is more limited than that), so the bandwidth of the human ear is 20Hz to 20kHz. 
+
+
+
+  basic track . Recording the rhythm section for a record, which could be only the drums or loops but could also include all the instruments of the band, depending upon the project. 
+
+
+
+  bass management.  A circuit that utilizes the subwoofer in an immersive audio playback system to provide bass extension for the main speakers. The bass manager steers all frequencies below approximately 100Hz into the subwoofer along with the LFE source signal.  See LFE . 
+
+
+
+  bass redirection.  Another term for bass management. 
+
+
+
+  big ears . The ability to be very aware of the sonic and musical details during recording or playback. The ability to rapidly dissect a track in terms of arrangement. 
+
+
+
+  bit rate . The transmission rate of a digital signal. 
+
+
+
+  bottom . Bass frequencies, the lower end of the audio spectrum.  See also  low end. 
+
+
+
+  bottom end .  See  bottom. 
+
+
+
+  bpm . Beats per minute. The measure of tempo. 
+
+
+
+  Breakdown : A section of a song where the arrangement goes for being very full to very sparse. 
+
+
+
+  brick wall . A limiter employing digital “look-ahead” technology that is so efficient that the signal will never exceed a certain predetermined level, so there can be no digital “overs.” 
+
+
+
+  buss . A signal pathway.  
+
+
+
+  butt cut . Sometimes known as a  straight cut , a butt cut is an audio edit that occurs abruptly with no gradual fade from one edit to that next. 
+
+
+
+  chamber (reverb) . A method of creating artificial reverberation using a tiled room in which a speaker and several microphones are placed. 
+
+
+
+  chatter . When a gate rapidly turns on and off due to fluctuating signal dynamics. 
+
+
+
+  chorus . A type of signal processor where a detuned and delayed copy is mixed with the original signal to create a fatter sound. Also, a repeating hook section of a song. 
+
+
+
+  clean . A signal with no, or barely noticeable, distortion. 
+
+
+
+  clip . To overload and cause distortion. 
+
+
+
+  clipper . An audio dynamics processor who’s purpose is to intentionally clip the audio signal by adding distortion and harmonic saturation. 
+
+
+
+  clipping . When an audio signal begins to distort because a section of the signal path is overloaded, the top of the waveform becomes “clipped” off and begins to look square instead of rounded. This usually results in some type of distortion, which can be either soft and barely noticeable or horribly crunchy-sounding. 
+
+
+
+  codec . An acronym for en co der/ dec oder, a device or program that compresses data to enable faster transmission and decompresses received data. 
+
+
+
+  color . To affect the timbral qualities of a sound. 
+
+
+
+  comb filter . A distortion produced by combining an electronic or acoustic signal with a slightly delayed copy of itself. The result is peaks and dips introduced into the frequency response.  
+
+
+
+  compression . Signal processing that controls and evens out the dynamics of a sound. 
+
+
+
+  compressor . A signal-processing device used to compress audio dynamics. 
+
+
+
+  competitive level.  A mix level that is as loud as your competitor’s mix. 
+
+
+
+  cut . To decrease, attenuate, or make less. 
+
+
+
+  DAC . Digital-to-analog convertor. The device that converts the signal from the digital domain to the analog domain. 
+
+
+
+  data compression . An algorithm that selectively eliminates bits from a digital stream to make it more efficient for storage and transmission.  
+
+
+
+  DAW . A digital audio workstation. A computer with the appropriate hardware and software needed to digitize and edit audio. 
+
+
+
+  dB.  Stands for  decibel , which is a unit of measurement of sound level or loudness. The smallest change in sound level that an average human can hear is referred to as 1dB. 
+
+
+
+  decay . The time it takes for a signal to fall below audibility. 
+
+
+
+  delay . A type of signal processor that produces distinct repeats (echoes) of a signal. 
+
+
+
+  desk . A British name for a recording console. 
+
+
+
+  DI . Direct inject, an impedance-matching device for an electronic keyboard, guitar or bass that allows the instrument to be connected directly to recording console or DAW. 
+
+
+
+  direct . To “go direct” means to bypass a microphone and connect the guitar, bass, or keyboard directly into a recording device. 
+
+
+
+  direct box .  See  DI. 
+
+
+
+  digital domain . When a signal source is converted into a series of electronic pulses represented by 1s and 0s, the signal is then in the digital domain. 
+
+
+
+  digital over.  The point beyond 0 on a digital processor level meter where the red Over indicator lights, resulting in a digital overload and distortion. 
+
+
+
+  divergence . A parameter of immersive panning that allows you to increase the level to channels other than the one panned to. 
+
+
+
+  Dolby Atmos.  A surround sound technology developed by Dolby Laboratories. It expands on existing surround sound systems by adding height channels, allowing sounds to be interpreted as three-dimensional objects. 
+
+
+
+  double . To play or sing a track a second time. The inconsistencies between both tracks make the part sound bigger and thicker. 
+
+
+
+  double time . When one or more instrument plays the song at twice the tempo. 
+
+
+
+  downmix . When a multichannel immersive mix is electronically interpreted into a playback format with fewer speakers, like stereo or even mono. 
+
+
+
+  dynamics  (audio). Audio processors that control the dynamic range of an audio signal. These include compressors, limiters, gates, levelers, de-essers and clippers. 
+
+
+
+  dynamics  (music). The volume execution when an instrument is played. Songs that vary in dynamics are found to be expressive and interesting. 
+
+
+
+  dynamic range . A ratio that describes the difference between the loudest and the quietest audio. The higher the number equals a greater dynamic range. 
+
+
+
+  dubbing mixer . A film or television mixer who performs the final mix on a dubbing stage, which is a film theater with an audio console placed in the middle. 
+
+
+
+  edgy . A sound with an abundance of midrange frequencies. 
+
+
+
+  element . A component or ingredient of the mix. 
+
+
+
+  envelope . The attack, sustain, and release of a sound. 
+
+
+
+  equalizer . A tone control that can vary in sophistication from very simple to very complex.  See  parametric equalizer. 
+
+
+
+  equalization . Adjustment of the frequency spectrum to even out or alter tonal imbalances. 
+
+
+
+  exciter . An audio effects processor that uses phase manipulation and harmonic distortion to produce high-frequency enhancement of a signal. 
+
+
+
+  feedback . When part of the output signal is fed back into the input. In electronic analog circuitry this can be intentional to decrease distortion. In live sound this is the squealing that occurs caused by the microphone unintentionally picking up sound from the speaker.  
+
+
+
+  feel . The groove of a song and how it feels to play or listen to it. 
+
+
+
+  flanging . The process of mixing a copy of the signal back with itself, but gradually and randomly slowing the copy down, causing the sound to “whoosh” as if it were in a wind tunnel. This was originally done by holding a finger against a tape flange (the metal part that holds the magnetic tape on the reel), hence the name. 
+
+
+
+  flip the phase . Selecting the phase switch on a console, preamp, or DAW channel in order to find the setting with the greatest bass response. 
+
+
+
+  football . A musical whole note. Long sustaining chords. 
+
+
+
+  FS.  Full scale. A digital peak meter that reads at 0dB shows the full scale of the meter. The maximum amplitude of a digital system. 
+
+
+
+  gain . The amount that a sound is boosted. 
+
+
+
+  gain reduction . The amount of compression or limiting.  
+
+
+
+  gain staging . Setting the gain of each stage in the signal path so that the audio level from one stage doesn’t overload the next one in line. 
+
+
+
+  grid . The spaced lines on a DAW timeline that represents each beat and sub-beat. 
+
+
+
+  groove . The pulse of the song and how the instruments dynamically breathe with it. Or, the part of a vinyl record that contains the mechanical information that is transferred to electronic info by the stylus. 
+
+
+
+  Haas Effect.  A psychoacoustic effect where any delay signal below 40 milliseconds is indistinguishable from the source event. In other words, instead of hearing the sound and then a delay (two events), you hear both the source and the delay together as a single event. 
+
+
+
+  headroom . The amount of dynamic range between the normal operating level and the maximum level, which is usually the onset of clipping.  
+
+
+
+  Hz . An abbreviation for hertz, which is the measurement unit of audio frequency, meaning the number of cycles per second. High numbers represent high frequency sounds, and low numbers represent low frequency sounds. 
+
+
+
+  high end . The high frequency response of a device. 
+
+
+
+  high-pass filter.  An electronic device that allows the high frequencies to pass while attenuating the low frequencies. Used to eliminate low-frequency artifacts like hum and rumble. The frequency point where it cuts off can be fixed, switchable, or variable. 
+
+
+
+  hook . A catchy phrase either played or sung. 
+
+
+
+  hyper-compression . Too much buss compression or limiting during mixing or mastering in an effort to make the recording louder results in what’s known as  hyper-compression , a condition that essentially leaves no dynamics and makes the track sound lifeless. 
+
+
+
+ Watch for Part 2 coming up next week. 
+
+
+
+ You can  read more from   The Mixing Engineer’s Handbook   and my other books  on the excerpt section of  bobbyowsinski.com . 
+
+
+
+ 
+       				  
+			 
+		 
+  																	
+	 
+	 
+		 
+			
+			
+			 
+							 
+
+			
+							 
+					 
+						Comments are closed					 
+				 
+					 
+	 
+	  
+														 
+																			 
+								 Previous post  
+							 
+																									 
+								 Next post 
+							 
+											 
+									
+	 
+	 
+	
+	 
+				 
+							    
+	 
+		 
+			 
+				 
+				  
+			 
+		 
+	 
+       
+     
+   		 
+			 
+				 
+					 
+													 About Bobby Owsinski 
+											 
+											 
+										 
+						 Bobby Owsinski is a producer/engineer, author, podcaster and coach. He has authored 24 books on music production, music, music AI, the music business and social media. 
+					 
+
+					  
+				 
+			 
+		 
+		
+		 
+			 
+				 
+					 
+													 Contact 
+											 
+					  Send me an email  
+					  
+				 
+			 
+		 
+				 
+			 
+				 
+					 
+													 Popular Posts 
+											 
+					 
+						 
+																						 
+									 Trending 
+								 
+															 
+									 Recent 
+								 
+															 
+									 Gear 
+								 
+													 
+													 
+																	 
+																																	 
+													 
+														  
+												 
+																															 
+											  Episode 650 – Producer Matt O’Neil REVEALS Exactly How to Spot Music’s Next Hollywood  
+											 
+																							 
+										 
+										   
+									 
+																 
+													 
+																	 
+																																	 
+													 
+														  
+												 
+																															 
+											  Episode 650 – Producer Matt O’Neil REVEALS Exactly How to Spot Music’s Next Hollywood  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  Let’s Try Something New  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  Sound Design And Vintage Synths With Nick Peck On My Latest Podcast Episode  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  New Music Gear Monday: Korneff Audio Sound Techniques Alpha Range Channel Plugin  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  Mixing Business Coaching With Michael Morgan On My Latest Podcast  
+											 
+																							 
+										 
+										   
+									 
+																 
+													 
+																	 
+																																	 
+													  
+												 
+																															 
+											  The Story Of How Guitar Distortion Was Born  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  New Music Gear Monday: Wide Blue Sound Audio Plugin Uninstaller Utility App  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  New Music Gear Monday: Sonible pure:limit Limiter Plugin  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  New Music Gear Monday: Mojave Audio MA-D Cardioid Dynamic Microphone  
+											 
+																							 
+										 
+										   
+									 
+																		 
+																																	 
+													  
+												 
+																															 
+											  New Music Gear Monday: IsoVox Isoplug Vocal/Voiceover Plugin  
+											 
+																							 
+										 
+										   
+									 
+																 
+											 
+				 
+			 
+		 
+		     Archives  		 Archives 
+		 
+			
+			 Select Month 
+				  November 2026  (1) 
+	  September 2026  (6) 
+	  August 2026  (10) 
+	  July 2026  (13) 
+	  June 2026  (13) 
+	  May 2026  (11) 
+	  April 2026  (11) 
+	  March 2026  (13) 
+	  February 2026  (10) 
+	  January 2026  (11) 
+	  December 2025  (15) 
+	  November 2025  (11) 
+	  October 2025  (11) 
+	  September 2025  (14) 
+	  August 2025  (11) 
+	  July 2025  (14) 
+	  June 2025  (12) 
+	  May 2025  (14) 
+	  April 2025  (11) 
+	  March 2025  (13) 
+	  February 2025  (11) 
+	  January 2025  (13) 
+	  December 2024  (12) 
+	  November 2024  (12) 
+	  October 2024  (12) 
+	  September 2024  (12) 
+	  August 2024  (13) 
+	  July 2024  (15) 
+	  June 2024  (11) 
+	  May 2024  (13) 
+	  April 2024  (14) 
+	  March 2024  (12) 
+	  February 2024  (13) 
+	  January 2024  (16) 
+	  December 2023  (13) 
+	  November 2023  (13) 
+	  October 2023  (14) 
+	  September 2023  (12) 
+	  August 2023  (14) 
+	  July 2023  (12) 
+	  June 2023  (13) 
+	  May 2023  (14) 
+	  April 2023  (12) 
+	  March 2023  (12) 
+	  February 2023  (12) 
+	  January 2023  (15) 
+	  December 2022  (13) 
+	  November 2022  (14) 
+	  October 2022  (13) 
+	  September 2022  (13) 
+	  August 2022  (14) 
+	  July 2022  (12) 
+	  June 2022  (13) 
+	  May 2022  (15) 
+	  April 2022  (12) 
+	  March 2022  (13) 
+	  February 2022  (12) 
+	  January 2022  (14) 
+	  December 2021  (14) 
+	  November 2021  (14) 
+	  October 2021  (12) 
+	  September 2021  (13) 
+	  August 2021  (14) 
+	  July 2021  (13) 
+	  June 2021  (13) 
+	  May 2021  (13) 
+	  April 2021  (13) 
+	  March 2021  (12) 
+	  February 2021  (12) 
+	  January 2021  (13) 
+	  December 2020  (14) 
+	  November 2020  (14) 
+	  October 2020  (14) 
+	  September 2020  (14) 
+	  August 2020  (16) 
+	  July 2020  (15) 
+	  June 2020  (13) 
+	  May 2020  (13) 
+	  April 2020  (17) 
+	  March 2020  (16) 
+	  February 2020  (17) 
+	  January 2020  (21) 
+	  December 2019  (19) 
+	  November 2019  (20) 
+	  October 2019  (20) 
+	  September 2019  (17) 
+	  August 2019  (20) 
+	  July 2019  (23) 
+	  June 2019  (20) 
+	  May 2019  (23) 
+	  April 2019  (21) 
+	  March 2019  (17) 
+	  February 2019  (20) 
+	  January 2019  (23) 
+	  December 2018  (21) 
+	  November 2018  (22) 
+	  October 2018  (23) 
+	  September 2018  (21) 
+	  August 2018  (23) 
+	  July 2018  (22) 
+	  June 2018  (20) 
+	  May 2018  (23) 
+	  April 2018  (21) 
+	  March 2018  (23) 
+	  February 2018  (20) 
+	  January 2018  (23) 
+	  December 2017  (21) 
+	  November 2017  (22) 
+	  October 2017  (22) 
+	  September 2017  (22) 
+	  August 2017  (22) 
+	  July 2017  (21) 
+	  June 2017  (22) 
+	  May 2017  (22) 
+	  April 2017  (20) 
+	  March 2017  (26) 
+	  February 2017  (24) 
+	  January 2017  (27) 
+	  December 2016  (26) 
+	  November 2016  (27) 
+	  October 2016  (25) 
+	  September 2016  (24) 
+	  August 2016  (28) 
+	  July 2016  (25) 
+	  June 2016  (26) 
+	  May 2016  (25) 
+	  April 2016  (23) 
+	  March 2016  (1) 
+
+		 
+
+			 
+        Archives from 2008 through 2015  			    Original Big Picture Music Production Blog  
+ 
+		        Other Bobby Owsinski Links  			   Bobby Owsinski Official Site  
+  Music 3.0 Industry Blog  
+  Inner Circle Podcast  
+  Bobby Owsinski Courses  
+  Best Selling Books  
+  Lynda.com video courses  
+  Forbes Blog  
+ 
+		   		 
+						 
+								 Help Support This Blog 
+
+				 Any purchases you make by going through our Amazon link below helps support this blog at no cost to you 
+				 Go to Amazon 
+
+				  
+			 
+		 
+		        			
+		 
+			 
+	  
+   
+ 
+  
+ 
+	
+	 
+		 
+							 
+									 
+						  
+		 
+	 
+
+	  
+
+			 
+			 
+				    Terms and Conditions  
+  Privacy Policy  
+  			 
+		 
+	
+	 
+		 
+			 
+									Copyright 2008 - 2026 by Bobby Owsinski Media Group 													  -  Designed by  Thrive Themes 
+					| Powered by  WordPress 
+							 
+							 
+											 
+							 
+								  
+							 
+						 
+																 
+							 
+								  
+							 
+						 
+																 
+							 
+								  
+							 
+						 
+																					 
+							 
+								  
+							 
+						 
+														 
+					 
+	 
+
+	 
+
+	 
+ 
+       
+ 
+
+ 
+ 
+   
+ 				 
+				 
+ 
+	 
+		 
+			  
+		 
+		  
+	 
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    
+ 

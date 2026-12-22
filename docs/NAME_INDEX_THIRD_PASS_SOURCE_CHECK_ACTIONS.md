@@ -1,6 +1,6 @@
 # Name index third pass: source check run by GitHub Actions
 
-Names checked: 614. Found in at least one source: 221. Not found: 393.
+Names checked: 614. Found in at least one source: 283. Not found: 331.
 
 Matching is an exact phrase (plurals and hyphens ignored). Single common words can match by accident, so treat one-word matches as weak.
 
@@ -23,7 +23,7 @@ Matching is an exact phrase (plurals and hyphens ignored). Single common words c
 - adobe-premiere-elements-glossary: ok, 117623 characters (https://helpx.adobe.com/premiere-elements/desktop/using/glossary.html)
 - tutsplus-editing-terms: FAILED HTTP 403 (https://photography.tutsplus.com/articles/video-film-editing-terms-beginners-glossary--cms-108567)
 - wikipedia-glossary-motion-picture: ok, 161017 characters (https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terms)
-- kodak-glossary-motion-picture: ok, 74194 characters (https://www.kodak.com/en/motion/page/glossary-of-motion-picture-terms)
+- kodak-glossary-motion-picture: FAILED HTTP 403 (https://www.kodak.com/en/motion/page/glossary-of-motion-picture-terms)
 - westga-glossary-film-terms: ok, 38278 characters (https://www.westga.edu/academics/university-college/writing/glossary_of_film_terms.php)
 - bordwell-thompson-film-terms-pdf: ok, 9913 characters (https://core.humanities.uci.edu/archive/Student/WritersHandbook/Bordwell-Thompson-film-terms.pdf)
 - filmsite-film-terms: ok, 13894 characters (https://www.filmsite.org/filmterms.html)
@@ -36,6 +36,41 @@ Matching is an exact phrase (plurals and hyphens ignored). Single common words c
 - wikipedia-kinetic-typography: ok, 13797 characters (https://en.wikipedia.org/wiki/Kinetic_typography)
 - wikipedia-color-grading: ok, 25633 characters (https://en.wikipedia.org/wiki/Color_grading)
 - wikipedia-audio-mixing: ok, 29324 characters (https://en.wikipedia.org/wiki/Audio_mixing_(recorded_music))
+- x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-: ok, 122425 characters (https://www.izotope.com/en/learn/a-glossary-of-common-and-confusing-mixing-terms)
+- x-mastering-com-audio-terms-by-subject: ok, 38589 characters (https://mastering.com/audio-terms-by-subject/)
+- x-www-masteringbox-com-learn-audio-mixing-mastering-terms: ok, 20141 characters (https://www.masteringbox.com/learn/audio-mixing-mastering-terms)
+- x-bobbyowsinskiblog-com-glossary: ok, 21609 characters (https://bobbyowsinskiblog.com/glossary/)
+- x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2: ok, 24720 characters (https://bobbyowsinskiblog.com/a-glossary-of-mixing-terms-part-2/)
+- x-www-acx-com-mp-blog-audio-terminology-glossary: ok, 8784 characters (https://www.acx.com/mp/blog/audio-terminology-glossary)
+- x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers: ok, 29598 characters (https://www.lalal.ai/blog/glossary-of-mixing-terms-for-producers/)
+- x-en-wikipedia-org-wiki-glossary-of-music-terminology: ok, 84097 characters (https://en.wikipedia.org/wiki/Glossary_of_music_terminology)
+- x-musicca-com-musical-terms: ok, 15198 characters (https://musicca.com/musical-terms)
+- x-blog-landr-com-music-terms: ok, 14958 characters (https://blog.landr.com/music-terms)
+- x-www-classicfm-com-discover-music-musical-terms: ok, 45266 characters (https://www.classicfm.com/discover-music/musical-terms/)
+- x-filmsound-org-terminology-htm: ok, 21325 characters (https://filmsound.org/terminology.htm)
+- x-pressbooks-pub-reframingcinema-p-69: FAILED HTTP 403 (https://pressbooks.pub/reframingcinema/?p=69)
+- x-open-library-okstate-edu-introfilmtv-p-360: ok, 29359 characters (https://open.library.okstate.edu/introfilmtv/?p=360)
+- x-www-studiobinder-com-blog-what-is-diegetic-sound: ok, 20224 characters (https://www.studiobinder.com/blog/what-is-diegetic-sound/)
+- x-www-backstage-com-magazine-article-video-transitions-75727: FAILED HTTP 403 (https://www.backstage.com/magazine/article/video-transitions-75727/)
+- x-vimeo-com-blog-post-adding-video-transitions: ok, 22087 characters (https://vimeo.com/blog/post/adding-video-transitions)
+- x-biteable-com-blog-video-transitions-effects-examples: ok, 13938 characters (https://biteable.com/blog/video-transitions-effects-examples/)
+- x-www-toolfarm-com-p-23332: FAILED HTTP 403 (https://www.toolfarm.com/?p=23332)
+- x-uppbeat-io-blog-motion-graphics-video-transitions: FAILED HTTP 429 (https://uppbeat.io/blog/motion-graphics/video-transitions)
+- x-zimmer-fresnostate-edu-candace-basics-editing3-htm: ok, 4740 characters (https://zimmer.fresnostate.edu/~candace/basics/editing3.htm)
+- x-www-zionandzion-com-p-9213: ok, 14693 characters (https://www.zionandzion.com/?p=9213)
+- x-designshifu-com-p-14321: ok, 16761 characters (https://designshifu.com/?p=14321)
+- x-www-videoproc-com-resource-video-editing-terms-htm: ok, 31399 characters (https://www.videoproc.com/resource/video-editing-terms.htm)
+- x-schoolofmotion-com-blog-blending-modes-after-effects: ok, 18679 characters (https://schoolofmotion.com/blog/blending-modes-after-effects)
+- x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo: ok, 13052 characters (https://www.redsharknews.com/post-vfx/item/7057-how-to-do-basic-color-correction-grading-suite-terminology)
+- x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools: ok, 14791 characters (https://wolfcrow.com/a-quick-guide-to-important-color-grading-tools/)
+- x-www-storyblocks-com-resources-blog-what-is-color-grading: ok, 24418 characters (https://www.storyblocks.com/resources/blog/what-is-color-grading)
+- x-nofilmschool-com-cinematography-terms: ok, 11758 characters (https://nofilmschool.com/cinematography-terms)
+- x-www-canon-ca-en-articles-2025-videography-glossary: ok, 930 characters (https://www.canon.ca/en/Articles/2025/videography-glossary)
+- x-canon-europe-com-pro-stories-pro-video-terms: ok, 57439 characters (https://canon-europe.com/pro/stories/pro-video-terms)
+- x-www-studiobinder-com-blog-understanding-camera-lenses: ok, 27233 characters (https://www.studiobinder.com/blog/understanding-camera-lenses)
+- x-www-digitalcameraworld-com-features-dictionary-of-photograph: ok, 194030 characters (https://www.digitalcameraworld.com/features/dictionary-of-photography-terms)
+- x-petapixel-com-glossary: ok, 106723 characters (https://petapixel.com/glossary/)
+- x-www-shutterfly-com-ideas-photography-term: ok, 19196 characters (https://www.shutterfly.com/ideas/photography-term/)
 - repo-1ac36d3456a3-film.original-Updated-Oct-2: ok, local file (repository file)
 - repo-27bafbff2b74-Ways-of-Reading-a-Film: ok, local file (repository file)
 - repo-33695278c058-full_doc: ok, local file (repository file)
@@ -57,20 +92,21 @@ Matching is an exact phrase (plurals and hyphens ignored). Single common words c
 - cowboy shot: snowfrost-vocabulary-index
 - medium wide shot: snowfrost-shot-language, snowfrost-sound-editing-rhythm
 - choker shot: snowfrost-vocabulary-index, wikipedia-glossary-motion-picture
+- group shot: x-www-digitalcameraworld-com-features-dictionary-of-photograph
 - three-shot: snowfrost-vocabulary-index, repo-cefa46e4c834-gcse-film-studies-teachers-
 - reaction shot: snowfrost-vocabulary-index, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide
 - reverse angle: wikipedia-glossary-motion-picture, wikipedia-film-editing
 - aerial shot: snowfrost-vocabulary-index, wikipedia-glossary-motion-picture, repo-33695278c058-full_doc
 - overhead shot: snowfrost-vocabulary-index, repo-27bafbff2b74-Ways-of-Reading-a-Film, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - eye-level shot: snowfrost-vocabulary-index, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- picture-in-picture: avid-master-glossary-pdf, adobe-premiere-elements-glossary
+- picture-in-picture: avid-master-glossary-pdf, adobe-premiere-elements-glossary, x-www-videoproc-com-resource-video-editing-terms-htm
 - triptych: wikipedia-montage
-- letterbox: adobe-premiere-elements-glossary, kodak-glossary-motion-picture, repo-33695278c058-full_doc
-- aspect ratio: snowfrost-sound-editing-rhythm, h3-motion-graphics-type-catalog, 100x-cg-glossary, schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, dictionary-com-film-terms, wikipedia-cinematography
-- 16:9: schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, dictionary-com-film-terms, wikipedia-cinematography
-- 4:5: wikipedia-film-editing, wikipedia-cinematography, wikipedia-audio-mixing, repo-33695278c058-full_doc, repo-cefa46e4c834-gcse-film-studies-teachers-
-- 2.39:1: kodak-glossary-motion-picture, dictionary-com-film-terms
-- 4:3: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- letterbox: adobe-premiere-elements-glossary, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-www-digitalcameraworld-com-features-dictionary-of-photograph, repo-33695278c058-full_doc
+- aspect ratio: snowfrost-sound-editing-rhythm, h3-motion-graphics-type-catalog, 100x-cg-glossary, schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, dictionary-com-film-terms, wikipedia-cinematography, x-www-zionandzion-com-p-9213, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- 16:9: schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, dictionary-com-film-terms, wikipedia-cinematography, x-www-zionandzion-com-p-9213, x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- 4:5: wikipedia-film-editing, wikipedia-cinematography, wikipedia-audio-mixing, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-designshifu-com-p-14321, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, x-www-shutterfly-com-ideas-photography-term, repo-33695278c058-full_doc, repo-cefa46e4c834-gcse-film-studies-teachers-
+- 2.39:1: dictionary-com-film-terms, x-nofilmschool-com-cinematography-terms
+- 4:3: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography, x-www-zionandzion-com-p-9213, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - dolly out: snowfrost-shot-language, avid-master-glossary-pdf, repo-33695278c058-full_doc
 - dolly zoom: snowfrost-shot-language, motion-prompt-camera, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography
 - vertigo effect: snowfrost-vocabulary-index
@@ -79,50 +115,65 @@ Matching is an exact phrase (plurals and hyphens ignored). Single common words c
 - jib shot: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography
 - follow shot: snowfrost-shot-language, motion-prompt-camera2, wikipedia-glossary-motion-picture
 - pull-back: motion-prompt-motion2
-- zoom out: snowfrost-shot-language, bordwell-thompson-film-terms-pdf
+- zoom out: snowfrost-shot-language, bordwell-thompson-film-terms-pdf, x-vimeo-com-blog-post-adding-video-transitions
 - tilt up: motion-prompt-camera
 - barrel roll: motion-prompt-camera2
 - bullet time: motion-prompt-camera2, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography
-- camera shake: adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture
+- camera shake: adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
 - digital zoom: nodetool-filmmaking-knowledge
 - punch-in: wikipedia-audio-mixing
 - Ken Burns effect: repo-33695278c058-full_doc
-- pan-and-scan: wikipedia-glossary-motion-picture, kodak-glossary-motion-picture
-- virtual camera: riot-motion-design-glossary, avid-master-glossary-pdf
-- wide-angle lens: avid-master-glossary-pdf, westga-glossary-film-terms, wikipedia-cinematography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- telephoto lens: westga-glossary-film-terms, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- fisheye lens: wikipedia-glossary-motion-picture
-- anamorphic lens: kodak-glossary-motion-picture, westga-glossary-film-terms
-- macro lens: wikipedia-cinematography
-- long lens: snowfrost-shot-language
-- prime lens: wikipedia-cinematography
-- zoom lens: snowfrost-shot-language, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-film-editing, wikipedia-cinematography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- focal length: snowfrost-shot-language, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-cinematography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- aperture: snowfrost-shot-language, 100x-cg-glossary, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, westga-glossary-film-terms, wikipedia-cinematography, wikipedia-color-grading, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- f-stop: wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, wikipedia-cinematography
-- deep focus: snowfrost-vocabulary-index, motion-prompt-camera2, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-cinematography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
-- follow focus: wikipedia-glossary-motion-picture
+- pan-and-scan: wikipedia-glossary-motion-picture, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo
+- virtual camera: riot-motion-design-glossary, avid-master-glossary-pdf, x-canon-europe-com-pro-stories-pro-video-terms
+- wide-angle lens: avid-master-glossary-pdf, westga-glossary-film-terms, wikipedia-cinematography, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- telephoto lens: westga-glossary-film-terms, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- fisheye lens: wikipedia-glossary-motion-picture, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- anamorphic lens: westga-glossary-film-terms, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- macro lens: wikipedia-cinematography, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- tilt-shift lens: x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- long lens: snowfrost-shot-language, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- prime lens: wikipedia-cinematography, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- zoom lens: snowfrost-shot-language, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-film-editing, wikipedia-cinematography, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- focal length: snowfrost-shot-language, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-cinematography, x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- aperture: snowfrost-shot-language, 100x-cg-glossary, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, westga-glossary-film-terms, wikipedia-cinematography, wikipedia-color-grading, x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- f-stop: wikipedia-glossary-motion-picture, wikipedia-cinematography, x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- deep focus: snowfrost-vocabulary-index, motion-prompt-camera2, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-cinematography, x-www-studiobinder-com-blog-understanding-camera-lenses, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
+- soft focus: x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- pull focus: x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses
+- follow focus: wikipedia-glossary-motion-picture, x-nofilmschool-com-cinematography-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph
 - defocus: 100x-cg-glossary
-- vignetting: adobe-premiere-elements-glossary
-- lens breathing: wikipedia-glossary-motion-picture
-- ISO: snowfrost-vocabulary-index, avid-master-glossary-pdf, kodak-glossary-motion-picture, wikipedia-cinematography
-- exposure: 100x-cg-glossary, nodetool-filmmaking-knowledge, schoolofmotion-dictionary, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage, wikipedia-color-grading, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-cae1f74be31d-SupportingMultimodalLiterac
-- overexposure: kodak-glossary-motion-picture, wikipedia-cinematography, repo-33695278c058-full_doc
-- underexposure: kodak-glossary-motion-picture
-- dynamic range: 100x-cg-glossary, avid-master-glossary-pdf, kodak-glossary-motion-picture, wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- white balance: schoolofmotion-dictionary, wikipedia-color-grading
+- vignetting: adobe-premiere-elements-glossary, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- barrel distortion: x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- pincushion distortion: x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- lens breathing: wikipedia-glossary-motion-picture, x-www-studiobinder-com-blog-understanding-camera-lenses
+- rolling shutter: x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- shutter angle: x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms
+- shutter speed: x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-studiobinder-com-blog-understanding-camera-lenses, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- ISO: snowfrost-vocabulary-index, avid-master-glossary-pdf, wikipedia-cinematography, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-videoproc-com-resource-video-editing-terms-htm, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- exposure: 100x-cg-glossary, nodetool-filmmaking-knowledge, schoolofmotion-dictionary, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage, wikipedia-color-grading, x-www-videoproc-com-resource-video-editing-terms-htm, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-cae1f74be31d-SupportingMultimodalLiterac
+- overexposure: wikipedia-cinematography, x-petapixel-com-glossary, repo-33695278c058-full_doc
+- underexposure: x-www-storyblocks-com-resources-blog-what-is-color-grading, x-petapixel-com-glossary
+- blown highlights: x-petapixel-com-glossary
+- dynamic range: 100x-cg-glossary, avid-master-glossary-pdf, wikipedia-audio-mixing, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-www-acx-com-mp-blog-audio-terminology-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms, x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- white balance: schoolofmotion-dictionary, wikipedia-color-grading, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
 - cut on action: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage
 - invisible cut: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage
+- whip-pan transition: x-biteable-com-blog-video-transitions-effects-examples
+- zoom transition: x-biteable-com-blog-video-transitions-effects-examples
 - push transition: motion-prompt-motion2
 - cube transition: motion-prompt-motion2
 - flash frame: avid-master-glossary-pdf, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- fade to black: motion-prompt-camera2, repo-5f958a8d97b0-teaching-guide
+- dip to black: x-zimmer-fresnostate-edu-candace-basics-editing3-htm
+- fade to white: x-vimeo-com-blog-post-adding-video-transitions, x-biteable-com-blog-video-transitions-effects-examples
+- fade from black: x-zimmer-fresnostate-edu-candace-basics-editing3-htm
+- fade to black: motion-prompt-camera2, x-vimeo-com-blog-post-adding-video-transitions, x-biteable-com-blog-video-transitions-effects-examples, x-zimmer-fresnostate-edu-candace-basics-editing3-htm, repo-5f958a8d97b0-teaching-guide
 - luma fade: adobe-premiere-elements-glossary
-- iris in: wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- iris out: motion-prompt-camera2, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- iris in: wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, x-vimeo-com-blog-post-adding-video-transitions, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- iris out: motion-prompt-camera2, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, x-vimeo-com-blog-post-adding-video-transitions, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - clock wipe: wikipedia-glossary-motion-picture
 - morph cut: motion-prompt-camera2
 - cheat cut: wikipedia-glossary-motion-picture, westga-glossary-film-terms
+- match dissolve: x-biteable-com-blog-video-transitions-effects-examples
 - motion match: motion-prompt-camera
 - Soviet montage: wikipedia-glossary-motion-picture, westga-glossary-film-terms, wikipedia-film-editing, wikipedia-montage, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - Kuleshov effect: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
@@ -130,136 +181,182 @@ Matching is an exact phrase (plurals and hyphens ignored). Single common words c
 - parallel montage: repo-33695278c058-full_doc
 - intercutting: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - training montage: motion-prompt-camera2, wikipedia-montage
-- supercut: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage
+- supercut: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage, x-biteable-com-blog-video-transitions-effects-examples, x-www-videoproc-com-resource-video-editing-terms-htm
 - fast cutting: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-montage
 - hold frame: adobe-premiere-elements-glossary
 - boomerang: wikipedia-glossary-motion-picture
-- speed up: kodak-glossary-motion-picture, repo-33695278c058-full_doc, repo-80b12a9ce715-821_Animator_XI
+- speed up: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-blog-landr-com-music-terms, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms, repo-33695278c058-full_doc, repo-80b12a9ce715-821_Animator_XI
 - slow-fast-slow: emilkowalski-animation-vocabulary
 - time remapping: adobe-premiere-elements-glossary
 - variable speed: avid-master-glossary-pdf
-- ramping: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography
+- ramping: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, x-canon-europe-com-pro-stories-pro-video-terms
 - freeze-and-hold: adobe-premiere-elements-glossary
-- rough cut: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, wikipedia-film-editing, repo-80b12a9ce715-821_Animator_XI, repo-cefa46e4c834-gcse-film-studies-teachers-
+- rough cut: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, wikipedia-film-editing, x-www-videoproc-com-resource-video-editing-terms-htm, repo-80b12a9ce715-821_Animator_XI, repo-cefa46e4c834-gcse-film-studies-teachers-
 - fine cut: wikipedia-glossary-motion-picture
 - picture lock: wikipedia-film-editing
-- ripple edit: adobe-premiere-elements-glossary
+- ripple edit: adobe-premiere-elements-glossary, x-www-videoproc-com-resource-video-editing-terms-htm
 - slip edit: adobe-premiere-elements-glossary
 - slide edit: adobe-premiere-elements-glossary
-- B-roll: avid-master-glossary-pdf, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage
-- A-roll: avid-master-glossary-pdf, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, wikipedia-film-editing
+- B-roll: avid-master-glossary-pdf, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage, x-www-zionandzion-com-p-9213, x-www-videoproc-com-resource-video-editing-terms-htm
+- A-roll: avid-master-glossary-pdf, wikipedia-glossary-motion-picture, wikipedia-film-editing, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-digitalcameraworld-com-features-dictionary-of-photograph
 - cold open: wikipedia-glossary-motion-picture
 - title card: wikipedia-glossary-motion-picture
 - buffer shot: wikipedia-glossary-motion-picture
+- overcranking: x-canon-europe-com-pro-stories-pro-video-terms
+- undercranking: x-canon-europe-com-pro-stories-pro-video-terms
 - typewriter effect: motion-prompt-motion
 - pop-up: avid-master-glossary-pdf
-- scale-in: emilkowalski-animation-vocabulary, repo-bca8819b92cb-bfi-education-moving-image-
+- scale-in: emilkowalski-animation-vocabulary, x-blog-landr-com-music-terms, repo-bca8819b92cb-bfi-education-moving-image-
 - spring animation: emilkowalski-animation-vocabulary
-- drop-in: repo-cdb16737bb0c-bfi-education-look-again
-- slide-in: emilkowalski-animation-vocabulary
+- drop-in: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-digitalcameraworld-com-features-dictionary-of-photograph, repo-cdb16737bb0c-bfi-education-look-again
+- slide-in: emilkowalski-animation-vocabulary, x-blog-landr-com-music-terms
 - wipe-in: repo-33695278c058-full_doc
-- blur-in: wikipedia-glossary-motion-picture
+- blur-in: wikipedia-glossary-motion-picture, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- tracking-in: x-canon-europe-com-pro-stories-pro-video-terms
 - drop shadow: avid-master-glossary-pdf
 - text box: avid-master-glossary-pdf
-- caption: h3-motion-graphics-type-catalog, wikipedia-kinetic-typography, repo-33695278c058-full_doc, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-
-- subtitle: h3-motion-graphics-type-catalog, kodak-glossary-motion-picture, wikipedia-kinetic-typography, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again
+- caption: h3-motion-graphics-type-catalog, wikipedia-kinetic-typography, x-vimeo-com-blog-post-adding-video-transitions, x-biteable-com-blog-video-transitions-effects-examples, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-www-shutterfly-com-ideas-photography-term, repo-33695278c058-full_doc, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-
+- subtitle: h3-motion-graphics-type-catalog, wikipedia-kinetic-typography, x-www-videoproc-com-resource-video-editing-terms-htm, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again
 - crawl: wikipedia-kinetic-typography
 - ticker: emilkowalski-animation-vocabulary, avid-master-glossary-pdf
-- nested composition: schoolofmotion-dictionary
-- chroma key: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography
-- green screen: schoolofmotion-dictionary, avid-master-glossary-pdf, repo-cefa46e4c834-gcse-film-studies-teachers-
-- double exposure: adobe-premiere-elements-glossary, kodak-glossary-motion-picture, wikipedia-cinematography, wikipedia-montage
-- multiple exposure: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage
-- dust and scratches: kodak-glossary-motion-picture
+- nested composition: schoolofmotion-dictionary, x-www-zionandzion-com-p-9213
+- chroma key: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, x-www-zionandzion-com-p-9213
+- green screen: schoolofmotion-dictionary, avid-master-glossary-pdf, x-www-videoproc-com-resource-video-editing-terms-htm, x-canon-europe-com-pro-stories-pro-video-terms, repo-cefa46e4c834-gcse-film-studies-teachers-
+- double exposure: adobe-premiere-elements-glossary, wikipedia-cinematography, wikipedia-montage
+- multiple exposure: wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, wikipedia-montage, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- light leak: x-www-digitalcameraworld-com-features-dictionary-of-photograph
 - TV static: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - mirror effect: avid-master-glossary-pdf
-- flash: snowfrost-sound-editing-rhythm, avid-master-glossary-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-motion-graphics, wikipedia-kinetic-typography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-cc41709f5700-film-analysis-in-classroom-, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-
-- threshold: snowfrost-sound-editing-rhythm, 100x-cg-glossary, wikipedia-glossary-motion-picture, wikipedia-audio-mixing
-- mosaic: motion-prompt-motion2
+- lens blur: x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- flash: snowfrost-sound-editing-rhythm, avid-master-glossary-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-motion-graphics, wikipedia-kinetic-typography, x-vimeo-com-blog-post-adding-video-transitions, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-cc41709f5700-film-analysis-in-classroom-, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-
+- strobe: x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- invert: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-
+- duotone: x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- threshold: snowfrost-sound-editing-rhythm, 100x-cg-glossary, wikipedia-glossary-motion-picture, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-acx-com-mp-blog-audio-terminology-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- mosaic: motion-prompt-motion2, x-www-digitalcameraworld-com-features-dictionary-of-photograph
 - wobble: motion-prompt-motion2
 - ease-in-out: emilkowalski-animation-vocabulary, 100x-cg-glossary
-- ripple: emilkowalski-animation-vocabulary, avid-master-glossary-pdf, adobe-premiere-elements-glossary
+- ripple: emilkowalski-animation-vocabulary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, x-vimeo-com-blog-post-adding-video-transitions, x-www-videoproc-com-resource-video-editing-terms-htm
 - shockwave: wikipedia-cinematography
 - sunburst: wikipedia-color-grading
-- spotlight: avid-master-glossary-pdf, wikipedia-glossary-motion-picture, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- LUT: nodetool-filmmaking-knowledge, adobe-premiere-elements-glossary, kodak-glossary-motion-picture
-- colour correction: wikipedia-color-grading
-- saturation: avid-master-glossary-pdf, adobe-premiere-elements-glossary, kodak-glossary-motion-picture, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing
-- S-curve: 100x-cg-glossary
-- midtones: kodak-glossary-motion-picture
-- highlights: motion-prompt-motion, motion-prompt-motion2, 100x-cg-glossary, avid-master-glossary-pdf, kodak-glossary-motion-picture, westga-glossary-film-terms, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-cdb16737bb0c-bfi-education-look-again
-- black point: avid-master-glossary-pdf
-- white point: avid-master-glossary-pdf
-- tint: 100x-cg-glossary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, wikipedia-cinematography, wikipedia-color-grading
-- bleach bypass: wikipedia-cinematography
-- cross processing: wikipedia-cinematography
-- sepia: snowfrost-vocabulary-index, wikipedia-glossary-motion-picture
-- monochrome: wikipedia-glossary-motion-picture, wikipedia-cinematography
-- black and white: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, wikipedia-cinematography, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-
-- high contrast: avid-master-glossary-pdf, adobe-premiere-elements-glossary, kodak-glossary-motion-picture, wikipedia-cinematography, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-
+- sparkle: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- glint: x-petapixel-com-glossary
+- spotlight: avid-master-glossary-pdf, wikipedia-glossary-motion-picture, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- LUT: nodetool-filmmaking-knowledge, adobe-premiere-elements-glossary, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- colour correction: wikipedia-color-grading, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-canon-europe-com-pro-stories-pro-video-terms
+- secondary correction: x-www-videoproc-com-resource-video-editing-terms-htm
+- saturation: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-bobbyowsinskiblog-com-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-schoolofmotion-com-blog-blending-modes-after-effects, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- S-curve: 100x-cg-glossary, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- midtones: x-www-storyblocks-com-resources-blog-what-is-color-grading, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- highlights: motion-prompt-motion, motion-prompt-motion2, 100x-cg-glossary, avid-master-glossary-pdf, westga-glossary-film-terms, x-www-classicfm-com-discover-music-musical-terms, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-cdb16737bb0c-bfi-education-look-again
+- black point: avid-master-glossary-pdf, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools
+- white point: avid-master-glossary-pdf, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools
+- tint: 100x-cg-glossary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, wikipedia-cinematography, wikipedia-color-grading, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- teal and orange: x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms
+- bleach bypass: wikipedia-cinematography, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms
+- cross processing: wikipedia-cinematography, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- sepia: snowfrost-vocabulary-index, wikipedia-glossary-motion-picture, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- monochrome: wikipedia-glossary-motion-picture, wikipedia-cinematography, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- black and white: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, wikipedia-cinematography, x-www-zionandzion-com-p-9213, x-www-videoproc-com-resource-video-editing-terms-htm, x-schoolofmotion-com-blog-blending-modes-after-effects, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-
+- high contrast: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-cinematography, x-schoolofmotion-com-blog-blending-modes-after-effects, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-
 - sharpen: 100x-cg-glossary, wikipedia-color-grading, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
-- clarity: snowfrost-sound-editing-rhythm, avid-master-glossary-pdf, kodak-glossary-motion-picture, westga-glossary-film-terms, wikipedia-cinematography, wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-cdb16737bb0c-bfi-education-look-again
+- unsharp mask: x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- clarity: snowfrost-sound-editing-rhythm, avid-master-glossary-pdf, westga-glossary-film-terms, wikipedia-cinematography, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-filmsound-org-terminology-htm, x-www-videoproc-com-resource-video-editing-terms-htm, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-cdb16737bb0c-bfi-education-look-again
 - upscale: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - super-resolution: wikipedia-color-grading
-- black bars: adobe-premiere-elements-glossary, dictionary-com-film-terms
-- banding: emilkowalski-animation-vocabulary, kodak-glossary-motion-picture
-- watermark: repo-33695278c058-full_doc
+- stabilisation: x-filmsound-org-terminology-htm, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- black bars: adobe-premiere-elements-glossary, dictionary-com-film-terms, x-www-videoproc-com-resource-video-editing-terms-htm
+- compression artefacts: x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- banding: emilkowalski-animation-vocabulary, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- watermark: x-biteable-com-blog-video-transitions-effects-examples, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-33695278c058-full_doc
 - broadcast graphics: h3-motion-graphics-type-catalog, wikipedia-motion-graphics
-- hit: snowfrost-sound-editing-rhythm, 100x-cg-glossary, schoolofmotion-dictionary, wikipedia-glossary-motion-picture, filmsite-film-terms, dictionary-com-film-terms, wikipedia-film-editing, wikipedia-cinematography, wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-bca8819b92cb-bfi-education-moving-image-, repo-cefa46e4c834-gcse-film-studies-teachers-
-- swell: kodak-glossary-motion-picture
-- build-up: wikipedia-montage, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again
+- whoosh: x-bobbyowsinskiblog-com-glossary, x-open-library-okstate-edu-introfilmtv-p-360
+- hit: snowfrost-sound-editing-rhythm, 100x-cg-glossary, schoolofmotion-dictionary, wikipedia-glossary-motion-picture, filmsite-film-terms, dictionary-com-film-terms, wikipedia-film-editing, wikipedia-cinematography, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360, x-www-videoproc-com-resource-video-editing-terms-htm, x-nofilmschool-com-cinematography-terms, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-bca8819b92cb-bfi-education-moving-image-, repo-cefa46e4c834-gcse-film-studies-teachers-
+- swell: x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- build-up: wikipedia-montage, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again
 - record scratch: repo-80b12a9ce715-821_Animator_XI
 - stutter: emilkowalski-animation-vocabulary
-- click: snowfrost-sound-editing-rhythm, schoolofmotion-dictionary, avid-master-glossary-pdf, wikipedia-audio-mixing, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-
-- pop: motion-prompt-motion, emilkowalski-animation-vocabulary, 100x-cg-glossary, schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-, repo-cefa46e4c834-gcse-film-studies-teachers-
-- ding: repo-80b12a9ce715-821_Animator_XI
-- whistle: snowfrost-sound-editing-rhythm
+- click: snowfrost-sound-editing-rhythm, schoolofmotion-dictionary, avid-master-glossary-pdf, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-blog-landr-com-music-terms, x-vimeo-com-blog-post-adding-video-transitions, x-schoolofmotion-com-blog-blending-modes-after-effects, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-
+- pop: motion-prompt-motion, emilkowalski-animation-vocabulary, 100x-cg-glossary, schoolofmotion-dictionary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-www-digitalcameraworld-com-features-dictionary-of-photograph, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-, repo-cefa46e4c834-gcse-film-studies-teachers-
+- ding: x-www-studiobinder-com-blog-what-is-diegetic-sound, repo-80b12a9ce715-821_Animator_XI
+- chant: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms
+- whistle: snowfrost-sound-editing-rhythm, x-open-library-okstate-edu-introfilmtv-p-360
 - commentary: wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-
-- vocal: h3-motion-graphics-type-catalog, wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
-- backing vocals: wikipedia-audio-mixing
-- refrain: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- vibrato: wikipedia-audio-mixing
-- instrumental: wikipedia-glossary-motion-picture, repo-33695278c058-full_doc
-- piano: wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
-- organ: repo-33695278c058-full_doc
-- strings: repo-33695278c058-full_doc, repo-80b12a9ce715-821_Animator_XI
-- pads: repo-80b12a9ce715-821_Animator_XI
-- bass: wikipedia-motion-graphics, wikipedia-kinetic-typography, wikipedia-audio-mixing
-- drums: wikipedia-cinematography, wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- snare: wikipedia-audio-mixing
-- percussion: repo-cdb16737bb0c-bfi-education-look-again
+- vocal: h3-motion-graphics-type-catalog, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms, x-www-videoproc-com-resource-video-editing-terms-htm, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
+- lead vocal: x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2
+- backing vocals: wikipedia-audio-mixing, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- ad-lib: x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- refrain: x-en-wikipedia-org-wiki-glossary-of-music-terminology, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- melisma: x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- vibrato: wikipedia-audio-mixing, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms
+- a cappella: x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- instrumental: wikipedia-glossary-motion-picture, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360, repo-33695278c058-full_doc
+- piano: wikipedia-audio-mixing, x-mastering-com-audio-terms-by-subject, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360, x-www-studiobinder-com-blog-what-is-diegetic-sound, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-
+- organ: x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-en-wikipedia-org-wiki-glossary-of-music-terminology, repo-33695278c058-full_doc
+- strings: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360, repo-33695278c058-full_doc, repo-80b12a9ce715-821_Animator_XI
+- pads: x-www-shutterfly-com-ideas-photography-term, repo-80b12a9ce715-821_Animator_XI
+- bass: wikipedia-motion-graphics, wikipedia-kinetic-typography, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360
+- sub-bass: x-mastering-com-audio-terms-by-subject, x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- drums: wikipedia-cinematography, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-open-library-okstate-edu-introfilmtv-p-360, x-www-studiobinder-com-blog-what-is-diegetic-sound, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- kick: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-zionandzion-com-p-9213, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-petapixel-com-glossary
+- snare: wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- percussion: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-blog-landr-com-music-terms, repo-cdb16737bb0c-bfi-education-look-again
+- 808: x-mastering-com-audio-terms-by-subject, x-bobbyowsinskiblog-com-glossary, x-en-wikipedia-org-wiki-glossary-of-music-terminology
+- arpeggio: x-bobbyowsinskiblog-com-glossary, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-blog-landr-com-music-terms
+- chord progression: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-blog-landr-com-music-terms
 - key change: wikipedia-motion-graphics
-- modulation: kodak-glossary-motion-picture
-- edit point: avid-master-glossary-pdf
-- gain: avid-master-glossary-pdf, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-, repo-cae1f74be31d-SupportingMultimodalLiterac, repo-cefa46e4c834-gcse-film-studies-teachers-
-- level: snowfrost-vocabulary-index, snowfrost-shot-language, snowfrost-sound-editing-rhythm, motion-prompt-camera, motion-prompt-camera2, 100x-cg-glossary, schoolofmotion-dictionary, riot-motion-design-glossary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, kodak-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-, repo-cc41709f5700-film-analysis-in-classroom-, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-, repo-e8f22b67a53f-Scene_Analysis_worksheet_1
-- limiter: wikipedia-audio-mixing
-- noise reduction: adobe-premiere-elements-glossary
-- noise gate: wikipedia-audio-mixing
-- low-pass filter: wikipedia-audio-mixing
-- high-pass filter: wikipedia-audio-mixing
+- modulation: x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-petapixel-com-glossary
+- minor key: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms
+- major key: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms
+- tempo change: x-musicca-com-musical-terms
+- accelerando: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-www-classicfm-com-discover-music-musical-terms
+- ritardando: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms
+- rubato: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-musicca-com-musical-terms, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms
+- fermata: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-blog-landr-com-music-terms
+- edit point: avid-master-glossary-pdf, x-www-videoproc-com-resource-video-editing-terms-htm
+- gain: avid-master-glossary-pdf, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-acx-com-mp-blog-audio-terminology-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-www-classicfm-com-discover-music-musical-terms, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-, repo-cae1f74be31d-SupportingMultimodalLiterac, repo-cefa46e4c834-gcse-film-studies-teachers-
+- level: snowfrost-vocabulary-index, snowfrost-shot-language, snowfrost-sound-editing-rhythm, motion-prompt-camera, motion-prompt-camera2, 100x-cg-glossary, schoolofmotion-dictionary, riot-motion-design-glossary, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, wikipedia-film-editing, wikipedia-cinematography, wikipedia-color-grading, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-acx-com-mp-blog-audio-terminology-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-musicca-com-musical-terms, x-www-classicfm-com-discover-music-musical-terms, x-filmsound-org-terminology-htm, x-open-library-okstate-edu-introfilmtv-p-360, x-www-videoproc-com-resource-video-editing-terms-htm, x-schoolofmotion-com-blog-blending-modes-after-effects, x-www-redsharknews-com-post-vfx-item-7057-how-to-do-basic-colo, x-wolfcrow-com-a-quick-guide-to-important-color-grading-tools, x-www-storyblocks-com-resources-blog-what-is-color-grading, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-5f958a8d97b0-teaching-guide, repo-80b12a9ce715-821_Animator_XI, repo-bca8819b92cb-bfi-education-moving-image-, repo-cc41709f5700-film-analysis-in-classroom-, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-, repo-e8f22b67a53f-Scene_Analysis_worksheet_1
+- LUFS: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- peak level: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-www-masteringbox-com-learn-audio-mixing-mastering-terms
+- limiter: wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-acx-com-mp-blog-audio-terminology-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-www-digitalcameraworld-com-features-dictionary-of-photograph
+- de-esser: x-mastering-com-audio-terms-by-subject, x-bobbyowsinskiblog-com-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- noise reduction: adobe-premiere-elements-glossary, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-www-acx-com-mp-blog-audio-terminology-glossary, x-canon-europe-com-pro-stories-pro-video-terms, x-petapixel-com-glossary
+- noise gate: wikipedia-audio-mixing, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- low-pass filter: wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary
+- high-pass filter: wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
 - band-pass filter: wikipedia-audio-mixing
-- mono: snowfrost-vocabulary-index, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-audio-mixing
+- mid/side: x-www-masteringbox-com-learn-audio-mixing-mastering-terms
+- mono: snowfrost-vocabulary-index, avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-audio-mixing, x-mastering-com-audio-terms-by-subject, x-www-masteringbox-com-learn-audio-mixing-mastering-terms, x-bobbyowsinskiblog-com-glossary, x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2, x-www-acx-com-mp-blog-audio-terminology-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, x-petapixel-com-glossary
 - binaural: westga-glossary-film-terms
-- surround: avid-master-glossary-pdf, adobe-premiere-elements-glossary, kodak-glossary-motion-picture, wikipedia-color-grading, wikipedia-audio-mixing, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-cdb16737bb0c-bfi-education-look-again
+- surround: avid-master-glossary-pdf, adobe-premiere-elements-glossary, wikipedia-color-grading, wikipedia-audio-mixing, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-bobbyowsinskiblog-com-glossary, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-cdb16737bb0c-bfi-education-look-again
+- plate reverb: x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2
+- room reverb: x-mastering-com-audio-terms-by-subject
+- slapback: x-mastering-com-audio-terms-by-subject
 - chorus effect: wikipedia-audio-mixing
-- phaser: wikipedia-audio-mixing
-- tremolo: wikipedia-audio-mixing
+- flanger: x-mastering-com-audio-terms-by-subject, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- phaser: wikipedia-audio-mixing, x-mastering-com-audio-terms-by-subject, x-www-lalal-ai-blog-glossary-of-mixing-terms-for-producers
+- tremolo: wikipedia-audio-mixing, x-mastering-com-audio-terms-by-subject, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-blog-landr-com-music-terms, x-www-classicfm-com-discover-music-musical-terms
 - auto-tune: wikipedia-audio-mixing
-- diegetic sound: wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, repo-27bafbff2b74-Ways-of-Reading-a-Film, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cc41709f5700-film-analysis-in-classroom-, repo-cefa46e4c834-gcse-film-studies-teachers-, repo-e8f22b67a53f-Scene_Analysis_worksheet_1
-- non-diegetic sound: wikipedia-glossary-motion-picture, westga-glossary-film-terms, repo-27bafbff2b74-Ways-of-Reading-a-Film, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cc41709f5700-film-analysis-in-classroom-, repo-cefa46e4c834-gcse-film-studies-teachers-, repo-e8f22b67a53f-Scene_Analysis_worksheet_1
+- pitch correction: x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-
+- synchresis: x-filmsound-org-terminology-htm
+- added value: x-filmsound-org-terminology-htm
+- diegetic sound: wikipedia-glossary-motion-picture, westga-glossary-film-terms, bordwell-thompson-film-terms-pdf, x-open-library-okstate-edu-introfilmtv-p-360, x-www-studiobinder-com-blog-what-is-diegetic-sound, repo-27bafbff2b74-Ways-of-Reading-a-Film, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cc41709f5700-film-analysis-in-classroom-, repo-cefa46e4c834-gcse-film-studies-teachers-, repo-e8f22b67a53f-Scene_Analysis_worksheet_1
+- non-diegetic sound: wikipedia-glossary-motion-picture, westga-glossary-film-terms, x-open-library-okstate-edu-introfilmtv-p-360, x-www-studiobinder-com-blog-what-is-diegetic-sound, repo-27bafbff2b74-Ways-of-Reading-a-Film, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cc41709f5700-film-analysis-in-classroom-, repo-cefa46e4c834-gcse-film-studies-teachers-, repo-e8f22b67a53f-Scene_Analysis_worksheet_1
 - on-screen sound: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- underscore: repo-cefa46e4c834-gcse-film-studies-teachers-
+- underscore: x-open-library-okstate-edu-introfilmtv-p-360, repo-cefa46e4c834-gcse-film-studies-teachers-
+- needle drop: x-www-studiobinder-com-blog-what-is-diegetic-sound
+- anempathetic sound: x-filmsound-org-terminology-htm
 - sound motif: repo-cefa46e4c834-gcse-film-studies-teachers-
-- leitmotif: wikipedia-glossary-motion-picture, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
-- sound perspective: snowfrost-sound-editing-rhythm, westga-glossary-film-terms, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- leitmotif: wikipedia-glossary-motion-picture, x-www-classicfm-com-discover-music-musical-terms, x-open-library-okstate-edu-introfilmtv-p-360, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
+- sound perspective: snowfrost-sound-editing-rhythm, westga-glossary-film-terms, x-filmsound-org-terminology-htm, x-open-library-okstate-edu-introfilmtv-p-360, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - sound cue: snowfrost-shot-language, snowfrost-sound-editing-rhythm, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - spotting: repo-5f958a8d97b0-teaching-guide
 - cue sheet: snowfrost-sound-editing-rhythm
-- lip sync: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI
-- setup: snowfrost-shot-language, snowfrost-sound-editing-rhythm, 100x-cg-glossary, nodetool-filmmaking-knowledge, schoolofmotion-dictionary, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-cdb16737bb0c-bfi-education-look-again
-- climax: wikipedia-glossary-motion-picture, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-
+- lip sync: x-www-videoproc-com-resource-video-editing-terms-htm, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI
+- setup: snowfrost-shot-language, snowfrost-sound-editing-rhythm, 100x-cg-glossary, nodetool-filmmaking-knowledge, schoolofmotion-dictionary, avid-master-glossary-pdf, wikipedia-glossary-motion-picture, wikipedia-film-editing, wikipedia-cinematography, x-www-izotope-com-en-learn-a-glossary-of-common-and-confusing-, x-designshifu-com-p-14321, x-nofilmschool-com-cinematography-terms, x-canon-europe-com-pro-stories-pro-video-terms, x-www-digitalcameraworld-com-features-dictionary-of-photograph, x-petapixel-com-glossary, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-80b12a9ce715-821_Animator_XI, repo-cdb16737bb0c-bfi-education-look-again
+- climax: wikipedia-glossary-motion-picture, x-www-studiobinder-com-blog-what-is-diegetic-sound, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-cdb16737bb0c-bfi-education-look-again, repo-cefa46e4c834-gcse-film-studies-teachers-
 - prologue: repo-5f958a8d97b0-teaching-guide
+- tension and release: x-bobbyowsinskiblog-com-a-glossary-of-mixing-terms-part-2
 - catharsis: repo-3753cd758e45-FMC312_Film-Analysis-and-Cr
 - irony: snowfrost-sound-editing-rhythm, wikipedia-montage, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-
 - parody: wikipedia-montage, repo-33695278c058-full_doc, repo-bca8819b92cb-bfi-education-moving-image-
@@ -267,14 +364,14 @@ Matching is an exact phrase (plurals and hyphens ignored). Single common words c
 - pastiche: wikipedia-motion-graphics
 - quotation: repo-33695278c058-full_doc, repo-5f958a8d97b0-teaching-guide, repo-bca8819b92cb-bfi-education-moving-image-
 - parallelism: 100x-cg-glossary
-- nostalgia: wikipedia-cinematography, repo-33695278c058-full_doc, repo-cefa46e4c834-gcse-film-studies-teachers-
-- homage: wikipedia-montage, repo-cefa46e4c834-gcse-film-studies-teachers-
-- memorial: repo-33695278c058-full_doc
-- celebration: repo-33695278c058-full_doc, repo-cefa46e4c834-gcse-film-studies-teachers-
-- remix: adobe-premiere-elements-glossary, wikipedia-audio-mixing
+- nostalgia: wikipedia-cinematography, x-www-storyblocks-com-resources-blog-what-is-color-grading, repo-33695278c058-full_doc, repo-cefa46e4c834-gcse-film-studies-teachers-
+- homage: wikipedia-montage, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-classicfm-com-discover-music-musical-terms, repo-cefa46e4c834-gcse-film-studies-teachers-
+- memorial: x-www-classicfm-com-discover-music-musical-terms, x-www-shutterfly-com-ideas-photography-term, repo-33695278c058-full_doc
+- celebration: x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-biteable-com-blog-video-transitions-effects-examples, x-www-shutterfly-com-ideas-photography-term, repo-33695278c058-full_doc, repo-cefa46e4c834-gcse-film-studies-teachers-
+- remix: adobe-premiere-elements-glossary, wikipedia-audio-mixing, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-www-videoproc-com-resource-video-editing-terms-htm
 - highlight reel: adobe-premiere-elements-glossary
-- compilation: snowfrost-sound-editing-rhythm, filmsite-film-terms, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again
+- compilation: snowfrost-sound-editing-rhythm, filmsite-film-terms, x-en-wikipedia-org-wiki-glossary-of-music-terminology, x-open-library-okstate-edu-introfilmtv-p-360, repo-33695278c058-full_doc, repo-3753cd758e45-FMC312_Film-Analysis-and-Cr, repo-bca8819b92cb-bfi-education-moving-image-, repo-cdb16737bb0c-bfi-education-look-again
 
 ## Not found (unverified)
 
-big close-up, group shot, clean single, dirty single, over-the-hip shot, plan-sequence, helicopter shot, top-down shot, god's-eye view, canted frame, hero shot, shoulder-level shot, hip-level shot, knee-level shot, ground-level shot, through-the-window shot, keyhole shot, silhouette framing, multi-screen, pillarbox, windowbox, 9:16 vertical, 1:1 square, safe area, title-safe area, action-safe area, crab move, crane down, lateral tracking shot, lead shot, trailing shot, snap zoom, slow zoom, creeping zoom, whip zoom, whip tilt, swish pan, flash pan, reveal pan, tilt down, camera roll, shaky cam, drone fly-through, FPV shot, slider move, parallax slide, 360-degree rotation, crop-in, digital reframing, simulated camera move, tilt-shift lens, soft focus, pull focus, focus stack, anamorphic flare, barrel distortion, pincushion distortion, swirl bokeh, rolling shutter, shutter angle, shutter speed, sensor noise, blown highlights, crushed blacks, cut on movement, cut on dialogue, reaction cut, hidden cut, seamless cut, whip-pan transition, swish transition, zoom transition, spin transition, slide transition, page peel, flip transition, glitch transition, light leak transition, flash transition, white flash, dip to black, dip to white, fade to white, fade from black, film burn, barn door wipe, radial wipe, split wipe, star wipe, object wipe, smooth cut, form cut, shape cut, sound cut, concept cut, match dissolve, colour match, sound match, thematic match, pickup shot, classical montage, associative montage, split-screen montage, time-lapse montage, music-video montage, rapid cutting, flash cut, stutter edit, strobe cut, beat-synced cut, hit frame, impact frame, extended hold, step printing, frame skipping, frame drop, seamless loop, rewind effect, speed ramp up, speed ramp down, still-frame insertion, photo montage, assembly cut, roll edit, three-point edit, four-point edit, overwrite edit, lift edit, extract edit, insert edit, lap dissolve, teaser, end card, bumper, stinger transition, ultra slow motion, high-speed capture, overcranking, undercranking, pixel motion interpolation, near-freeze, crawl-speed motion, time slice, time freeze, per-letter animation, letter-by-letter reveal, word pop, overshoot pop, bounce-in, elastic animation, fade-in text, tracking-in, tracking-out, text tilt, rotated text, random rotation, jitter text, shake text, text glow, outer glow, stroke text, outline text, hand-drawn font, marker font, brush font, handwriting animation, write-on, text highlight, underline draw, strike-through animation, karaoke captions, lyric captions, word-highlight captions, animated captions, end title, credits roll, decode effect, glitch text, flicker text, neon text, 3D text, extruded text, text on path, text behind subject, depth text, text occlusion, tracked text, text collage, stacked type, typographic poster, cut-out lettering, ransom-note typography, precomp, luma key, difference key, subject isolation, background removal, background replacement, screen blend, multiply blend, add blend, soft light blend, light leak, film burn overlay, film grain overlay, VHS effect, CRT effect, scanlines, analog glitch, datamosh, RGB split, channel shift, ghosting, duplicate layers, tile effect, zoom blur, radial blur, directional blur, gaussian blur, lens blur, motion trails, screen shake, strobe, colour flash, invert, solarize, duotone, tritone, halftone, scale animation, zoom punch, zoom pulse, bounce on beat, shake on beat, flash on beat, scale on beat, glow pulse, slow drift, idle motion, easing in, easing out, linear motion, hold keyframe, bezier easing, anticipation pop, speed lines, radial rays, confetti, sparkle, shine sweep, glint, lens streak, reveal wipe, shutter reveal, split reveal, curtain reveal, iris reveal, colour grade, primary correction, secondary correction, lift/gamma/gain, teal and orange, faded look, matte look, unsharp mask, denoise, stabilisation, warp stabiliser, crop and reframe, auto reframe, scale-to-fill, blurred background fill, mirrored fill, mixed frame rates, mixed resolutions, mixed aspect ratios, resolution mismatch, compression artefacts, interlacing artefacts, scoreboard graphic, channel logo, whoosh, sub drop, braam, stinger, reverse cymbal, reverse reverb, cymbal crash, snare roll, drum fill, tape stop, vinyl crackle, glitch sound, white-noise sweep, shutter sound, crowd roar, stadium ambience, chant, cheering, applause, play-by-play, broadcast audio, lead vocal, ad-lib, call and response, melisma, a cappella, vocal chop, vocal sample, pitch-shifted vocal, slowed and reverb, sped-up version, nightcore, sub-bass, kick, hi-hat, claps, 808, arpeggio, chord progression, minor key, major key, tempo change, accelerando, ritardando, rubato, fermata, stop-time, cold ending, button ending, loop point, LUFS, peak level, de-esser, notch filter, shelf EQ, mid/side, spatialisation, reverb tail, plate reverb, hall reverb, room reverb, slapback, ping-pong delay, flanger, bit-crush, vocoder, pitch correction, formant shift, synchresis, added value, trans-diegetic sound, needle drop, temp music, mickey-mousing, parallel scoring, anempathetic sound, audio hook, hit point, audio-led edit, picture-led edit, beat-matched edit, phrase-matched edit, lyric-matched edit, visual rhythm, sound-picture lock, music-driven pacing, silence under picture, audio dropout, inciting moment, rising action, denouement, epilogue, tension and release, dramatic irony, callback, bookend structure, frame story, meme format, reaction edit, fan edit, hype edit, mixtape edit, AMV, velocity edit, cinematic edit, speed edit, edit culture, short-form vertical video, looping short, trend audio, sound-led meme, template edit
+big close-up, clean single, dirty single, over-the-hip shot, plan-sequence, helicopter shot, top-down shot, god's-eye view, canted frame, hero shot, shoulder-level shot, hip-level shot, knee-level shot, ground-level shot, through-the-window shot, keyhole shot, silhouette framing, multi-screen, pillarbox, windowbox, 9:16 vertical, 1:1 square, safe area, title-safe area, action-safe area, crab move, crane down, lateral tracking shot, lead shot, trailing shot, snap zoom, slow zoom, creeping zoom, whip zoom, whip tilt, swish pan, flash pan, reveal pan, tilt down, camera roll, shaky cam, drone fly-through, FPV shot, slider move, parallax slide, 360-degree rotation, crop-in, digital reframing, simulated camera move, focus stack, anamorphic flare, swirl bokeh, sensor noise, crushed blacks, cut on movement, cut on dialogue, reaction cut, hidden cut, seamless cut, swish transition, spin transition, slide transition, page peel, flip transition, glitch transition, light leak transition, flash transition, white flash, dip to white, film burn, barn door wipe, radial wipe, split wipe, star wipe, object wipe, smooth cut, form cut, shape cut, sound cut, concept cut, colour match, sound match, thematic match, pickup shot, classical montage, associative montage, split-screen montage, time-lapse montage, music-video montage, rapid cutting, flash cut, stutter edit, strobe cut, beat-synced cut, hit frame, impact frame, extended hold, step printing, frame skipping, frame drop, seamless loop, rewind effect, speed ramp up, speed ramp down, still-frame insertion, photo montage, assembly cut, roll edit, three-point edit, four-point edit, overwrite edit, lift edit, extract edit, insert edit, lap dissolve, teaser, end card, bumper, stinger transition, ultra slow motion, high-speed capture, pixel motion interpolation, near-freeze, crawl-speed motion, time slice, time freeze, per-letter animation, letter-by-letter reveal, word pop, overshoot pop, bounce-in, elastic animation, fade-in text, tracking-out, text tilt, rotated text, random rotation, jitter text, shake text, text glow, outer glow, stroke text, outline text, hand-drawn font, marker font, brush font, handwriting animation, write-on, text highlight, underline draw, strike-through animation, karaoke captions, lyric captions, word-highlight captions, animated captions, end title, credits roll, decode effect, glitch text, flicker text, neon text, 3D text, extruded text, text on path, text behind subject, depth text, text occlusion, tracked text, text collage, stacked type, typographic poster, cut-out lettering, ransom-note typography, precomp, luma key, difference key, subject isolation, background removal, background replacement, screen blend, multiply blend, add blend, soft light blend, film burn overlay, dust and scratches, film grain overlay, VHS effect, CRT effect, scanlines, analog glitch, datamosh, RGB split, channel shift, ghosting, duplicate layers, tile effect, zoom blur, radial blur, directional blur, gaussian blur, motion trails, screen shake, colour flash, solarize, tritone, halftone, scale animation, zoom punch, zoom pulse, bounce on beat, shake on beat, flash on beat, scale on beat, glow pulse, slow drift, idle motion, easing in, easing out, linear motion, hold keyframe, bezier easing, anticipation pop, speed lines, radial rays, confetti, shine sweep, lens streak, reveal wipe, shutter reveal, split reveal, curtain reveal, iris reveal, colour grade, primary correction, lift/gamma/gain, faded look, matte look, denoise, warp stabiliser, crop and reframe, auto reframe, scale-to-fill, blurred background fill, mirrored fill, mixed frame rates, mixed resolutions, mixed aspect ratios, resolution mismatch, interlacing artefacts, scoreboard graphic, channel logo, sub drop, braam, stinger, reverse cymbal, reverse reverb, cymbal crash, snare roll, drum fill, tape stop, vinyl crackle, glitch sound, white-noise sweep, shutter sound, crowd roar, stadium ambience, cheering, applause, play-by-play, broadcast audio, call and response, vocal chop, vocal sample, pitch-shifted vocal, slowed and reverb, sped-up version, nightcore, hi-hat, claps, stop-time, cold ending, button ending, loop point, notch filter, shelf EQ, spatialisation, reverb tail, hall reverb, ping-pong delay, bit-crush, vocoder, formant shift, trans-diegetic sound, temp music, mickey-mousing, parallel scoring, audio hook, hit point, audio-led edit, picture-led edit, beat-matched edit, phrase-matched edit, lyric-matched edit, visual rhythm, sound-picture lock, music-driven pacing, silence under picture, audio dropout, inciting moment, rising action, denouement, epilogue, dramatic irony, callback, bookend structure, frame story, meme format, reaction edit, fan edit, hype edit, mixtape edit, AMV, velocity edit, cinematic edit, speed edit, edit culture, short-form vertical video, looping short, trend audio, sound-led meme, template edit
