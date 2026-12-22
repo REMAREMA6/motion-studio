@@ -117,3 +117,12 @@ All **112/112 Category E names** were reviewed. Outcome counts:
 Perceptual audio playback failed, so source identity, dialogue/music/FX character and musical structure remain not assessable rather than absent. Objective 1-second RMS and stereo measurements were recorded with their limits; they do not identify sound sources or prove beat synchronisation.
 
 See [Category E item-by-item audit](./ISSUE_5_CATEGORY_E_SOUND_MUSIC_RHYTHM_AUDIT.md). **Cumulative progress: 355/390 names reviewed (91.0%).** Category F remains.
+
+## Execution pass 6 — Category F completed
+
+All **34/34 Category F names** were reviewed. Outcome counts:
+- unresolved: 3
+- not observed after adequate inspection: 13
+- observed and supported: 17
+- not assessable from this clip: 1
+See [Category F item-by-item audit](./ISSUE_5_CATEGORY_F_NARRATIVE_AV_FUNCTION_AUDIT.md). **Cumulative first-pass progress: 389/390 names reviewed (99.7%).**
