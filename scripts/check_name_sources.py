@@ -38,6 +38,12 @@ SOURCES = {
  "wikipedia-color-grading": "https://en.wikipedia.org/wiki/Color_grading",
  "wikipedia-audio-mixing": "https://en.wikipedia.org/wiki/Audio_mixing_(recorded_music)",
 }
+# further URLs, one per line, in scripts/name_source_urls.txt
+_urls = ROOT / "scripts" / "name_source_urls.txt"
+if _urls.exists():
+    for _u in _urls.read_text().split():
+        _k = "x-" + re.sub(r"[^a-z0-9]+", "-", _u.split("//", 1)[-1].lower()).strip("-")[:60]
+        SOURCES[_k] = _u
 HDR = {"User-Agent": "Mozilla/5.0 (research retrieval for motion-studio)"}
 
 def norm(s):
