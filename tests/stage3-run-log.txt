@@ -1,0 +1,39 @@
+=== run 1 ===
+PASS hard cuts found within 0.1 s [2.0, 3.52, 4.52, 7.04, 8.24]
+PASS fade out found 7.6-8.2 [{'type': 'fade_out', 'start': 7.68, 'end': 8.2}]
+PASS shot count 6 6
+PASS one freeze 5.5-7.0 after motion [{'start': 5.48, 'end': 7.04, 'kind': 'held_after_motion'}]
+PASS no slow-motion hint on a clean test []
+PASS silence 5.5-7.0 found [{'start': 5.55, 'end': 6.943}]
+PASS 5 click onsets found [2.043, 3.529, 4.528, 7.036, 8.243]
+PASS synced clicks: all cuts near onsets {'fraction_of_cuts_near': 1.0, 'chance_mean': 0.086, 'chance_p_at_least_this': 0.0}
+PASS off-sync clicks: not better than chance {'fraction_of_cuts_near': 0.167, 'chance_mean': 0.125, 'chance_p_at_least_this': 0.554}
+PASS aspect 16:9 and no black bars [320, 180, 0, 0]
+PASS text read in shot 1 ['00:00:01', '25|']
+exit code 0
+=== run 2 ===
+PASS hard cuts found within 0.1 s [2.0, 3.52, 4.52, 7.04, 8.24]
+PASS fade out found 7.6-8.2 [{'type': 'fade_out', 'start': 7.68, 'end': 8.2}]
+PASS shot count 6 6
+PASS one freeze 5.5-7.0 after motion [{'start': 5.48, 'end': 7.04, 'kind': 'held_after_motion'}]
+PASS no slow-motion hint on a clean test []
+PASS silence 5.5-7.0 found [{'start': 5.55, 'end': 6.943}]
+PASS 5 click onsets found [2.043, 3.529, 4.528, 7.036, 8.243]
+PASS synced clicks: all cuts near onsets {'fraction_of_cuts_near': 1.0, 'chance_mean': 0.082, 'chance_p_at_least_this': 0.0}
+PASS off-sync clicks: not better than chance {'fraction_of_cuts_near': 0.167, 'chance_mean': 0.125, 'chance_p_at_least_this': 0.548}
+PASS aspect 16:9 and no black bars [320, 180, 0, 0]
+PASS text read in shot 1 ['00:00:01', '25|']
+exit code 0
+=== run 3 ===
+PASS hard cuts found within 0.1 s [2.0, 3.52, 4.52, 7.04, 8.24]
+PASS fade out found 7.6-8.2 [{'type': 'fade_out', 'start': 7.68, 'end': 8.2}]
+PASS shot count 6 6
+FAIL one freeze 5.5-7.0 after motion [{'start': 2.0, 'end': 2.68, 'kind': 'held_after_motion'}, {'start': 2.68, 'end': 3.52, 'kind': 'still_picture_or_static_source'}, {'start': 5.48, 'end': 7.04, 'kind': 'held_after_motion'}]
+PASS no slow-motion hint on a clean test []
+PASS silence 5.5-7.0 found [{'start': 5.55, 'end': 6.943}]
+PASS 5 click onsets found [2.043, 3.529, 4.528, 7.036, 8.243]
+PASS synced clicks: all cuts near onsets {'fraction_of_cuts_near': 1.0, 'chance_mean': 0.082, 'chance_p_at_least_this': 0.0}
+PASS off-sync clicks: not better than chance {'fraction_of_cuts_near': 0.167, 'chance_mean': 0.125, 'chance_p_at_least_this': 0.548}
+PASS aspect 16:9 and no black bars [320, 180, 0, 0]
+PASS text read in shot 1 ['00:00:01', '25|']
+exit code 1
