@@ -1,0 +1,24 @@
+=== run 1 ===
+FAILED ('/home/runner/work/motion-studio/motion-studio/tests/make_test_video.py', '/tmp/tmpxgy9cgdr')
+Traceback (most recent call last):
+  File "/home/runner/work/motion-studio/motion-studio/tests/make_test_video.py", line 5, in <module>
+    import subprocess, sys, os, numpy as np, wave
+ModuleNotFoundError: No module named 'numpy'
+
+exit code 1
+=== run 2 ===
+FAILED ('/home/runner/work/motion-studio/motion-studio/tests/make_test_video.py', '/tmp/tmppf6z8d1s')
+Traceback (most recent call last):
+  File "/home/runner/work/motion-studio/motion-studio/tests/make_test_video.py", line 5, in <module>
+    import subprocess, sys, os, numpy as np, wave
+ModuleNotFoundError: No module named 'numpy'
+
+exit code 1
+=== run 3 ===
+FAILED ('/home/runner/work/motion-studio/motion-studio/tests/make_test_video.py', '/tmp/tmpm51lz85y')
+Traceback (most recent call last):
+  File "/home/runner/work/motion-studio/motion-studio/tests/make_test_video.py", line 5, in <module>
+    import subprocess, sys, os, numpy as np, wave
+ModuleNotFoundError: No module named 'numpy'
+
+exit code 1
