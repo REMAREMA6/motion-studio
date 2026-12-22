@@ -74,3 +74,15 @@ The next recorded work must contain actual item-level observations, not another 
 The 53 Category A checklist rows now have explicit outcomes and link to [the full item-by-item audit](./ISSUE_5_CATEGORY_A_CAMERA_FRAMING_AUDIT.md). The audit includes timestamps, visible evidence, observation method, recognition cues, alternatives, confidence and qualified function where applicable.
 
 **Overall Stage 1 progress: 53/390 names reviewed (13.6%).** Categories B–F remain unreviewed in this execution pass. A checked box means the item was assessed and assigned an outcome; it does not mean the technique was detected. Issues #4 and #5 remain open.
+
+
+## Execution pass 2 — Category B completed
+
+All **61/61 Category B names** were inspected and assigned explicit outcomes. Outcome counts:
+- observed and supported: 12
+- not observed after adequate inspection: 25
+- not assessable from this clip: 21
+- unresolved: 3
+Evidence includes targeted boundary strips, with held frames at 2.400–3.288s and 20.500–21.513s, a straight-cut candidate at 3.288–3.583s, and terminal dimming at 21.513–21.850s. Continuous playback and perceptual audio listening remained unavailable, so audio bridges/J-L cuts/beat-sync and other motion-dependent details were not falsely marked absent.
+
+See [Category B item-by-item audit](./ISSUE_5_CATEGORY_B_EDITING_TEMPORAL_AUDIT.md). **Cumulative Stage 1 progress: 114/390 names reviewed (29.2%).** Categories C–F remain.
