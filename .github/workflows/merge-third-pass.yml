@@ -1,0 +1,26 @@
+name: Merge third pass names into index
+on:
+  workflow_dispatch:
+  push:
+    branches: [name-index-third-pass]
+    paths:
+      - scripts/merge_third_pass.py
+      - .github/workflows/merge-third-pass.yml
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: name-index-third-pass
+      - name: Merge names into the Stage 1 index
+        run: python3 scripts/merge_third_pass.py
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/VIDEO_ELEMENT_NAME_INDEX_AND_IDENTIFICATION_ART.md docs/VIDEO_ELEMENT_NAME_INDEX_THIRD_PASS_STATUS.md
+          git diff --cached --quiet || git commit -m "Merge 614 third-pass names into the Stage 1 index (generated)"
+          git push
