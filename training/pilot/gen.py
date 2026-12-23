@@ -403,7 +403,8 @@ def check_dims(path, name):
     return (abs(w / h - 9 / 16) < 0.02) if name == "9:16 vertical" else (w, h) == (W, H)
 
 
-CUTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cuts.json')))
+CUTS = json.load(open(os.environ.get("CUTS_FILE") or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cuts.json')))
+SEED_OFFSET = int(os.environ.get("SEED_OFFSET", "0"))
 
 
 def main():
@@ -416,7 +417,7 @@ def main():
         od = os.path.join(outdir, name.replace(" ", "_").replace(":", "x"))
         os.makedirs(od, exist_ok=True)
         ok = bad = 0; secs = 0.0
-        for seed in range(n):
+        for seed in range(SEED_OFFSET, SEED_OFFSET + n):
             t_start = time.time()
             for attempt in range(4):
                 rng = random.Random(f"{name}-{seed}-{attempt}")
