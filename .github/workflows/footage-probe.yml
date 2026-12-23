@@ -1,0 +1,21 @@
+name: footage-probe
+on:
+  push:
+    branches: [footage]
+    paths: ["training/footage/probe.py", ".github/workflows/footage-probe.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    if: ${{ github.actor != 'github-actions[bot]' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 training/footage/probe.py
+      - name: Commit result
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add training/footage/PROBE.md
+          git commit -m "chore: footage source probe result"
+          git push
