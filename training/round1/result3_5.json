@@ -1,0 +1,68 @@
+{
+ "group": 5,
+ "names": [
+  "clarity",
+  "blur-in",
+  "perspective",
+  "slow-fast-slow",
+  "scale-in"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 192,
+   "mb": 11.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/17b8568ee9bce836263742a02e9f39ecfb9180be.tar",
+   "pass_fail_per_name": {
+    "clarity": [
+     40,
+     0
+    ],
+    "blur-in": [
+     40,
+     0
+    ],
+    "perspective": [
+     40,
+     0
+    ],
+    "slow-fast-slow": [
+     32,
+     8
+    ],
+    "scale-in": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 48,
+   "mb": 3.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8c21b5106bc2f2386475c21ad0d557ff12c5a57e.tar",
+   "pass_fail_per_name": {
+    "clarity": [
+     10,
+     0
+    ],
+    "blur-in": [
+     10,
+     0
+    ],
+    "perspective": [
+     10,
+     0
+    ],
+    "slow-fast-slow": [
+     8,
+     2
+    ],
+    "scale-in": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
