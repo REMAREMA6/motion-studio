@@ -1,0 +1,86 @@
+{
+ "group": 4,
+ "names": [
+  "dip to colour",
+  "chromatic aberration",
+  "black and white",
+  "sepia",
+  "sharpen",
+  "rotation",
+  "light leak"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 280,
+   "mb": 17.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/08e20a8d932599937d501f370ec4a12f03b40f94.tar",
+   "pass_fail_per_name": {
+    "dip to colour": [
+     40,
+     0
+    ],
+    "chromatic aberration": [
+     40,
+     0
+    ],
+    "black and white": [
+     40,
+     0
+    ],
+    "sepia": [
+     40,
+     0
+    ],
+    "sharpen": [
+     40,
+     0
+    ],
+    "rotation": [
+     40,
+     0
+    ],
+    "light leak": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 70,
+   "mb": 4.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b8bb4d99b0c59ea7f1d94a88830b4d2a99409da6.tar",
+   "pass_fail_per_name": {
+    "dip to colour": [
+     10,
+     0
+    ],
+    "chromatic aberration": [
+     10,
+     0
+    ],
+    "black and white": [
+     10,
+     0
+    ],
+    "sepia": [
+     10,
+     0
+    ],
+    "sharpen": [
+     10,
+     0
+    ],
+    "rotation": [
+     10,
+     0
+    ],
+    "light leak": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

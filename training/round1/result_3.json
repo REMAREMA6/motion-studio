@@ -1,0 +1,86 @@
+{
+ "group": 3,
+ "names": [
+  "dip to white",
+  "grain",
+  "saturation",
+  "high contrast",
+  "directional blur",
+  "scale",
+  "whip-pan transition"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 279,
+   "mb": 50.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/c27c4b0e665f065e1a338603309a6bc451dd1f23.tar",
+   "pass_fail_per_name": {
+    "dip to white": [
+     40,
+     0
+    ],
+    "grain": [
+     40,
+     0
+    ],
+    "saturation": [
+     40,
+     0
+    ],
+    "high contrast": [
+     40,
+     0
+    ],
+    "directional blur": [
+     39,
+     1
+    ],
+    "scale": [
+     40,
+     0
+    ],
+    "whip-pan transition": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 69,
+   "mb": 13.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/f947de4c25867c5fa582ba83d80fcc3f578d2a68.tar",
+   "pass_fail_per_name": {
+    "dip to white": [
+     10,
+     0
+    ],
+    "grain": [
+     10,
+     0
+    ],
+    "saturation": [
+     10,
+     0
+    ],
+    "high contrast": [
+     9,
+     1
+    ],
+    "directional blur": [
+     10,
+     0
+    ],
+    "scale": [
+     10,
+     0
+    ],
+    "whip-pan transition": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

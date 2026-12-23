@@ -1,0 +1,86 @@
+{
+ "group": 5,
+ "names": [
+  "freeze frame",
+  "posterization",
+  "tint",
+  "duotone",
+  "mosaic",
+  "canted frame",
+  "screen shake"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 280,
+   "mb": 16.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/584ab0adea9f845d8123dc73fc051e1cb08a55a6.tar",
+   "pass_fail_per_name": {
+    "freeze frame": [
+     40,
+     0
+    ],
+    "posterization": [
+     40,
+     0
+    ],
+    "tint": [
+     40,
+     0
+    ],
+    "duotone": [
+     40,
+     0
+    ],
+    "mosaic": [
+     40,
+     0
+    ],
+    "canted frame": [
+     40,
+     0
+    ],
+    "screen shake": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 70,
+   "mb": 4.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a2e5e62a6ec7bab004d85c711c4ae130b934b477.tar",
+   "pass_fail_per_name": {
+    "freeze frame": [
+     10,
+     0
+    ],
+    "posterization": [
+     10,
+     0
+    ],
+    "tint": [
+     10,
+     0
+    ],
+    "duotone": [
+     10,
+     0
+    ],
+    "mosaic": [
+     10,
+     0
+    ],
+    "canted frame": [
+     10,
+     0
+    ],
+    "screen shake": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
