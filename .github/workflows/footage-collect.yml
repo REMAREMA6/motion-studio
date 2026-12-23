@@ -17,11 +17,14 @@ jobs:
       - name: Collect
         env:
           SANITY_PROXY_KEY: ${{ secrets.SANITY_PROXY_KEY }}
-        run: python3 training/footage/collect.py
-      - name: Commit manifest and contact sheets
+        run: |
+          set -o pipefail
+          python3 -u training/footage/collect.py 2>&1 | tee training/footage/run.log
+      - name: Commit manifest, log and contact sheets
+        if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add training/footage/manifest.json training/footage/FOOTAGE.md training/footage/sheets
-          git commit -m "chore: collected footage manifest and contact sheets"
+          git add -A training/footage/manifest.json training/footage/FOOTAGE.md training/footage/sheets training/footage/run.log || true
+          git commit -m "chore: collected footage manifest, log and contact sheets"
           git pull --rebase -q origin footage; git push -q origin HEAD:footage

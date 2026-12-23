@@ -110,35 +110,42 @@ def good(path, L):
 
 # ---------------- download, transcode, cut
 manifest = []
+import traceback
+def process(s):
+        raw = f"{W}/raw/{s['id']}.bin"
+        if not download(s["url"], raw):
+            print("download failed:", s["id"], s["url"]); return
+        src = f"{W}/src/{s['id']}.mp4"
+        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "20", "-t", "520", "-i", raw, "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360,fps=24",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k", "-ac", "2", src], capture_output=True, text=True)
+        os.remove(raw)
+        if r.returncode != 0 or not os.path.exists(src):
+            print("transcode failed:", s["id"], r.stderr[-200:]); return
+        wins, dur = windows(src)
+        chunks = []
+        for a, b in wins:
+            t = a
+            while b - t >= MIN_WIN:
+                L = min(MAX_CLIP, b - t); chunks.append((round(t, 2), round(L, 2))); t += L
+        spread = []
+        for t_, L_ in chunks:  # variety: neighbouring clips of one shot look alike, so keep them GAP seconds apart
+            if not spread or t_ - spread[-1][0] >= GAP: spread.append((t_, L_))
+        if len(spread) > PER_SRC:
+            spread = [spread[int(i * len(spread) / PER_SRC)] for i in range(PER_SRC)]
+        chunks = spread
+        print(s["id"], "dur", round(dur), "windows", len(wins), "clips", len(chunks))
+        for t, L in chunks:
+            name = f"{s['id']}_{int(t * 100):06d}.mp4"
+            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-t", str(L), "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k", f"{W}/clips/{name}"], capture_output=True)
+            if r.returncode == 0 and good(f"{W}/clips/{name}", L):
+                manifest.append(dict(file=name, source=s["id"], title=s["title"], licence=s["licence"], author=s["author"], url=s["url"], start=t, dur=L))
+        os.remove(src)
+
 for s in sources:
-    raw = f"{W}/raw/{s['id']}.bin"
-    if not download(s["url"], raw):
-        print("download failed:", s["id"], s["url"]); continue
-    src = f"{W}/src/{s['id']}.mp4"
-    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "20", "-t", "520", "-i", raw, "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360,fps=24",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k", "-ac", "2", src], capture_output=True, text=True)
-    os.remove(raw)
-    if r.returncode != 0 or not os.path.exists(src):
-        print("transcode failed:", s["id"], r.stderr[-200:]); continue
-    wins, dur = windows(src)
-    chunks = []
-    for a, b in wins:
-        t = a
-        while b - t >= MIN_WIN:
-            L = min(MAX_CLIP, b - t); chunks.append((round(t, 2), round(L, 2))); t += L
-    spread = []
-    for t_, L_ in chunks:  # variety: neighbouring clips of one shot look alike, so keep them GAP seconds apart
-        if not spread or t_ - spread[-1][0] >= GAP: spread.append((t_, L_))
-    if len(spread) > PER_SRC:
-        spread = [spread[int(i * len(spread) / PER_SRC)] for i in range(PER_SRC)]
-    chunks = spread
-    print(s["id"], "dur", round(dur), "windows", len(wins), "clips", len(chunks))
-    for t, L in chunks:
-        name = f"{s['id']}_{int(t * 100):06d}.mp4"
-        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-t", str(L), "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k", f"{W}/clips/{name}"], capture_output=True)
-        if r.returncode == 0 and good(f"{W}/clips/{name}", L):
-            manifest.append(dict(file=name, source=s["id"], title=s["title"], licence=s["licence"], author=s["author"], url=s["url"], start=t, dur=L))
-    os.remove(src)
+    try: process(s)
+    except Exception:
+        print("SOURCE FAILED:", s["id"], s["url"]); traceback.print_exc()
+    sys.stdout.flush()
 json.dump(manifest, open("training/footage/manifest.json", "w"), indent=1)
 print("clips:", len(manifest), "seconds:", round(sum(m["dur"] for m in manifest)))
 
