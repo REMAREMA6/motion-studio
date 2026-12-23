@@ -1,0 +1,59 @@
+{
+ "group": 7,
+ "names": [
+  "zoom out",
+  "type-on",
+  "volumetric light",
+  "keyhole shot"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 155,
+   "mb": 5.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2e3f1342203d888a99566921443cb617057aae86.tar",
+   "pass_fail_per_name": {
+    "zoom out": [
+     40,
+     0
+    ],
+    "type-on": [
+     40,
+     0
+    ],
+    "volumetric light": [
+     35,
+     5
+    ],
+    "keyhole shot": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 36,
+   "mb": 1.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/e19130a48df4a831492f6ee20c101bc98f5df6a1.tar",
+   "pass_fail_per_name": {
+    "zoom out": [
+     10,
+     0
+    ],
+    "type-on": [
+     10,
+     0
+    ],
+    "volumetric light": [
+     6,
+     4
+    ],
+    "keyhole shot": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
