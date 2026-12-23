@@ -1,0 +1,68 @@
+{
+ "group": 3,
+ "names": [
+  "split toning",
+  "crash zoom",
+  "pan-and-scan",
+  "speed ramp up",
+  "pulse"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 186,
+   "mb": 11.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/6cb6e5d80684e85629eb37029c2e2accab741d11.tar",
+   "pass_fail_per_name": {
+    "split toning": [
+     40,
+     0
+    ],
+    "crash zoom": [
+     40,
+     0
+    ],
+    "pan-and-scan": [
+     39,
+     1
+    ],
+    "speed ramp up": [
+     27,
+     13
+    ],
+    "pulse": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 44,
+   "mb": 3.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/83482b8362ecb13ac3eda4deea96352959560ea2.tar",
+   "pass_fail_per_name": {
+    "split toning": [
+     10,
+     0
+    ],
+    "crash zoom": [
+     10,
+     0
+    ],
+    "pan-and-scan": [
+     6,
+     4
+    ],
+    "speed ramp up": [
+     8,
+     2
+    ],
+    "pulse": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
