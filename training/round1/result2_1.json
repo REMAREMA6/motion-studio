@@ -1,0 +1,68 @@
+{
+ "group": 1,
+ "names": [
+  "iris",
+  "faded look",
+  "dust and scratches",
+  "frame skipping",
+  "interlacing artefacts"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 171,
+   "mb": 11.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/77651af75405e47b56e57f4019318ed930f14438.tar",
+   "pass_fail_per_name": {
+    "iris": [
+     40,
+     0
+    ],
+    "faded look": [
+     40,
+     0
+    ],
+    "dust and scratches": [
+     40,
+     0
+    ],
+    "frame skipping": [
+     27,
+     13
+    ],
+    "interlacing artefacts": [
+     24,
+     16
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 3.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/061b2ec59e46efea944815630f8b01c19da5a958.tar",
+   "pass_fail_per_name": {
+    "iris": [
+     10,
+     0
+    ],
+    "faded look": [
+     10,
+     0
+    ],
+    "dust and scratches": [
+     10,
+     0
+    ],
+    "frame skipping": [
+     10,
+     0
+    ],
+    "interlacing artefacts": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}
