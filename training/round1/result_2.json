@@ -1,0 +1,86 @@
+{
+ "group": 2,
+ "names": [
+  "fade-out",
+  "vignette",
+  "glow",
+  "white point",
+  "gaussian blur",
+  "zoom pulse",
+  "fade to white"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 280,
+   "mb": 13.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/49638c646f6564d8fccc82132a7098ff5de4a491.tar",
+   "pass_fail_per_name": {
+    "fade-out": [
+     40,
+     0
+    ],
+    "vignette": [
+     40,
+     0
+    ],
+    "glow": [
+     40,
+     0
+    ],
+    "white point": [
+     40,
+     0
+    ],
+    "gaussian blur": [
+     40,
+     0
+    ],
+    "zoom pulse": [
+     40,
+     0
+    ],
+    "fade to white": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 70,
+   "mb": 3.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/21d46128f527ee5610d6e509fa20c13d2eef7c92.tar",
+   "pass_fail_per_name": {
+    "fade-out": [
+     10,
+     0
+    ],
+    "vignette": [
+     10,
+     0
+    ],
+    "glow": [
+     10,
+     0
+    ],
+    "white point": [
+     10,
+     0
+    ],
+    "gaussian blur": [
+     10,
+     0
+    ],
+    "zoom pulse": [
+     10,
+     0
+    ],
+    "fade to white": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
