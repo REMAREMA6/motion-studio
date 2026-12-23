@@ -1,0 +1,68 @@
+{
+ "group": 2,
+ "names": [
+  "slide edit",
+  "matte look",
+  "tile effect",
+  "stutter edit",
+  "fisheye lens"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 10.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b906cefc26cd3709454ce514d5cb403b5aca489a.tar",
+   "pass_fail_per_name": {
+    "slide edit": [
+     40,
+     0
+    ],
+    "matte look": [
+     40,
+     0
+    ],
+    "tile effect": [
+     40,
+     0
+    ],
+    "stutter edit": [
+     40,
+     0
+    ],
+    "fisheye lens": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/58718bbf76daa1744946fd2da9e6f97b0b00b57a.tar",
+   "pass_fail_per_name": {
+    "slide edit": [
+     10,
+     0
+    ],
+    "matte look": [
+     10,
+     0
+    ],
+    "tile effect": [
+     10,
+     0
+    ],
+    "stutter edit": [
+     10,
+     0
+    ],
+    "fisheye lens": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
