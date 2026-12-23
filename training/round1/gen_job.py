@@ -21,7 +21,8 @@ man = {m["file"]: m for m in json.load(open(os.path.join(src, "manifest.json")))
 def cuts(files, path):
     json.dump({os.path.basename(f): {"windows": [[0.0, round(man[os.path.basename(f)]["dur"] - 0.05, 2)]]} for f in files}, open(path, "w"))
 cuts(train_src, f"{W}/cuts_train.json"); cuts(test_src, f"{W}/cuts_test.json")
-labels = json.load(open(os.path.join(HERE, "labels.json")))[group::ngroups]
+RND = os.environ.get("ROUND", "round1")
+labels = json.load(open(os.path.join(HERE, "labels2.json" if RND == "round2" else "labels.json")))[group::ngroups]
 print("group", group, "labels", [l["name"] for l in labels], "train sources", len(train_src), "test sources", len(test_src), flush=True)
 
 result = {"group": group, "names": [l["name"] for l in labels], "ntrain": ntrain, "ntest": ntest, "splits": {}}
@@ -34,7 +35,7 @@ for split, n, off, cf, sdir in (("train", ntrain, 0, f"{W}/cuts_train.json", tra
         if not os.path.exists(d): os.symlink(os.path.abspath(f), d)
     out = f"{W}/out_{split}"; shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     env = dict(os.environ, CUTS_FILE=cf, SEED_OFFSET=str(off))
-    for mod in ("gen", "gen2"):
+    for mod in ("gen", "gen2", "gen3"):
         names = [l["name"] for l in labels if l["module"] == mod]
         if names:
             subprocess.run([sys.executable, os.path.join(PILOT, f"{mod}.py"), sd, out, str(n)] + names, env=env, check=True)
@@ -43,7 +44,7 @@ for split, n, off, cf, sdir in (("train", ntrain, 0, f"{W}/cuts_train.json", tra
     for r in rows:
         if r["passed"] and r["file"]:
             r["file"] = os.path.relpath(r["file"], out); keep.append(r)
-    tarp = f"{W}/round1_{split}_g{group}.tar"
+    tarp = f"{W}/{RND}_{split}_g{group}.tar"
     with tarfile.open(tarp, "w") as t:
         for r in keep: t.add(os.path.join(out, r["file"]), arcname=r["file"])
         mf = f"{W}/manifest_{split}_{group}.jsonl"; open(mf, "w").write("\n".join(json.dumps(r) for r in keep) + "\n"); t.add(mf, arcname="manifest.jsonl")
@@ -58,4 +59,4 @@ for split, n, off, cf, sdir in (("train", ntrain, 0, f"{W}/cuts_train.json", tra
         except Exception: url = "UPLOAD FAILED: " + r.stdout[:200]
     result["splits"][split] = {"clips": len(keep), "mb": round(os.path.getsize(tarp) / 1e6, 1), "url": url, "pass_fail_per_name": per}
     print(split, result["splits"][split], flush=True)
-json.dump(result, open(os.path.join(HERE, f"result_{group}.json"), "w"), indent=1)
+json.dump(result, open(os.path.join(HERE, f"result_{group}.json" if RND == "round1" else f"result2_{group}.json"), "w"), indent=1)
