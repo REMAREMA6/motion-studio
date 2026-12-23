@@ -1,0 +1,68 @@
+{
+ "group": 0,
+ "names": [
+  "blown highlights",
+  "dolly zoom",
+  "kinetic typography",
+  "push transition",
+  "fast cutting"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 196,
+   "mb": 10.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2eeaad68aa6660a1f4f6e6f2393eef71b4b854e6.tar",
+   "pass_fail_per_name": {
+    "blown highlights": [
+     36,
+     4
+    ],
+    "dolly zoom": [
+     40,
+     0
+    ],
+    "kinetic typography": [
+     40,
+     0
+    ],
+    "push transition": [
+     40,
+     0
+    ],
+    "fast cutting": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 2.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/326bab28125b168bb4a9e740baee1b49dfc1233b.tar",
+   "pass_fail_per_name": {
+    "blown highlights": [
+     9,
+     1
+    ],
+    "dolly zoom": [
+     10,
+     0
+    ],
+    "kinetic typography": [
+     10,
+     0
+    ],
+    "push transition": [
+     10,
+     0
+    ],
+    "fast cutting": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
