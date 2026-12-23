@@ -8,7 +8,7 @@ import numpy as np
 
 W = "work"; os.makedirs(W + "/raw", exist_ok=True); os.makedirs(W + "/src", exist_ok=True); os.makedirs(W + "/clips", exist_ok=True)
 UA = "motion-studio-footage/1.0 (research dataset; contact via GitHub REMAREMA6)"
-MIN_WIN, MAX_CLIP, PER_SRC = 4.4, 8.0, 14
+MIN_WIN, MAX_CLIP, PER_SRC, GAP = 4.4, 6.0, 12, 20.0  # clips from one source start at least GAP s apart
 
 def jget(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as f:
@@ -25,25 +25,44 @@ sources.append(dict(id="tos", url="https://download.blender.org/demo/movies/ToS/
 try:
     d = jget("https://archive.org/metadata/NASA-Ultra-High-Definition")
     files = [f for f in d["files"] if f["name"].lower().endswith(".mp4") and 5e6 < int(f.get("size", 0)) < 4e8]
-    for i, f in enumerate(sorted(files, key=lambda f: -int(f["size"]))[:6]):
+    seen = set(); picked = []
+    for f in sorted(files, key=lambda f: -int(f["size"])):
+        key = f["name"].split("_")[0].lower()  # the same video is often listed in several encodings
+        if key not in seen: seen.add(key); picked.append(f)
+    for i, f in enumerate(picked[:6]):
         sources.append(dict(id=f"nasa{i}", url="https://archive.org/download/NASA-Ultra-High-Definition/" + urllib.parse.quote(f["name"]),
                             licence="Public Domain Mark 1.0", author="NASA", title=f["name"]))
 except Exception as e:
     print("NASA list failed:", e)
+try:
+    q = urllib.parse.urlencode({"q": "collection:prelinger AND mediatype:movies AND format:MPEG4", "fl[]": ["identifier", "title", "licenseurl"], "rows": 60, "sort[]": "downloads desc", "output": "json"}, doseq=True)
+    got = 0
+    for x in jget("https://archive.org/advancedsearch.php?" + q)["response"]["docs"]:
+        if got >= 8: break
+        md = jget("https://archive.org/metadata/" + x["identifier"])
+        fs = [f for f in md["files"] if f["name"].lower().endswith(".mp4") and 5e6 < int(f.get("size", 0)) < 3e8]
+        if not fs: continue
+        f = sorted(fs, key=lambda f: -int(f["size"]))[0]
+        sources.append(dict(id=f"pre{got}", url=f"https://archive.org/download/{x['identifier']}/" + urllib.parse.quote(f["name"]),
+                            licence="Public domain (Prelinger Archives)", author="Prelinger Archives", title=str(x.get("title", x["identifier"]))[:80]))
+        got += 1
+except Exception as e:
+    print("Prelinger list failed:", e)
 n = 0
-for q in ["nature", "city timelapse", "ocean waves", "aerial", "animals", "street", "mountains", "clouds", "river", "forest"]:
-    if n >= 8: break
+for q in ["nature", "city timelapse", "ocean waves", "aerial view", "animals", "street", "mountains", "river", "forest", "traffic", "snow", "fire", "market", "train", "flowers", "birds", "sunset", "beach", "waterfall", "people walking"]:
+    if n >= 10: break
     try:
-        p = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrsearch": "filetype:video " + q, "gsrnamespace": 6, "gsrlimit": 12,
+        p = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrsearch": "filetype:video " + q, "gsrnamespace": 6, "gsrlimit": 50,
                                     "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiextmetadatafilter": "LicenseShortName|Artist"})
-        d = jget("https://commons.wikimedia.org/w/api.php?" + p)
+        d = jget("https://commons.wikimedia.org/w/api.php?" + p); found = 0
         for pg in d.get("query", {}).get("pages", {}).values():
             ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
             lic = md.get("LicenseShortName", {}).get("value", "")
             if (lic.startswith("CC0") or lic.lower().startswith("public domain") or lic.startswith("PD")) and ii["size"] < 2.5e8 and ii["mime"] in ("video/webm", "video/mp4"):
                 if any(s["url"] == ii["url"] for s in sources): continue
                 sources.append(dict(id=f"wc{n}", url=ii["url"], licence=lic, author=md.get("Artist", {}).get("value", "")[:80], title=pg["title"]))
-                n += 1; break
+                n += 1; found += 1
+                if found >= 2: break
     except Exception as e:
         print("commons query failed:", q, e)
     time.sleep(2)
@@ -73,6 +92,22 @@ def windows(path):
     b = [0] + t + [dur]
     return [(x + 0.3, y - 0.3) for x, y in zip(b[:-1], b[1:]) if y - x - 0.6 >= MIN_WIN], dur
 
+# ---------------- quality gate: no black/white/title-card frames, no hidden cut between first and last frame
+def grab(path, t):
+    cap = cv2.VideoCapture(path); cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000); ok, f = cap.read(); cap.release()
+    return f if ok else None
+
+def good(path, L):
+    fr = [grab(path, t) for t in (0.1, L / 2, L - 0.2)]
+    if any(f is None for f in fr): return False
+    for f in fr:
+        g = cv2.cvtColor(f, cv2.COLOR_BGR2GRAY)
+        if g.mean() < 28 or g.mean() > 222 or g.std() < 14: return False   # black, white or flat frame (title cards, leaders)
+    def hist(f):
+        h = cv2.calcHist([cv2.resize(f, (96, 54))], [0, 1, 2], None, [8, 8, 8], [0, 256] * 3).flatten(); return h / h.sum()
+    a, b = hist(fr[0]), hist(fr[2])
+    return float(np.minimum(a, b).sum()) >= 0.35                              # first and last frame must still look like one scene
+
 # ---------------- download, transcode, cut
 manifest = []
 for s in sources:
@@ -80,7 +115,7 @@ for s in sources:
     if not download(s["url"], raw):
         print("download failed:", s["id"], s["url"]); continue
     src = f"{W}/src/{s['id']}.mp4"
-    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", "420", "-i", raw, "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360,fps=24",
+    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "20", "-t", "520", "-i", raw, "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360,fps=24",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k", "-ac", "2", src], capture_output=True, text=True)
     os.remove(raw)
     if r.returncode != 0 or not os.path.exists(src):
@@ -91,13 +126,17 @@ for s in sources:
         t = a
         while b - t >= MIN_WIN:
             L = min(MAX_CLIP, b - t); chunks.append((round(t, 2), round(L, 2))); t += L
-    if len(chunks) > PER_SRC:  # spread evenly across the source for variety
-        chunks = [chunks[int(i * len(chunks) / PER_SRC)] for i in range(PER_SRC)]
+    spread = []
+    for t_, L_ in chunks:  # variety: neighbouring clips of one shot look alike, so keep them GAP seconds apart
+        if not spread or t_ - spread[-1][0] >= GAP: spread.append((t_, L_))
+    if len(spread) > PER_SRC:
+        spread = [spread[int(i * len(spread) / PER_SRC)] for i in range(PER_SRC)]
+    chunks = spread
     print(s["id"], "dur", round(dur), "windows", len(wins), "clips", len(chunks))
     for t, L in chunks:
         name = f"{s['id']}_{int(t * 100):06d}.mp4"
         r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-t", str(L), "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k", f"{W}/clips/{name}"], capture_output=True)
-        if r.returncode == 0:
+        if r.returncode == 0 and good(f"{W}/clips/{name}", L):
             manifest.append(dict(file=name, source=s["id"], title=s["title"], licence=s["licence"], author=s["author"], url=s["url"], start=t, dur=L))
     os.remove(src)
 json.dump(manifest, open("training/footage/manifest.json", "w"), indent=1)
@@ -107,7 +146,7 @@ print("clips:", len(manifest), "seconds:", round(sum(m["dur"] for m in manifest)
 def frame_at(path, t):
     cap = cv2.VideoCapture(path); cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000); ok, f = cap.read(); cap.release()
     return cv2.resize(f, (160, 90)) if ok else np.zeros((90, 160, 3), np.uint8)
-os.makedirs("training/footage/sheets", exist_ok=True)
+import shutil; shutil.rmtree("training/footage/sheets", ignore_errors=True); os.makedirs("training/footage/sheets", exist_ok=True)
 PER = 60
 for k in range(0, len(manifest), PER):
     part = manifest[k:k + PER]; rows = []

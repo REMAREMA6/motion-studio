@@ -1,1 +1,1 @@
-collect footage v1
+collect footage v2 (dedupe, quality gate, more sources)
