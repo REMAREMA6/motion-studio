@@ -1,0 +1,68 @@
+{
+ "group": 8,
+ "names": [
+  "colour flash",
+  "scanlines",
+  "speed up",
+  "360-degree rotation",
+  "anamorphic flare"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 197,
+   "mb": 14.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/c6c50dd6a4ce7b04f5c1ae0b3952481fb3129f5f.tar",
+   "pass_fail_per_name": {
+    "colour flash": [
+     40,
+     0
+    ],
+    "scanlines": [
+     40,
+     0
+    ],
+    "speed up": [
+     39,
+     1
+    ],
+    "360-degree rotation": [
+     38,
+     2
+    ],
+    "anamorphic flare": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 45,
+   "mb": 3.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/35b006296ecd6176bec551354fbd782960cbcd0a.tar",
+   "pass_fail_per_name": {
+    "colour flash": [
+     10,
+     0
+    ],
+    "scanlines": [
+     10,
+     0
+    ],
+    "speed up": [
+     8,
+     2
+    ],
+    "360-degree rotation": [
+     7,
+     3
+    ],
+    "anamorphic flare": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

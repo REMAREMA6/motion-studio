@@ -1,0 +1,68 @@
+{
+ "group": 9,
+ "names": [
+  "bleach bypass",
+  "CRT effect",
+  "ultra slow motion",
+  "whip zoom",
+  "flip transition"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 197,
+   "mb": 10.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/da6849e7efe27fe8e7fa1f448631680e8bd5bed0.tar",
+   "pass_fail_per_name": {
+    "bleach bypass": [
+     39,
+     1
+    ],
+    "CRT effect": [
+     40,
+     0
+    ],
+    "ultra slow motion": [
+     38,
+     2
+    ],
+    "whip zoom": [
+     40,
+     0
+    ],
+    "flip transition": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 48,
+   "mb": 3.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/76f591a23d583da52aba2f3fdc886a0550e6e9f8.tar",
+   "pass_fail_per_name": {
+    "bleach bypass": [
+     8,
+     2
+    ],
+    "CRT effect": [
+     10,
+     0
+    ],
+    "ultra slow motion": [
+     10,
+     0
+    ],
+    "whip zoom": [
+     10,
+     0
+    ],
+    "flip transition": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

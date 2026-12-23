@@ -1,0 +1,68 @@
+{
+ "group": 6,
+ "names": [
+  "radial wipe",
+  "tritone",
+  "black bars",
+  "spotlight",
+  "glitch"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 194,
+   "mb": 11.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/713ae5c1b153ff74e57770a5eec94e5451a196fe.tar",
+   "pass_fail_per_name": {
+    "radial wipe": [
+     37,
+     3
+    ],
+    "tritone": [
+     37,
+     3
+    ],
+    "black bars": [
+     40,
+     0
+    ],
+    "spotlight": [
+     40,
+     0
+    ],
+    "glitch": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 45,
+   "mb": 2.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/d8724d8ba061d2f7510b189219cabacbbe8113d6.tar",
+   "pass_fail_per_name": {
+    "radial wipe": [
+     5,
+     5
+    ],
+    "tritone": [
+     10,
+     0
+    ],
+    "black bars": [
+     10,
+     0
+    ],
+    "spotlight": [
+     10,
+     0
+    ],
+    "glitch": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

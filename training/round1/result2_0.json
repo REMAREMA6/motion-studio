@@ -1,0 +1,68 @@
+{
+ "group": 0,
+ "names": [
+  "lap dissolve",
+  "cross processing",
+  "TV static",
+  "step printing",
+  "shine sweep"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 199,
+   "mb": 61.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/dd81d90798a512f2059e90c4afee279abd5af1bd.tar",
+   "pass_fail_per_name": {
+    "lap dissolve": [
+     40,
+     0
+    ],
+    "cross processing": [
+     39,
+     1
+    ],
+    "TV static": [
+     40,
+     0
+    ],
+    "step printing": [
+     40,
+     0
+    ],
+    "shine sweep": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 15.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8967d1502c938af61b97dc6f0c208f7efc6d86eb.tar",
+   "pass_fail_per_name": {
+    "lap dissolve": [
+     10,
+     0
+    ],
+    "cross processing": [
+     10,
+     0
+    ],
+    "TV static": [
+     10,
+     0
+    ],
+    "step printing": [
+     10,
+     0
+    ],
+    "shine sweep": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
