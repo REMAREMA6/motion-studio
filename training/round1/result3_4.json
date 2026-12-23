@@ -1,0 +1,68 @@
+{
+ "group": 4,
+ "names": [
+  "hue shift",
+  "Ken Burns effect",
+  "skew",
+  "speed ramp down",
+  "glow pulse"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 191,
+   "mb": 12.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/0af3ae0b478ce86abef11cde34efe29058d2b46a.tar",
+   "pass_fail_per_name": {
+    "hue shift": [
+     40,
+     0
+    ],
+    "Ken Burns effect": [
+     37,
+     3
+    ],
+    "skew": [
+     40,
+     0
+    ],
+    "speed ramp down": [
+     34,
+     6
+    ],
+    "glow pulse": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 44,
+   "mb": 3.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/7bb1df4d44da492e635c3ef7df33fe1032d6e36e.tar",
+   "pass_fail_per_name": {
+    "hue shift": [
+     10,
+     0
+    ],
+    "Ken Burns effect": [
+     9,
+     1
+    ],
+    "skew": [
+     10,
+     0
+    ],
+    "speed ramp down": [
+     5,
+     5
+    ],
+    "glow pulse": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

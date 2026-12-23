@@ -1,0 +1,68 @@
+{
+ "group": 6,
+ "names": [
+  "film emulation",
+  "rack focus",
+  "distortion",
+  "extended hold",
+  "pop-up"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 185,
+   "mb": 12.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/1e06b8d029c8f8591bb87567cdaa0f5a17dfb71e.tar",
+   "pass_fail_per_name": {
+    "film emulation": [
+     27,
+     13
+    ],
+    "rack focus": [
+     40,
+     0
+    ],
+    "distortion": [
+     40,
+     0
+    ],
+    "extended hold": [
+     38,
+     2
+    ],
+    "pop-up": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 48,
+   "mb": 3.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a9629a2351dcbd5c4f9a04ed286b142dccd9d398.tar",
+   "pass_fail_per_name": {
+    "film emulation": [
+     8,
+     2
+    ],
+    "rack focus": [
+     10,
+     0
+    ],
+    "distortion": [
+     10,
+     0
+    ],
+    "extended hold": [
+     10,
+     0
+    ],
+    "pop-up": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

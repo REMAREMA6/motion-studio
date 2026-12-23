@@ -1,0 +1,202 @@
+[
+{
+"name": "high-key",
+"module": "gen4"
+},
+{
+"name": "low-key",
+"module": "gen4"
+},
+{
+"name": "selective colour",
+"module": "gen4"
+},
+{
+"name": "split toning",
+"module": "gen4"
+},
+{
+"name": "hue shift",
+"module": "gen4"
+},
+{
+"name": "clarity",
+"module": "gen4"
+},
+{
+"name": "film emulation",
+"module": "gen4"
+},
+{
+"name": "halation",
+"module": "gen4"
+},
+{
+"name": "compression artefacts",
+"module": "gen4"
+},
+{
+"name": "watermark",
+"module": "gen4"
+},
+{
+"name": "channel logo",
+"module": "gen4"
+},
+{
+"name": "scoreboard graphic",
+"module": "gen4"
+},
+{
+"name": "snap zoom",
+"module": "gen4"
+},
+{
+"name": "crash zoom",
+"module": "gen4"
+},
+{
+"name": "Ken Burns effect",
+"module": "gen4"
+},
+{
+"name": "blur-in",
+"module": "gen4"
+},
+{
+"name": "rack focus",
+"module": "gen4"
+},
+{
+"name": "tilt-shift lens",
+"module": "gen4"
+},
+{
+"name": "split diopter",
+"module": "gen4"
+},
+{
+"name": "windowbox",
+"module": "gen4"
+},
+{
+"name": "1:1 square",
+"module": "gen4"
+},
+{
+"name": "4:5",
+"module": "gen4"
+},
+{
+"name": "4:3",
+"module": "gen4"
+},
+{
+"name": "pan-and-scan",
+"module": "gen4"
+},
+{
+"name": "skew",
+"module": "gen4"
+},
+{
+"name": "perspective",
+"module": "gen4"
+},
+{
+"name": "distortion",
+"module": "gen4"
+},
+{
+"name": "picture-in-picture",
+"module": "gen4"
+},
+{
+"name": "triptych",
+"module": "gen4"
+},
+{
+"name": "multi-screen",
+"module": "gen4"
+},
+{
+"name": "mirrored fill",
+"module": "gen4"
+},
+{
+"name": "reflections",
+"module": "gen4"
+},
+{
+"name": "rewind effect",
+"module": "gen4"
+},
+{
+"name": "speed ramp up",
+"module": "gen4"
+},
+{
+"name": "speed ramp down",
+"module": "gen4"
+},
+{
+"name": "slow-fast-slow",
+"module": "gen4"
+},
+{
+"name": "extended hold",
+"module": "gen4"
+},
+{
+"name": "impact frame",
+"module": "gen4"
+},
+{
+"name": "flash cut",
+"module": "gen4"
+},
+{
+"name": "luma fade",
+"module": "gen4"
+},
+{
+"name": "dissolve",
+"module": "gen4"
+},
+{
+"name": "zoom transition",
+"module": "gen4"
+},
+{
+"name": "near-freeze",
+"module": "gen4"
+},
+{
+"name": "pulse",
+"module": "gen4"
+},
+{
+"name": "glow pulse",
+"module": "gen4"
+},
+{
+"name": "scale-in",
+"module": "gen4"
+},
+{
+"name": "pop-up",
+"module": "gen4"
+},
+{
+"name": "slide-in",
+"module": "gen4"
+},
+{
+"name": "drop-in",
+"module": "gen4"
+},
+{
+"name": "bounce-in",
+"module": "gen4"
+}
+]

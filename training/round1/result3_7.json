@@ -1,0 +1,68 @@
+{
+ "group": 7,
+ "names": [
+  "halation",
+  "tilt-shift lens",
+  "picture-in-picture",
+  "impact frame",
+  "slide-in"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 9.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/298e3ed7af1be12ab4e74ed1de66de7a289f139c.tar",
+   "pass_fail_per_name": {
+    "halation": [
+     40,
+     0
+    ],
+    "tilt-shift lens": [
+     40,
+     0
+    ],
+    "picture-in-picture": [
+     40,
+     0
+    ],
+    "impact frame": [
+     40,
+     0
+    ],
+    "slide-in": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a2159c00339896d3fb4d46f3621bc03fd891498b.tar",
+   "pass_fail_per_name": {
+    "halation": [
+     10,
+     0
+    ],
+    "tilt-shift lens": [
+     10,
+     0
+    ],
+    "picture-in-picture": [
+     10,
+     0
+    ],
+    "impact frame": [
+     10,
+     0
+    ],
+    "slide-in": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

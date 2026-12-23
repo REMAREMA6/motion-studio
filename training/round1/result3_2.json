@@ -1,0 +1,68 @@
+{
+ "group": 2,
+ "names": [
+  "selective colour",
+  "snap zoom",
+  "4:3",
+  "rewind effect",
+  "near-freeze"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 191,
+   "mb": 32.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/11d498f0e0b0333e27ca8182d7cadc1fd9561ec6.tar",
+   "pass_fail_per_name": {
+    "selective colour": [
+     39,
+     1
+    ],
+    "snap zoom": [
+     40,
+     0
+    ],
+    "4:3": [
+     40,
+     0
+    ],
+    "rewind effect": [
+     40,
+     0
+    ],
+    "near-freeze": [
+     32,
+     8
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 8.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/37f88679d01cb4518f1188eb0d5feacdcd417e66.tar",
+   "pass_fail_per_name": {
+    "selective colour": [
+     10,
+     0
+    ],
+    "snap zoom": [
+     10,
+     0
+    ],
+    "4:3": [
+     10,
+     0
+    ],
+    "rewind effect": [
+     10,
+     0
+    ],
+    "near-freeze": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}
