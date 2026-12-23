@@ -1,0 +1,1005 @@
+section,element,issue9_bucket,route,public_source,note,listed
+A,extreme wide/long shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,wide shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,full shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,medium shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,medium close-up,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,close-up,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,extreme close-up,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,insert shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,cut-in,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+A,cutaway,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+A,establishing shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,master shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,two-shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,over-the-shoulder,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,point-of-view (POV),NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,bird's-eye view,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,worm's-eye view,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,high angle,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,low angle,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,Dutch angle,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,profile,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,frontal composition,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+A,pan,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,tilt,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,tracking/dolly,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,push-in,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,pull-out,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,crane/boom,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,handheld,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,Steadicam/gimbal movement,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,orbit,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,whip pan,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,crash zoom,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+A,rack focus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+A,zoom,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,static/locked-off shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+A,one-er/oner,BUILT,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+A,shallow/deep depth of field,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+A,selective focus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+A,split diopter,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+A,lens distortion,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+A,compression,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+A,bokeh,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+A,focus breathing,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+A,reframing,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,reveal,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,occlusion,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,foreground wipe,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,screen direction,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,headroom,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,lead room,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,negative space,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+A,depth staging,NONE,HAND,"CineTechBench (composition, not checked)",composition and staging,yes
+B,hard cut,BUILT,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,straight cut,BUILT,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,fade-in,BUILT,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,fade-out,BUILT,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,dissolve,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,cross-dissolve,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,dip to colour,PARTIAL,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,iris,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+B,J-cut,PARTIAL,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,L-cut,PARTIAL,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,combined J+L,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,sound bridge,PARTIAL,HAND,,meaning-level editing; needs checked real footage,yes
+B,music bridge,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,dialogue bridge,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,other-source bridge,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,match cut,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,graphic match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,match-on-action,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,eyeline match,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,action match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,screen-direction match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,shot/reverse-shot,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,180-degree rule,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,30-degree rule,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,insert,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,jump cut,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,smash cut,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,contrast cut,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,collision montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,discontinuous editing,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,deliberate axis break,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,freeze frame,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,slow motion,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,fast motion,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,speed ramp,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,time-lapse,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,hyperlapse,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,reverse motion,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,freeze,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,frame hold,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,optical-flow interpolation,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,echo/trails,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,time displacement,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,ellipsis,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,flashback,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,flash-forward,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,parallel editing,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,cross-cutting,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,repetition,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,loop,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,temporal compression/expansion,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+B,cutting on the beat,BUILT,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+B,cutting on action,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+B,rhythmic montage,PARTIAL,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+B,metric/rhythmic/tonal/overtonal montage,PARTIAL,HAND,,meaning-level editing; needs checked real footage,yes
+B,acceleration,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,deceleration,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,pause,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,hold,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+B,staccato cutting,BUILT,HAND,,unlisted; read by hand,default
+B,long take,BUILT,HAND,,unlisted; read by hand,default
+C,position/translation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,scale,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,rotation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,anchor/pivot,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,skew,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,perspective,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,2D/3D camera movement,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,mask reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,matte reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,track matte,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,luma matte,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,alpha matte,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,clipping,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,wipe-on,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,draw-on,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,stroke reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,line reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,shape reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,kinetic typography,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+C,type-on,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+C,character/word/line animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+C,tracking animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+C,text morph,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+C,text displacement,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+C,text masking,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+C,title build,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+C,lower-third animation,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+C,shape morph,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,path animation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,trim paths,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,stroke animation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,shape repeater,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,booleans,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,procedural patterns,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,geometric transitions,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,keying,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+C,rotoscoping,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+C,matte painting,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+C,compositing,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+C,blending modes,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+C,opacity animation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,light wrap,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+C,glow,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,bloom,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,lens flare,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,chromatic aberration,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,vignette,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,grain,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,halation,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,blur,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,distortion,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,displacement,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,glitch,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,particle system,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,emitter,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,turbulence,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,trails,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,fluid/smoke/fire simulation,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,debris,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,sparks,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,cloth,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,rigid-body dynamics,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,motion blur,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,frame blending,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+C,optical flow,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+C,frame interpolation,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+C,strobing,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+C,posterization,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,pixel sorting,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,parallax,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,depth map,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,projection mapping,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,camera projection,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,2.5D layers,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,volumetrics,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,reflections,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,refractions,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,shadows,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,environment lighting,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+C,anticipation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,follow-through,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,overlap,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,squash and stretch,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,easing,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,overshoot,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,settle,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,secondary action,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,arcs,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,staging,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,timing,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+C,spacing,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+D,rule of thirds,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,symmetry,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,asymmetry,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,leading lines,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,framing within frame,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,depth layers,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,balance,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,visual hierarchy,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,visual weight,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,visual motif,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,key/fill/backlight,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,three-point lighting,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,high-key,PARTIAL,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,low-key,PARTIAL,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,chiaroscuro,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,Rembrandt lighting,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,silhouette,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,practical lighting,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,motivated lighting,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,hard/soft light,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,rim/kicker light,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,bounce light,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,volumetric light,NONE,HAND,"CineTechBench (lighting, not checked)",lighting,yes
+D,palette,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,colour contrast,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,complementary/analogous schemes,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,colour script,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,warm/cool contrast,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,selective colour,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,colour grading,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,split toning,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,desaturation,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,hue shift,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,colour isolation,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,texture,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+D,diffusion,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,sharpening,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+D,film emulation,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+E,dialogue,FOUND,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+E,voice-over,FOUND,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+E,narration,FOUND,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+E,ADR,NONE,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+E,production/location sound,NONE,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+E,Foley,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,hard effects,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,designed sound effects,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,impacts,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,whooshes,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,risers,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,hits,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,stingers,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,drones,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,textures,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,transitions,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+E,ambience,PARTIAL,PUBLIC,"FSD50K, AudioSet",sound events,yes
+E,room tone,PARTIAL,PUBLIC,"FSD50K, AudioSet",sound events,yes
+E,environmental sound,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+E,crowd,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+E,atmospheres,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+E,diegetic,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,non-diegetic,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,source music,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,score,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,subjective sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,off-screen sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,synchronous and asynchronous sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+E,beat,BUILT,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,pulse,BUILT,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,tempo,BUILT,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,BPM,BUILT,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,meter/time signature,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,subdivision,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,bar,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,phrase,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,downbeat,BUILT,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,upbeat,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,syncopation,PARTIAL,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,accent,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,swing,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,groove,PARTIAL,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,ostinato,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,motif,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,rhythmic pattern,PARTIAL,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,intro,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,verse,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,chorus,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,bridge,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,pre-chorus,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,breakdown,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,drop,PARTIAL,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,build,PARTIAL,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,outro,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,turnaround,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,fill,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,pickup,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,cadence,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,transition phrase,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,musical arrangement,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,orchestration,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,instrumentation,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,layering,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,counter-rhythm,PARTIAL,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,polyrhythm,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,rhythmic displacement,PARTIAL,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+E,variation,NONE,PUBLIC+HAND,"Harmonix, SALAMI",music structure,yes
+E,sampling,NONE,HAND,,needs checked real audio,yes
+E,mashup,NONE,HAND,,needs checked real audio,yes
+E,medley,NONE,HAND,,needs checked real audio,yes
+E,collage,NONE,HAND,,needs checked real audio,yes
+E,stem,FOUND,HAND,,needs checked real audio,yes
+E,splice,NONE,HAND,,needs checked real audio,yes
+E,edit,NONE,SCRIPT,,measure or detect with signal tools,yes
+E,time-stretch,NONE,HAND,,needs checked real audio,yes
+E,pitch-shift,NONE,HAND,,needs checked real audio,yes
+E,stacking,NONE,HAND,,needs checked real audio,yes
+E,crossfade,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,hard edit,BUILT,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,reordering,NONE,HAND,,needs checked real audio,yes
+E,filtering,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,EQ,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,ducking,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,sidechain,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,panning,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,stereo width,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,reverb,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,delay,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,transient shaping,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,prelap,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,postlap,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,audio match,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,audio counterpoint,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,audio-visual synchronisation,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,sync point,BUILT,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,impact sync,PARTIAL,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,rhythmic alignment,PARTIAL,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+E,silence,BUILT,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,drop-out,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,mute,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,noise floor,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,dynamic contrast,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,density curve,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,crescendo,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,decrescendo,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,fade,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,tail,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,decay,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,transient,PARTIAL,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,sustain,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,envelope,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+E,point of audition/listening point,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+F,Hook,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,withheld information,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,foreshadowing,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,payoff,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,reversal,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,escalation,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,resolution,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,cliffhanger,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,loop ending,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,in medias res,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,parallel narrative,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,non-linear chronology,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,subjective viewpoint,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,unreliable perspective,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,Juxtaposition,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,analogy,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,contrast,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,visual metaphor,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,symbolic repetition,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,thematic echo,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,Orientation,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,attention routing,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,information release,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,suspense,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,surprise,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,emotional beat,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,reaction,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,consequence,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,causal continuity,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,comparison,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,accumulation,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,association,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,rhythmic intensification,PARTIAL,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+F,emotional progression,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+G,medium long shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,cowboy shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,medium wide shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,big close-up,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,choker shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,group shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,three-shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,clean single,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,dirty single,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,over-the-hip shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,reaction shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,reverse angle,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,plan-sequence,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,aerial shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,helicopter shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,overhead shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,top-down shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,god's-eye view,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,canted frame,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,hero shot,NONE,PUBLIC,"AVE, VEU-Bench, MovieShots",shot size/type,yes
+G,eye-level shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,shoulder-level shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,hip-level shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,knee-level shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,ground-level shot,NONE,PUBLIC,"AVE, VEU-Bench",shot angle,yes
+G,through-the-window shot,NONE,PUBLIC,"AVE, VEU-Bench, CameraBench",unlisted shot or camera term,default
+G,keyhole shot,NONE,PUBLIC,"AVE, VEU-Bench, CameraBench",unlisted shot or camera term,default
+G,silhouette framing,NONE,HAND,"CineTechBench (composition, not checked)",composition,yes
+G,multi-screen,NONE,GENERATE,,layout we can render,yes
+G,picture-in-picture,NONE,GENERATE,,layout we can render,yes
+G,triptych,NONE,GENERATE,,layout we can render,yes
+G,letterbox,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,pillarbox,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,windowbox,NONE,GENERATE,,layout we can render,yes
+G,aspect ratio,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,16:9,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,9:16 vertical,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,1:1 square,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,4:5,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,2.39:1,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,4:3,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+G,safe area,NONE,SCRIPT,,measure where text sits,yes
+G,title-safe area,NONE,SCRIPT,,measure where text sits,yes
+G,action-safe area,NONE,SCRIPT,,measure where text sits,yes
+G,dolly out,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,dolly zoom,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,vertigo effect,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,truck,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,crab move,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,arc shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,jib shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,crane down,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,lateral tracking shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,follow shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,lead shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,trailing shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,pull-back,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,zoom out,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,snap zoom,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,slow zoom,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,creeping zoom,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,whip zoom,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,whip tilt,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,swish pan,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,flash pan,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,reveal pan,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,tilt up,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,tilt down,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,camera roll,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,barrel roll,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,shaky cam,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,drone fly-through,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,FPV shot,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,slider move,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,parallax slide,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,360-degree rotation,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,bullet time,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,camera shake,NONE,PUBLIC,"CameraBench, AVE, VEU-Bench, MovieShots",camera movement,yes
+G,digital zoom,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,punch-in,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,crop-in,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,digital reframing,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,Ken Burns effect,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,pan-and-scan,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,simulated camera move,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,virtual camera,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+G,wide-angle lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,telephoto lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,fisheye lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,anamorphic lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,macro lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,tilt-shift lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,long lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,prime lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,zoom lens,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,focal length,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,aperture,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,f-stop,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,deep focus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,soft focus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,pull focus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,follow focus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,focus stack,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,defocus,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,anamorphic flare,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,vignetting,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,barrel distortion,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,pincushion distortion,NONE,GENERATE+HAND,"CineTechBench (focal length, not checked)",lens look,yes
+G,lens breathing,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,swirl bokeh,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+G,rolling shutter,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,shutter angle,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,shutter speed,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,ISO,NONE,INFER,,"camera setting, only inferable from the look",yes
+G,sensor noise,NONE,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,exposure,PARTIAL,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,overexposure,PARTIAL,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,underexposure,PARTIAL,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,blown highlights,PARTIAL,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,crushed blacks,NONE,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,dynamic range,PARTIAL,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+G,white balance,NONE,GENERATE+SCRIPT,,apply known exposure or noise change; histogram check,yes
+H,cut on action,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+H,cut on movement,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+H,cut on dialogue,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+H,reaction cut,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+H,invisible cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,hidden cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,seamless cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,whip-pan transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,swish transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,zoom transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,spin transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,slide transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,push transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,page peel,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,flip transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,cube transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,glitch transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,light leak transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,flash transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,flash frame,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,white flash,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,dip to black,PARTIAL,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,dip to white,PARTIAL,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,fade to white,BUILT,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,fade from black,BUILT,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,fade to black,BUILT,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,film burn,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,luma fade,PARTIAL,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,iris in,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,iris out,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,clock wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,barn door wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,radial wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,split wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,star wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,object wipe,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,morph cut,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,smooth cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,form cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,shape cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,sound cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,concept cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,cheat cut,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,match dissolve,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,motion match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,colour match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,sound match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,thematic match,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,pickup shot,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,Soviet montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,Kuleshov effect,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,intellectual montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,classical montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,associative montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,parallel montage,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+H,intercutting,NONE,PUBLIC,"MovieCuts (10 cut types, verified), VEU-Bench",cut types,yes
+H,split-screen montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,time-lapse montage,PARTIAL,HAND,,meaning-level editing; needs checked real footage,yes
+H,training montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,music-video montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,supercut,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,fast cutting,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,rapid cutting,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,flash cut,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,stutter edit,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,strobe cut,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,beat-synced cut,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,hit frame,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,impact frame,NONE,PUBLIC+SCRIPT,"AutoMatch, TB-Match (availability not checked)",cut times measured by script; beat times by onset detection,yes
+H,hold frame,BUILT,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,extended hold,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,step printing,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,frame skipping,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,frame drop,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,boomerang,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,seamless loop,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,rewind effect,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,speed up,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,speed ramp up,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,speed ramp down,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,slow-fast-slow,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,time remapping,PARTIAL,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,variable speed,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,ramping,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,freeze-and-hold,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,still-frame insertion,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,photo montage,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,assembly cut,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,rough cut,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,fine cut,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,picture lock,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,ripple edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,roll edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,slip edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,slide edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,three-point edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,four-point edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,overwrite edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,lift edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,extract edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,insert edit,NONE,EDIT_OP,,timeline operations; the finished video shows only the result,yes
+H,lap dissolve,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,B-roll,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,A-roll,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,cold open,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,teaser,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,title card,PARTIAL,HAND,,meaning-level editing; needs checked real footage,yes
+H,end card,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,bumper,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,stinger transition,NONE,PUBLIC+GENERATE,"AutoTransition (93 types), ClipShots, VEU-Bench",ffmpeg xfade can render many of these with known answers,yes
+H,buffer shot,NONE,HAND,,meaning-level editing; needs checked real footage,yes
+H,ultra slow motion,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,high-speed capture,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,overcranking,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,undercranking,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,pixel motion interpolation,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,near-freeze,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,crawl-speed motion,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,time slice,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+H,time freeze,NONE,GENERATE+SCRIPT,VEU-Bench (shot speed),retime known clips; speed is measurable,yes
+I,per-letter animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,letter-by-letter reveal,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,typewriter effect,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,word pop,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,pop-up,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,scale-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,overshoot pop,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,bounce-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,elastic animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,spring animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,drop-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,slide-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,wipe-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,fade-in text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,blur-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,tracking-in,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,tracking-out,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text tilt,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,rotated text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,random rotation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,jitter text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,shake text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text glow,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,outer glow,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,drop shadow,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,stroke text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,outline text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,hand-drawn font,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,marker font,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,brush font,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,handwriting animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,write-on,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text highlight,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,underline draw,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,strike-through animation,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text box,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,caption,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,subtitle,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,karaoke captions,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,lyric captions,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,word-highlight captions,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,animated captions,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,end title,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,credits roll,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,crawl,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,ticker,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,decode effect,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,glitch text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,flicker text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,neon text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,3D text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,extruded text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text on path,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text behind subject,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,depth text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text occlusion,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,tracked text,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,text collage,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,stacked type,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,typographic poster,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,cut-out lettering,NONE,GENERATE,,render text animations in Remotion with known parameters,yes
+I,ransom-note typography,PARTIAL,GENERATE,,render text animations in Remotion with known parameters,yes
+I,precomp,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,nested composition,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,chroma key,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,green screen,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,luma key,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,difference key,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,subject isolation,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,background removal,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,background replacement,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,double exposure,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,multiple exposure,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,screen blend,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,multiply blend,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,add blend,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,soft light blend,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,light leak,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,film burn overlay,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,dust and scratches,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,film grain overlay,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,VHS effect,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,CRT effect,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,scanlines,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,TV static,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,analog glitch,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,datamosh,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,RGB split,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,channel shift,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,ghosting,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,duplicate layers,NONE,GENERATE+HAND,,composite known layers; real keyed footage needs checking,yes
+I,mirror effect,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,tile effect,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,zoom blur,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,radial blur,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,directional blur,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,gaussian blur,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,lens blur,NONE,GENERATE+HAND,,apply known blur or focus shift,yes
+I,motion trails,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,screen shake,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,flash,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,strobe,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,colour flash,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,invert,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,solarize,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,duotone,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,tritone,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,threshold,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,halftone,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,mosaic,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,scale animation,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,zoom punch,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+I,zoom pulse,NONE,GENERATE+PUBLIC,CameraBench (zoom),apply a known zoom or move to footage,yes
+I,bounce on beat,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,shake on beat,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,flash on beat,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,scale on beat,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,glow pulse,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,wobble,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,slow drift,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,idle motion,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,easing in,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,easing out,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,ease-in-out,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,linear motion,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,hold keyframe,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,bezier easing,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,anticipation pop,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,ripple,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,shockwave,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,speed lines,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,sunburst,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,radial rays,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,confetti,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,sparkle,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,shine sweep,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,glint,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,lens streak,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,spotlight,NONE,GENERATE+PUBLIC,"Open-VFX, Omni-VFX, EffectData (effects only; availability not checked)",apply the effect to clean footage with known settings,yes
+I,reveal wipe,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,shutter reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,split reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,curtain reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+I,iris reveal,NONE,GENERATE,,animate known shapes with known curves; compare measured motion to the curve,yes
+J,colour grade,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,LUT,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,colour correction,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,primary correction,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,secondary correction,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,saturation,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,S-curve,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,lift/gamma/gain,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,midtones,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,highlights,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,black point,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,white point,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,tint,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,teal and orange,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,bleach bypass,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,cross processing,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,sepia,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,monochrome,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,black and white,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,high contrast,PARTIAL,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,faded look,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,matte look,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,sharpen,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,unsharp mask,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,clarity,NONE,GENERATE+SCRIPT+PUBLIC,"VEU-Bench (shot colour), CineTechBench",apply known grades; colour stats are measurable,yes
+J,denoise,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,upscale,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,super-resolution,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,stabilisation,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,warp stabiliser,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,crop and reframe,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,auto reframe,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,scale-to-fill,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,blurred background fill,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,mirrored fill,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,black bars,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,mixed frame rates,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,mixed resolutions,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,mixed aspect ratios,BUILT,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,resolution mismatch,NONE,SCRIPT+GENERATE,,read frame size and bars with ffprobe,yes
+J,compression artefacts,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,banding,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,interlacing artefacts,NONE,GENERATE,,degrade or process clips by a known amount,yes
+J,watermark,NONE,GENERATE+HAND,,overlay known graphics,yes
+J,broadcast graphics,NONE,GENERATE+HAND,,overlay known graphics,yes
+J,scoreboard graphic,NONE,GENERATE+HAND,,overlay known graphics,yes
+J,channel logo,NONE,GENERATE+HAND,,overlay known graphics,yes
+K,whoosh,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,hit,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,sub drop,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,braam,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,stinger,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,swell,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,reverse cymbal,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,reverse reverb,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,cymbal crash,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,snare roll,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,drum fill,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,build-up,PARTIAL,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,tape stop,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,record scratch,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,vinyl crackle,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,glitch sound,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,stutter,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,white-noise sweep,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,click,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,pop,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,ding,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,shutter sound,NONE,PUBLIC+GENERATE,"FSD50K, AudioSet, Freesound (licences vary)",sound-design hits; synth versions we make have exact labels,yes
+K,crowd roar,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+K,stadium ambience,PARTIAL,PUBLIC,"FSD50K, AudioSet",sound events,yes
+K,chant,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+K,cheering,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+K,applause,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+K,whistle,NONE,PUBLIC,"FSD50K, AudioSet",sound events,yes
+K,commentary,FOUND,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+K,play-by-play,FOUND,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+K,broadcast audio,NONE,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+K,vocal,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,lead vocal,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,backing vocals,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,ad-lib,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,call and response,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,refrain,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,melisma,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,vibrato,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,a cappella,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,vocal chop,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,vocal sample,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,pitch-shifted vocal,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,slowed and reverb,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,sped-up version,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,nightcore,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,instrumental,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,piano,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,organ,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,strings,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,pads,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,bass,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,sub-bass,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,drums,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,kick,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,snare,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,hi-hat,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,claps,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,percussion,FOUND,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,808,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,arpeggio,NONE,PUBLIC,"FSD50K, AudioSet (instrument classes)",instrument and voice classes,yes
+K,chord progression,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,key change,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,modulation,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,minor key,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,major key,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,tempo change,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,accelerando,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,ritardando,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,rubato,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,fermata,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,stop-time,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,cold ending,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,button ending,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,loop point,NONE,SCRIPT+PUBLIC,"Harmonix, SALAMI (need licence checks); mirdata","tempo, beats and key are measured by audio tools",yes
+K,edit point,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,gain,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,level,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,LUFS,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,peak level,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,limiter,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,de-esser,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,noise reduction,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,noise gate,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,low-pass filter,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,high-pass filter,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,band-pass filter,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,notch filter,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,shelf EQ,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,mid/side,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,mono,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,spatialisation,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,binaural,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,surround,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,reverb tail,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,plate reverb,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,hall reverb,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,room reverb,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,slapback,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,ping-pong delay,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,chorus effect,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,flanger,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,phaser,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,tremolo,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,bit-crush,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,vocoder,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,auto-tune,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,pitch correction,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,formant shift,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,synchresis,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,added value,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,diegetic sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+K,non-diegetic sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+K,trans-diegetic sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+K,on-screen sound,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+K,underscore,NONE,HAND,,needs checked real audio,yes
+K,needle drop,PARTIAL,HAND,,needs checked real audio,yes
+K,temp music,NONE,HAND,,needs checked real audio,yes
+K,mickey-mousing,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,parallel scoring,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,anempathetic sound,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,sound motif,NONE,HAND,,needs checked real audio,yes
+K,leitmotif,NONE,HAND,,needs checked real audio,yes
+K,sound perspective,NONE,HAND,AVE (sound source: on-screen),meaning of the sound source,yes
+K,audio hook,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,sound cue,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,hit point,PARTIAL,SCRIPT,,measure or detect with signal tools,yes
+K,spotting,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,cue sheet,NONE,SCRIPT,,measure or detect with signal tools,yes
+K,lip sync,NONE,PUBLIC+HAND,"AudioSet, LRS3 (lip sync)",speech types,yes
+K,audio-led edit,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,picture-led edit,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,beat-matched edit,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,phrase-matched edit,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,lyric-matched edit,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,visual rhythm,PARTIAL,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,sound-picture lock,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,music-driven pacing,NONE,SCRIPT+GENERATE+HAND,"Synchformer, VGGSound-Sparse, AutoMatch",offsets measured by script and checked on clips shifted by a known amount,yes
+K,silence under picture,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+K,audio dropout,NONE,GENERATE+SCRIPT,,apply the audio effect with known settings; levels and filters are measurable,yes
+L,setup,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,inciting moment,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,rising action,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,climax,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,denouement,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,epilogue,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,prologue,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,tension and release,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,catharsis,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,irony,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,dramatic irony,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,parody,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,satire,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,pastiche,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,quotation,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,callback,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,parallelism,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,bookend structure,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,frame story,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,nostalgia,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,homage,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,memorial,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,celebration,NONE,PARKED,"QVHighlights, TVSum (possible later)","story role / meaning (item 3, on hold)",yes
+L,meme format,NONE,HAND,,style and culture; needs checked real footage,yes
+L,remix,NONE,HAND,,needs checked real audio,yes
+L,reaction edit,NONE,HAND,,style and culture; needs checked real footage,yes
+L,fan edit,NONE,HAND,,style and culture; needs checked real footage,yes
+L,hype edit,NONE,HAND,,style and culture; needs checked real footage,yes
+L,highlight reel,NONE,HAND,,style and culture; needs checked real footage,yes
+L,mixtape edit,NONE,HAND,,style and culture; needs checked real footage,yes
+L,compilation,NONE,HAND,,style and culture; needs checked real footage,yes
+L,AMV,NONE,HAND,,style and culture; needs checked real footage,yes
+L,velocity edit,PARTIAL,HAND,,style and culture; needs checked real footage,yes
+L,cinematic edit,NONE,HAND,,style and culture; needs checked real footage,yes
+L,speed edit,NONE,HAND,,style and culture; needs checked real footage,yes
+L,edit culture,NONE,HAND,,style and culture; needs checked real footage,yes
+L,short-form vertical video,BUILT,HAND,,style and culture; needs checked real footage,yes
+L,looping short,NONE,HAND,,style and culture; needs checked real footage,yes
+L,trend audio,NONE,HAND,,style and culture; needs checked real footage,yes
+L,sound-led meme,NONE,HAND,,style and culture; needs checked real footage,yes
+L,template edit,NONE,HAND,,style and culture; needs checked real footage,yes
