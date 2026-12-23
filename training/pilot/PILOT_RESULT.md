@@ -18,3 +18,14 @@
 ## The real limit: base footage
 
 Only about 110 s of single-shot footage exists in the 12 source clips used, and all of it is football. Scaling to 100,000 clips needs far more, and far more varied, single-shot footage (other sports, people, places, screen recordings), or the model will learn football instead of the effects.
+
+## Rerun on real footage (52 clean clips, see training/footage/CLEAN.md)
+
+20 names x 5 clips = 100 clips, all passed their automatic test after the change below. Shard on Sanity:
+https://cdn.sanity.io/files/gjyaqzhk/production/8df4d03116c140527859b911d997b730d8aa9b63.tar (9.8 MB, with manifest.jsonl).
+
+Finding: on the first pass only "jump cut" failed (4 of 5). On slow real scenes (ISS, Earth, talking heads) a cut with a short gap
+shows no visible jump, so the automatic test correctly refused it. Fix: gen.py now retries a clip up to 4 times with a new
+source window and seed before counting it as failed. Sources are passed as a folder plus cuts.json (cuts_clean52.json here:
+one window per clip). I looked at a contact sheet of one clip per name: every effect is visible and correct.
+Speed on 2 cores: about 0.9 s per clip (the earlier 1.94 s was on the long football clips).

@@ -4,7 +4,6 @@
 Each clip is made from a source video with ffmpeg (picture effects) or with a
 synthesized sound stem mixed under the source sound (sound effects), then an
 automatic test checks the effect is really present. Clips that fail are removed.
-Run cuts.py on the source folder first (it writes cuts.json next to gen.py).
 
 usage: gen.py SRC_DIR OUT_DIR N_PER_NAME [name ...]
 """
@@ -31,6 +30,11 @@ def frames(path, w=W, h=H):
     a = np.frombuffer(o, np.uint8)
     n = len(a) // (w * h * 3)
     return a[: n * w * h * 3].reshape(n, h, w, 3).astype(np.float32)
+
+
+def audio(path):
+    o = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vn", "-ac", "1", "-ar", "22050", "-f", "s16le", "-"], capture_output=True).stdout
+    return np.frombuffer(o, np.int16).astype(np.float32) / 32768.0
 
 
 def luma(f):
@@ -93,12 +97,12 @@ def g_fade_out(src, t0, rng, out):
     return {"d": d}, t
 
 
+
 def dip_fc(colour, a):
     """picture fades out to a colour at a+0.5 s, then fades in from it (two segments joined)"""
     m = a + 0.5
     return (f"[0:v]{BASE},split=2[x][y];[x]trim=0:{m:.2f},setpts=PTS-STARTPTS,fade=t=out:st={a:.2f}:d=0.5:color={colour}[v1];"
             f"[y]trim={m:.2f}:{DUR + 0.1:.2f},setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.5:color={colour}[v2];[v1][v2]concat=n=2:v=1:a=0[v]")
-
 
 def g_dip_white(src, t0, rng, out):
     a = rng.uniform(0.8, 1.3)
@@ -184,7 +188,7 @@ def g_jump_cut(src, t0, rng, out):
 
 
 def g_vignette(src, t0, rng, out):
-    ang = rng.uniform(0.6, 0.95)  # in ffmpeg a bigger angle gives a STRONGER vignette
+    ang = rng.uniform(0.6, 0.95)
     encode(f"{BASE},vignette=a={ang:.2f}", src, t0, out)
     def t(f, r):
         def ratio(x):
@@ -391,7 +395,6 @@ GEN = {
     "desaturation": g_desat, "letterbox": g_letterbox, "9:16 vertical": g_vertical, "glow": g_glow,
     "white-noise sweep": snd_gen("sweep"), "vinyl crackle": snd_gen("vinyl"), "reverse cymbal": snd_gen("revcym"),
 }
-SOUND = ("white-noise sweep", "vinyl crackle", "reverse cymbal")
 
 
 def check_dims(path, name):
@@ -406,29 +409,35 @@ CUTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '
 def main():
     srcdir, outdir, n = sys.argv[1], sys.argv[2], int(sys.argv[3])
     names = sys.argv[4:] or list(GEN)
+    srcs = sorted(glob.glob(os.path.join(srcdir, "*.mp4")))
     man = open(os.path.join(outdir, "manifest.jsonl"), "a")
-    wins = [(k, w) for k, v in CUTS.items() for w in v["windows"] if w[1] - w[0] >= 4.4]
+    stats = {}
     for name in names:
         od = os.path.join(outdir, name.replace(" ", "_").replace(":", "x"))
         os.makedirs(od, exist_ok=True)
         ok = bad = 0; secs = 0.0
         for seed in range(n):
-            rng = random.Random(f"{name}-{seed}")
-            nprng = np.random.default_rng(zlib.crc32(f"{name}-{seed}".encode()))
             t_start = time.time()
-            out = os.path.join(od, f"{seed:04d}.mp4")
-            k, w = wins[rng.randrange(len(wins))]
-            src = os.path.join(srcdir, k)
-            t0 = rng.uniform(w[0] + 0.1, w[1] - 4.3)
-            ref = src_ref(src, t0, dur=DUR)
-            try:
-                g = GEN[name]
-                params, test = g(src, t0, nprng if name in SOUND else rng, out)
-                f = frames(out, *((144, 256) if name == "9:16 vertical" else (W, H)))
-                rr = None if name in SOUND + ("9:16 vertical", "none") else ref
-                passed = bool(test(f, rr)) and check_dims(out, name)
-            except Exception as e:
-                params, passed = {"error": str(e)[:200]}, False
+            for attempt in range(4):
+                rng = random.Random(f"{name}-{seed}-{attempt}")
+                nprng = np.random.default_rng(zlib.crc32(f"{name}-{seed}-{attempt}".encode()))
+                out = os.path.join(od, f"{seed:04d}.mp4")
+                src = None; ref = None
+                wins = [(k, w) for k, v in CUTS.items() for w in v["windows"] if w[1] - w[0] >= 4.4]
+                k, w = wins[rng.randrange(len(wins))]
+                src = os.path.join(srcdir, k)
+                t0 = rng.uniform(w[0] + 0.1, w[1] - 4.3)
+                ref = src_ref(src, t0, dur=DUR)
+                if True:
+                    try:
+                        g = GEN[name]
+                        params, test = g(src, t0, nprng if name in ("white-noise sweep", "vinyl crackle", "reverse cymbal") else rng, out)
+                        f = frames(out, *((144, 256) if name == "9:16 vertical" else (W, H)))
+                        rr = None if name in ("white-noise sweep", "vinyl crackle", "reverse cymbal", "9:16 vertical", "none") else ref
+                        passed = bool(test(f, rr)) and check_dims(out, name)
+                    except Exception as e:
+                        params, passed = {"error": str(e)[:200]}, False
+                if passed: break
             dt = time.time() - t_start
             secs += dt
             if not passed:
@@ -438,7 +447,9 @@ def main():
                 ok += 1
             man.write(json.dumps({"name": name, "seed": seed, "src": os.path.basename(src), "t0": round(t0, 2), "params": params, "passed": passed, "secs": round(dt, 2),
                                   "file": out if passed else None, "bytes": os.path.getsize(out) if passed else 0}) + "\n"); man.flush()
+        stats[name] = (ok, bad, round(secs / n, 2))
         print(name, "pass", ok, "fail", bad, "s/clip", round(secs / n, 2), flush=True)
+    return stats
 
 
 if __name__ == "__main__":
