@@ -1,0 +1,68 @@
+{
+ "group": 2,
+ "names": [
+  "sensor noise",
+  "squash and stretch",
+  "draw-on",
+  "foreground wipe",
+  "loop"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 199,
+   "mb": 36.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/dafdf6562444c39c711617311b14bb5ba888d440.tar",
+   "pass_fail_per_name": {
+    "sensor noise": [
+     40,
+     0
+    ],
+    "squash and stretch": [
+     40,
+     0
+    ],
+    "draw-on": [
+     39,
+     1
+    ],
+    "foreground wipe": [
+     40,
+     0
+    ],
+    "loop": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 9.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/293f84229255b7cab51ded21960b6aba46dbdba2.tar",
+   "pass_fail_per_name": {
+    "sensor noise": [
+     10,
+     0
+    ],
+    "squash and stretch": [
+     10,
+     0
+    ],
+    "draw-on": [
+     10,
+     0
+    ],
+    "foreground wipe": [
+     10,
+     0
+    ],
+    "loop": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
