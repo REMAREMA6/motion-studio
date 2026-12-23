@@ -1,0 +1,68 @@
+{
+ "group": 5,
+ "names": [
+  "barn door wipe",
+  "threshold",
+  "blurred background fill",
+  "selective focus",
+  "halftone"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 180,
+   "mb": 16.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/d0b615bc2137815670871af08f371d1caeb8aebc.tar",
+   "pass_fail_per_name": {
+    "barn door wipe": [
+     31,
+     9
+    ],
+    "threshold": [
+     40,
+     0
+    ],
+    "blurred background fill": [
+     40,
+     0
+    ],
+    "selective focus": [
+     29,
+     11
+    ],
+    "halftone": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 46,
+   "mb": 4.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/0af236176953277a1540fe6da8f2277482cf6369.tar",
+   "pass_fail_per_name": {
+    "barn door wipe": [
+     6,
+     4
+    ],
+    "threshold": [
+     10,
+     0
+    ],
+    "blurred background fill": [
+     10,
+     0
+    ],
+    "selective focus": [
+     10,
+     0
+    ],
+    "halftone": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
