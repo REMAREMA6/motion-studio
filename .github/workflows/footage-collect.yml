@@ -1,0 +1,27 @@
+name: footage-collect
+# Runs when training/footage/job.txt is pushed to the footage branch.
+on:
+  push:
+    branches: [footage]
+    paths: ["training/footage/job.txt"]
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    if: ${{ github.actor != 'github-actions[bot]' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q opencv-python-headless numpy
+      - name: Collect
+        env:
+          SANITY_PROXY_KEY: ${{ secrets.SANITY_PROXY_KEY }}
+        run: python3 training/footage/collect.py
+      - name: Commit manifest and contact sheets
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add training/footage/manifest.json training/footage/FOOTAGE.md training/footage/sheets
+          git commit -m "chore: collected footage manifest and contact sheets"
+          git pull --rebase -q origin footage; git push -q origin HEAD:footage
