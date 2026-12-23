@@ -1,0 +1,68 @@
+{
+ "group": 3,
+ "names": [
+  "pixel sorting",
+  "turbulence",
+  "path animation",
+  "stinger transition",
+  "slow motion"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 195,
+   "mb": 9.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/d9f9dc667eddc73be15c9d867cb358b7161bedf5.tar",
+   "pass_fail_per_name": {
+    "pixel sorting": [
+     40,
+     0
+    ],
+    "turbulence": [
+     36,
+     4
+    ],
+    "path animation": [
+     40,
+     0
+    ],
+    "stinger transition": [
+     40,
+     0
+    ],
+    "slow motion": [
+     39,
+     1
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 2.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/190b26644d28a19a39e6a5346d82cf7f91d41a3f.tar",
+   "pass_fail_per_name": {
+    "pixel sorting": [
+     10,
+     0
+    ],
+    "turbulence": [
+     9,
+     1
+    ],
+    "path animation": [
+     10,
+     0
+    ],
+    "stinger transition": [
+     10,
+     0
+    ],
+    "slow motion": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

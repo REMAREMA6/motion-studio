@@ -1,0 +1,186 @@
+[
+{
+"name": "blown highlights",
+"module": "gen5"
+},
+{
+"name": "crushed blacks",
+"module": "gen5"
+},
+{
+"name": "sensor noise",
+"module": "gen5"
+},
+{
+"name": "pixel sorting",
+"module": "gen5"
+},
+{
+"name": "sparks",
+"module": "gen5"
+},
+{
+"name": "particle system",
+"module": "gen5"
+},
+{
+"name": "rolling shutter",
+"module": "gen5"
+},
+{
+"name": "zoom out",
+"module": "gen5"
+},
+{
+"name": "tilt up",
+"module": "gen5"
+},
+{
+"name": "tilt down",
+"module": "gen5"
+},
+{
+"name": "dolly zoom",
+"module": "gen5"
+},
+{
+"name": "anticipation",
+"module": "gen5"
+},
+{
+"name": "squash and stretch",
+"module": "gen5"
+},
+{
+"name": "turbulence",
+"module": "gen5"
+},
+{
+"name": "silhouette",
+"module": "gen5"
+},
+{
+"name": "chiaroscuro",
+"module": "gen5"
+},
+{
+"name": "warm/cool contrast",
+"module": "gen5"
+},
+{
+"name": "type-on",
+"module": "gen5"
+},
+{
+"name": "lower-third animation",
+"module": "gen5"
+},
+{
+"name": "title card",
+"module": "gen5"
+},
+{
+"name": "kinetic typography",
+"module": "gen5"
+},
+{
+"name": "text masking",
+"module": "gen5"
+},
+{
+"name": "draw-on",
+"module": "gen5"
+},
+{
+"name": "path animation",
+"module": "gen5"
+},
+{
+"name": "safe area",
+"module": "gen5"
+},
+{
+"name": "rule of thirds",
+"module": "gen5"
+},
+{
+"name": "bokeh",
+"module": "gen5"
+},
+{
+"name": "volumetric light",
+"module": "gen5"
+},
+{
+"name": "time displacement",
+"module": "gen5"
+},
+{
+"name": "dip to black",
+"module": "gen5"
+},
+{
+"name": "push transition",
+"module": "gen5"
+},
+{
+"name": "spin transition",
+"module": "gen5"
+},
+{
+"name": "foreground wipe",
+"module": "gen5"
+},
+{
+"name": "stinger transition",
+"module": "gen5"
+},
+{
+"name": "star wipe",
+"module": "gen5"
+},
+{
+"name": "shape reveal",
+"module": "gen5"
+},
+{
+"name": "line reveal",
+"module": "gen5"
+},
+{
+"name": "keyhole shot",
+"module": "gen5"
+},
+{
+"name": "hard cut",
+"module": "gen5"
+},
+{
+"name": "cross-cutting",
+"module": "gen5"
+},
+{
+"name": "fast cutting",
+"module": "gen5"
+},
+{
+"name": "cutaway",
+"module": "gen5"
+},
+{
+"name": "loop",
+"module": "gen5"
+},
+{
+"name": "slow motion",
+"module": "gen5"
+},
+{
+"name": "frame blending",
+"module": "gen5"
+},
+{
+"name": "optical-flow interpolation",
+"module": "gen5"
+}
+]

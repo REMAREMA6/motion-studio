@@ -1,0 +1,68 @@
+{
+ "group": 5,
+ "names": [
+  "particle system",
+  "chiaroscuro",
+  "rule of thirds",
+  "shape reveal",
+  "optical-flow interpolation"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 192,
+   "mb": 8.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5d1d1fa4cc62c1a84e44935f121eb30baa01e7e6.tar",
+   "pass_fail_per_name": {
+    "particle system": [
+     40,
+     0
+    ],
+    "chiaroscuro": [
+     40,
+     0
+    ],
+    "rule of thirds": [
+     40,
+     0
+    ],
+    "shape reveal": [
+     40,
+     0
+    ],
+    "optical-flow interpolation": [
+     32,
+     8
+    ]
+   }
+  },
+  "test": {
+   "clips": 48,
+   "mb": 2.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/e254086a02023776e827b51edcc61a61cd25511d.tar",
+   "pass_fail_per_name": {
+    "particle system": [
+     10,
+     0
+    ],
+    "chiaroscuro": [
+     9,
+     1
+    ],
+    "rule of thirds": [
+     10,
+     0
+    ],
+    "shape reveal": [
+     10,
+     0
+    ],
+    "optical-flow interpolation": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}

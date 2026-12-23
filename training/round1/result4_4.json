@@ -1,0 +1,68 @@
+{
+ "group": 4,
+ "names": [
+  "sparks",
+  "silhouette",
+  "safe area",
+  "star wipe",
+  "frame blending"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 192,
+   "mb": 8.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/baa9205cff0c3d6ea560de4ee763965eaf16c3af.tar",
+   "pass_fail_per_name": {
+    "sparks": [
+     40,
+     0
+    ],
+    "silhouette": [
+     40,
+     0
+    ],
+    "safe area": [
+     40,
+     0
+    ],
+    "star wipe": [
+     40,
+     0
+    ],
+    "frame blending": [
+     32,
+     8
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 2.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/d9fd99ba88342fb53e33216340cac9b9dec06fe7.tar",
+   "pass_fail_per_name": {
+    "sparks": [
+     10,
+     0
+    ],
+    "silhouette": [
+     10,
+     0
+    ],
+    "safe area": [
+     10,
+     0
+    ],
+    "star wipe": [
+     10,
+     0
+    ],
+    "frame blending": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}

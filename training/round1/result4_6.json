@@ -1,0 +1,59 @@
+{
+ "group": 6,
+ "names": [
+  "rolling shutter",
+  "warm/cool contrast",
+  "bokeh",
+  "line reveal"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 160,
+   "mb": 7.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/223fc16e0218347c760506a444a45a2d26d2716c.tar",
+   "pass_fail_per_name": {
+    "rolling shutter": [
+     40,
+     0
+    ],
+    "warm/cool contrast": [
+     40,
+     0
+    ],
+    "bokeh": [
+     40,
+     0
+    ],
+    "line reveal": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 40,
+   "mb": 1.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/e1aa1413fbb3d011ee80cfd731b5235a01193f2e.tar",
+   "pass_fail_per_name": {
+    "rolling shutter": [
+     10,
+     0
+    ],
+    "warm/cool contrast": [
+     10,
+     0
+    ],
+    "bokeh": [
+     10,
+     0
+    ],
+    "line reveal": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

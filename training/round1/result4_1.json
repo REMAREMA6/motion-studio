@@ -1,0 +1,68 @@
+{
+ "group": 1,
+ "names": [
+  "crushed blacks",
+  "anticipation",
+  "text masking",
+  "spin transition",
+  "cutaway"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 199,
+   "mb": 8.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/0a6237c07169240ccaa4a05fba7b5f9784186c61.tar",
+   "pass_fail_per_name": {
+    "crushed blacks": [
+     39,
+     1
+    ],
+    "anticipation": [
+     40,
+     0
+    ],
+    "text masking": [
+     40,
+     0
+    ],
+    "spin transition": [
+     40,
+     0
+    ],
+    "cutaway": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/22aae2a467f04acf75d1b8691652ae0e7a6451a6.tar",
+   "pass_fail_per_name": {
+    "crushed blacks": [
+     10,
+     0
+    ],
+    "anticipation": [
+     10,
+     0
+    ],
+    "text masking": [
+     10,
+     0
+    ],
+    "spin transition": [
+     10,
+     0
+    ],
+    "cutaway": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

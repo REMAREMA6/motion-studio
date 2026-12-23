@@ -1,0 +1,59 @@
+{
+ "group": 9,
+ "names": [
+  "tilt down",
+  "title card",
+  "dip to black",
+  "cross-cutting"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 160,
+   "mb": 5.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/e0a72bcf437b699826ff83e3e0c271100bb4a1d7.tar",
+   "pass_fail_per_name": {
+    "tilt down": [
+     40,
+     0
+    ],
+    "title card": [
+     40,
+     0
+    ],
+    "dip to black": [
+     40,
+     0
+    ],
+    "cross-cutting": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 40,
+   "mb": 1.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a59355e181ca2d26ef2d22dcb29d998004fcbcb2.tar",
+   "pass_fail_per_name": {
+    "tilt down": [
+     10,
+     0
+    ],
+    "title card": [
+     10,
+     0
+    ],
+    "dip to black": [
+     10,
+     0
+    ],
+    "cross-cutting": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
