@@ -1,0 +1,68 @@
+{
+ "group": 0,
+ "names": [
+  "high-key",
+  "channel logo",
+  "1:1 square",
+  "mirrored fill",
+  "dissolve"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 15.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b744657f0333d6c760f255eba8951cf9b4d6706b.tar",
+   "pass_fail_per_name": {
+    "high-key": [
+     40,
+     0
+    ],
+    "channel logo": [
+     40,
+     0
+    ],
+    "1:1 square": [
+     40,
+     0
+    ],
+    "mirrored fill": [
+     40,
+     0
+    ],
+    "dissolve": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 4.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2275971715779aaebb74609cd06d3cb77034bc4e.tar",
+   "pass_fail_per_name": {
+    "high-key": [
+     10,
+     0
+    ],
+    "channel logo": [
+     10,
+     0
+    ],
+    "1:1 square": [
+     10,
+     0
+    ],
+    "mirrored fill": [
+     10,
+     0
+    ],
+    "dissolve": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
