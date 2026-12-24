@@ -1,0 +1,68 @@
+{
+ "group": 7,
+ "names": [
+  "sunburst",
+  "curtain reveal",
+  "drop shadow",
+  "credits roll",
+  "elastic animation"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 199,
+   "mb": 10.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/22521ca468441def0144e837aa7c705502b8367f.tar",
+   "pass_fail_per_name": {
+    "sunburst": [
+     40,
+     0
+    ],
+    "curtain reveal": [
+     39,
+     1
+    ],
+    "drop shadow": [
+     40,
+     0
+    ],
+    "credits roll": [
+     40,
+     0
+    ],
+    "elastic animation": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 2.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/03738a69406eac4a5ea888bba746363e795706d8.tar",
+   "pass_fail_per_name": {
+    "sunburst": [
+     10,
+     0
+    ],
+    "curtain reveal": [
+     9,
+     1
+    ],
+    "drop shadow": [
+     10,
+     0
+    ],
+    "credits roll": [
+     10,
+     0
+    ],
+    "elastic animation": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
