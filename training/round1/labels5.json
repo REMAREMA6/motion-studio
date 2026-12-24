@@ -1,0 +1,202 @@
+[
+{
+"name": "barrel distortion",
+"module": "gen6"
+},
+{
+"name": "pincushion distortion",
+"module": "gen6"
+},
+{
+"name": "defocus",
+"module": "gen6"
+},
+{
+"name": "radial blur",
+"module": "gen6"
+},
+{
+"name": "motion blur",
+"module": "gen6"
+},
+{
+"name": "lens streak",
+"module": "gen6"
+},
+{
+"name": "flash",
+"module": "gen6"
+},
+{
+"name": "sunburst",
+"module": "gen6"
+},
+{
+"name": "sparkle",
+"module": "gen6"
+},
+{
+"name": "glint",
+"module": "gen6"
+},
+{
+"name": "film burn overlay",
+"module": "gen6"
+},
+{
+"name": "strobing",
+"module": "gen6"
+},
+{
+"name": "speed lines",
+"module": "gen6"
+},
+{
+"name": "confetti",
+"module": "gen6"
+},
+{
+"name": "ripple",
+"module": "gen6"
+},
+{
+"name": "shockwave",
+"module": "gen6"
+},
+{
+"name": "duplicate layers",
+"module": "gen6"
+},
+{
+"name": "curtain reveal",
+"module": "gen6"
+},
+{
+"name": "iris reveal",
+"module": "gen6"
+},
+{
+"name": "shutter reveal",
+"module": "gen6"
+},
+{
+"name": "split reveal",
+"module": "gen6"
+},
+{
+"name": "multiple exposure",
+"module": "gen6"
+},
+{
+"name": "screen blend",
+"module": "gen6"
+},
+{
+"name": "multiply blend",
+"module": "gen6"
+},
+{
+"name": "add blend",
+"module": "gen6"
+},
+{
+"name": "soft light blend",
+"module": "gen6"
+},
+{
+"name": "outline text",
+"module": "gen6"
+},
+{
+"name": "drop shadow",
+"module": "gen6"
+},
+{
+"name": "outer glow",
+"module": "gen6"
+},
+{
+"name": "neon text",
+"module": "gen6"
+},
+{
+"name": "extruded text",
+"module": "gen6"
+},
+{
+"name": "jitter text",
+"module": "gen6"
+},
+{
+"name": "rotated text",
+"module": "gen6"
+},
+{
+"name": "text highlight",
+"module": "gen6"
+},
+{
+"name": "underline draw",
+"module": "gen6"
+},
+{
+"name": "strike-through animation",
+"module": "gen6"
+},
+{
+"name": "ticker",
+"module": "gen6"
+},
+{
+"name": "credits roll",
+"module": "gen6"
+},
+{
+"name": "flicker text",
+"module": "gen6"
+},
+{
+"name": "caption",
+"module": "gen6"
+},
+{
+"name": "stacked type",
+"module": "gen6"
+},
+{
+"name": "text on path",
+"module": "gen6"
+},
+{
+"name": "ransom-note typography",
+"module": "gen6"
+},
+{
+"name": "text box",
+"module": "gen6"
+},
+{
+"name": "karaoke captions",
+"module": "gen6"
+},
+{
+"name": "tracking-in",
+"module": "gen6"
+},
+{
+"name": "word pop",
+"module": "gen6"
+},
+{
+"name": "elastic animation",
+"module": "gen6"
+},
+{
+"name": "fade-in text",
+"module": "gen6"
+},
+{
+"name": "wipe-in",
+"module": "gen6"
+}
+]
