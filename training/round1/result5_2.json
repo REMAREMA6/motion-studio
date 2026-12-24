@@ -1,0 +1,68 @@
+{
+ "group": 2,
+ "names": [
+  "defocus",
+  "speed lines",
+  "screen blend",
+  "rotated text",
+  "ransom-note typography"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 9.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b29d73ff49a88d1e1e689e5538054e9f4fe7dda1.tar",
+   "pass_fail_per_name": {
+    "defocus": [
+     40,
+     0
+    ],
+    "speed lines": [
+     40,
+     0
+    ],
+    "screen blend": [
+     40,
+     0
+    ],
+    "rotated text": [
+     40,
+     0
+    ],
+    "ransom-note typography": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b4604304b941773f3ca42e9415dcd812c89e3d0b.tar",
+   "pass_fail_per_name": {
+    "defocus": [
+     10,
+     0
+    ],
+    "speed lines": [
+     10,
+     0
+    ],
+    "screen blend": [
+     10,
+     0
+    ],
+    "rotated text": [
+     10,
+     0
+    ],
+    "ransom-note typography": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
