@@ -1,0 +1,68 @@
+{
+ "group": 9,
+ "names": [
+  "glint",
+  "shutter reveal",
+  "neon text",
+  "caption",
+  "wipe-in"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 7.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/3dc528bc207dfe4bea4adcc24e385656d770df5b.tar",
+   "pass_fail_per_name": {
+    "glint": [
+     40,
+     0
+    ],
+    "shutter reveal": [
+     40,
+     0
+    ],
+    "neon text": [
+     40,
+     0
+    ],
+    "caption": [
+     40,
+     0
+    ],
+    "wipe-in": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 1.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b1205752210bc94c2cc230572f0696d53dae5d8a.tar",
+   "pass_fail_per_name": {
+    "glint": [
+     10,
+     0
+    ],
+    "shutter reveal": [
+     10,
+     0
+    ],
+    "neon text": [
+     10,
+     0
+    ],
+    "caption": [
+     10,
+     0
+    ],
+    "wipe-in": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
