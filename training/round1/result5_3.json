@@ -1,0 +1,68 @@
+{
+ "group": 3,
+ "names": [
+  "radial blur",
+  "confetti",
+  "multiply blend",
+  "text highlight",
+  "text box"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 197,
+   "mb": 9.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5928cd49826f0a0e7f2415b219284f0d3594de3f.tar",
+   "pass_fail_per_name": {
+    "radial blur": [
+     38,
+     2
+    ],
+    "confetti": [
+     40,
+     0
+    ],
+    "multiply blend": [
+     40,
+     0
+    ],
+    "text highlight": [
+     40,
+     0
+    ],
+    "text box": [
+     39,
+     1
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/7a425caf688b576df46f73e4713f6817dedf272e.tar",
+   "pass_fail_per_name": {
+    "radial blur": [
+     10,
+     0
+    ],
+    "confetti": [
+     10,
+     0
+    ],
+    "multiply blend": [
+     10,
+     0
+    ],
+    "text highlight": [
+     10,
+     0
+    ],
+    "text box": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
