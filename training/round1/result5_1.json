@@ -1,0 +1,68 @@
+{
+ "group": 1,
+ "names": [
+  "pincushion distortion",
+  "strobing",
+  "multiple exposure",
+  "jitter text",
+  "text on path"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 198,
+   "mb": 9.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/990876d397ad5e74ca734a6bbea7b15aa9a6eea4.tar",
+   "pass_fail_per_name": {
+    "pincushion distortion": [
+     38,
+     2
+    ],
+    "strobing": [
+     40,
+     0
+    ],
+    "multiple exposure": [
+     40,
+     0
+    ],
+    "jitter text": [
+     40,
+     0
+    ],
+    "text on path": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a1cc6ee58fc9fba25683ef80ce4984c704af712e.tar",
+   "pass_fail_per_name": {
+    "pincushion distortion": [
+     10,
+     0
+    ],
+    "strobing": [
+     10,
+     0
+    ],
+    "multiple exposure": [
+     10,
+     0
+    ],
+    "jitter text": [
+     10,
+     0
+    ],
+    "text on path": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
