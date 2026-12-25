@@ -1,0 +1,50 @@
+{
+ "group": 3,
+ "names": [
+  "background removal",
+  "palette",
+  "hand-drawn font"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 6.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5fde5ff877fa6431dc100f35a64876d7ff8ba8e6.tar",
+   "pass_fail_per_name": {
+    "background removal": [
+     40,
+     0
+    ],
+    "palette": [
+     40,
+     0
+    ],
+    "hand-drawn font": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/6eb7548891d51831d985b5ad10acca56934cc876.tar",
+   "pass_fail_per_name": {
+    "background removal": [
+     10,
+     0
+    ],
+    "palette": [
+     10,
+     0
+    ],
+    "hand-drawn font": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

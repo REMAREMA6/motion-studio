@@ -1,0 +1,41 @@
+{
+ "group": 9,
+ "names": [
+  "shape morph",
+  "tracking-out"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 75,
+   "mb": 2.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2645916bb9e11c47e4f0f81a2053ff9155a753d8.tar",
+   "pass_fail_per_name": {
+    "shape morph": [
+     40,
+     0
+    ],
+    "tracking-out": [
+     35,
+     5
+    ]
+   }
+  },
+  "test": {
+   "clips": 18,
+   "mb": 0.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/69b8f841203f21a1a9ff64e1a3ef29ec0d1a8bb1.tar",
+   "pass_fail_per_name": {
+    "shape morph": [
+     10,
+     0
+    ],
+    "tracking-out": [
+     8,
+     2
+    ]
+   }
+  }
+ }
+}

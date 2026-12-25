@@ -22,7 +22,7 @@ def cuts(files, path):
     json.dump({os.path.basename(f): {"windows": [[0.0, round(man[os.path.basename(f)]["dur"] - 0.05, 2)]]} for f in files}, open(path, "w"))
 cuts(train_src, f"{W}/cuts_train.json"); cuts(test_src, f"{W}/cuts_test.json")
 RND = os.environ.get("ROUND", "round1")
-labels = json.load(open(os.path.join(HERE, {"round1": "labels.json", "round2": "labels2.json", "round3": "labels3.json", "round4": "labels4.json", "round5": "labels5.json"}[RND])))[group::ngroups]
+labels = json.load(open(os.path.join(HERE, {"round1": "labels.json", "round2": "labels2.json", "round3": "labels3.json", "round4": "labels4.json", "round5": "labels5.json", "round6": "labels6.json"}[RND])))[group::ngroups]
 print("group", group, "labels", [l["name"] for l in labels], "train sources", len(train_src), "test sources", len(test_src), flush=True)
 
 result = {"group": group, "names": [l["name"] for l in labels], "ntrain": ntrain, "ntest": ntest, "splits": {}}
@@ -35,7 +35,7 @@ for split, n, off, cf, sdir in (("train", ntrain, 0, f"{W}/cuts_train.json", tra
         if not os.path.exists(d): os.symlink(os.path.abspath(f), d)
     out = f"{W}/out_{split}"; shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     env = dict(os.environ, CUTS_FILE=cf, SEED_OFFSET=str(off))
-    for mod in ("gen", "gen2", "gen3", "gen4", "gen5", "gen6"):
+    for mod in ("gen", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7"):
         names = [l["name"] for l in labels if l["module"] == mod]
         if names:
             subprocess.run([sys.executable, os.path.join(PILOT, f"{mod}.py"), sd, out, str(n)] + names, env=env, check=True)
@@ -59,5 +59,5 @@ for split, n, off, cf, sdir in (("train", ntrain, 0, f"{W}/cuts_train.json", tra
         except Exception: url = "UPLOAD FAILED: " + r.stdout[:200]
     result["splits"][split] = {"clips": len(keep), "mb": round(os.path.getsize(tarp) / 1e6, 1), "url": url, "pass_fail_per_name": per}
     print(split, result["splits"][split], flush=True)
-json.dump(result, open(os.path.join(HERE, {"round1": f"result_{group}.json", "round2": f"result2_{group}.json", "round3": f"result3_{group}.json", "round4": f"result4_{group}.json", "round5": f"result5_{group}.json"}[RND]), "w"), indent=1)
+json.dump(result, open(os.path.join(HERE, {"round1": f"result_{group}.json", "round2": f"result2_{group}.json", "round3": f"result3_{group}.json", "round4": f"result4_{group}.json", "round5": f"result5_{group}.json", "round6": f"result6_{group}.json"}[RND]), "w"), indent=1)
 

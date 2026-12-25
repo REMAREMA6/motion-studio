@@ -1,0 +1,41 @@
+{
+ "group": 8,
+ "names": [
+  "shape repeater",
+  "per-letter animation"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 80,
+   "mb": 4.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/7ee6ff6415c78f1419ea4f28370c0c9a4c8d3ce9.tar",
+   "pass_fail_per_name": {
+    "shape repeater": [
+     40,
+     0
+    ],
+    "per-letter animation": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 20,
+   "mb": 1.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/1ca2f11582f316ed882fa41bc707f1bd2cd8ac45.tar",
+   "pass_fail_per_name": {
+    "shape repeater": [
+     10,
+     0
+    ],
+    "per-letter animation": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
