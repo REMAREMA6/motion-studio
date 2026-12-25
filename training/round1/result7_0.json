@@ -1,0 +1,59 @@
+{
+ "group": 0,
+ "names": [
+  "linear motion",
+  "scale animation",
+  "crawl",
+  "banding"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 160,
+   "mb": 7.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/bcb9b3fd14d75b0ec67b9372f1d2efe375b8704a.tar",
+   "pass_fail_per_name": {
+    "linear motion": [
+     40,
+     0
+    ],
+    "scale animation": [
+     40,
+     0
+    ],
+    "crawl": [
+     40,
+     0
+    ],
+    "banding": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 40,
+   "mb": 1.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8f5ad4bb3cf5b58dab77f6af781c5071dc44724f.tar",
+   "pass_fail_per_name": {
+    "linear motion": [
+     10,
+     0
+    ],
+    "scale animation": [
+     10,
+     0
+    ],
+    "crawl": [
+     10,
+     0
+    ],
+    "banding": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
