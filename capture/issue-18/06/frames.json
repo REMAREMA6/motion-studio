@@ -1,0 +1,119 @@
+{
+ "frame_px": [
+  576,
+  768
+ ],
+ "aspect": 0.75,
+ "picture_area_after_bar_crop": [
+  576,
+  768,
+  0,
+  0
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 0.86,
+   "brightness": 0.541,
+   "saturation": 0.636,
+   "dominant_hue_bin_of_12": 11,
+   "text_words": [
+    "TikTok"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 4.15,
+   "brightness": 0.471,
+   "saturation": 0.695,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 3,
+   "t": 8.29,
+   "brightness": 0.472,
+   "saturation": 0.786,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "ven",
+    "Dijkivs",
+    "ab",
+    "of",
+    "TikTok"
+   ]
+  },
+  {
+   "n": 4,
+   "t": 11.6,
+   "brightness": 0.596,
+   "saturation": 0.269,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "Van",
+    "Dijk"
+   ]
+  },
+  {
+   "n": 5,
+   "t": 16.13,
+   "brightness": 0.322,
+   "saturation": 0.228,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "an",
+    "ijk",
+    "Wh",
+    "aS",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 6,
+   "t": 20.38,
+   "brightness": 0.337,
+   "saturation": 0.129,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "CF",
+    "LZ",
+    "Van",
+    "Be,",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 7,
+   "t": 22.49,
+   "brightness": 0.263,
+   "saturation": 0.178,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "Tiktok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 8,
+   "t": 24.13,
+   "brightness": 0.308,
+   "saturation": 0.189,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "TikTok",
+    "@km10x7"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}

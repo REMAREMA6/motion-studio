@@ -1,0 +1,84 @@
+{
+ "fps": 30.0,
+ "duration_s": 25.067,
+ "hard_cuts_s": [
+  2.567,
+  5.867,
+  7.567,
+  9.233,
+  12.567,
+  19.233,
+  22.533
+ ],
+ "fades": [
+  {
+   "type": "fade_out",
+   "start": 24.633,
+   "end": 25.033
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 2.567,
+   "len": 2.567
+  },
+  {
+   "n": 2,
+   "start": 2.567,
+   "end": 5.867,
+   "len": 3.3
+  },
+  {
+   "n": 3,
+   "start": 5.867,
+   "end": 7.567,
+   "len": 1.7
+  },
+  {
+   "n": 4,
+   "start": 7.567,
+   "end": 9.233,
+   "len": 1.667
+  },
+  {
+   "n": 5,
+   "start": 9.233,
+   "end": 12.567,
+   "len": 3.333
+  },
+  {
+   "n": 6,
+   "start": 12.567,
+   "end": 19.233,
+   "len": 6.667
+  },
+  {
+   "n": 7,
+   "start": 19.233,
+   "end": 22.533,
+   "len": 3.3
+  },
+  {
+   "n": 8,
+   "start": 22.533,
+   "end": 25.033,
+   "len": 2.5
+  }
+ ],
+ "rhythm": {
+  "shot_count": 8,
+  "average_shot_length_s": 3.129,
+  "median_s": 2.933,
+  "shortest_s": 1.667,
+  "longest_s": 6.667,
+  "spread_cv": 0.473,
+  "trend": "slowing down"
+ },
+ "limits": [
+  "Dissolves, wipes and whip-pans are not detected as boundaries.",
+  "A fast action inside one shot can be mistaken for a cut; a cut between two similar shots can be missed.",
+  "Check boundaries on stills before trusting the count (test T-boundary in the method)."
+ ]
+}

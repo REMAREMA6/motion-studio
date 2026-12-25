@@ -1,0 +1,23 @@
+{
+ "duration_s": 25.9,
+ "shots": 9,
+ "transitions": 16,
+ "flashes": 2,
+ "transition_kinds": {
+  "directional_blur": 1,
+  "soft": 4,
+  "spin_blur": 2,
+  "zoom_blur": 8,
+  "zoom_move": 1
+ },
+ "mean_transition_frames": 3.2,
+ "zoom_blur_strength_mean": 0.288,
+ "colour": {
+  "sat_median": 0.267,
+  "hue_median": 78.2,
+  "vignette_median": 0.799,
+  "bright_median": 82.5,
+  "letterbox_share": 0.085
+ },
+ "shake_windows": 10
+}

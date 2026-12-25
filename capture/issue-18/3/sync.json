@@ -1,0 +1,19 @@
+{
+ "tolerance_s": 0.08,
+ "cuts_tested": 8,
+ "onsets": {
+  "fraction_of_cuts_near": 0.625,
+  "chance_mean": 0.496,
+  "chance_p_at_least_this": 0.346
+ },
+ "beats": {
+  "fraction_of_cuts_near": 0.625,
+  "chance_mean": 0.378,
+  "chance_p_at_least_this": 0.13
+ },
+ "limits": [
+  "With under about 8 cuts a result is weak evidence either way.",
+  "Many onsets make chance high; read the chance_mean beside the observed fraction.",
+  "Lead or lag (sound before or after the cut) is not measured; widen tolerance and compare."
+ ]
+}
