@@ -1,0 +1,50 @@
+{
+ "group": 6,
+ "names": [
+  "nested composition",
+  "swirl bokeh",
+  "subtitle"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 115,
+   "mb": 3.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/9ae282ffa9761caaaab3669558a8eec1a3be38f8.tar",
+   "pass_fail_per_name": {
+    "nested composition": [
+     40,
+     0
+    ],
+    "swirl bokeh": [
+     35,
+     5
+    ],
+    "subtitle": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 28,
+   "mb": 1.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8d8d590cc14079ee99fe0a3b4d8f60705d46df07.tar",
+   "pass_fail_per_name": {
+    "nested composition": [
+     10,
+     0
+    ],
+    "swirl bokeh": [
+     8,
+     2
+    ],
+    "subtitle": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
