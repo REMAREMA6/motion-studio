@@ -1,0 +1,41 @@
+{
+ "group": 6,
+ "names": [
+  "reverse motion",
+  "extended hold"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 398,
+   "mb": 19.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/ab58306f8127b23e690dfbb05915cd1ecab4ec4f.tar",
+   "pass_fail_per_name": {
+    "reverse motion": [
+     200,
+     0
+    ],
+    "extended hold": [
+     198,
+     2
+    ]
+   }
+  },
+  "test": {
+   "clips": 40,
+   "mb": 2.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/1b7c3500755352487341d3d8229ae80bfbdecd74.tar",
+   "pass_fail_per_name": {
+    "reverse motion": [
+     20,
+     0
+    ],
+    "extended hold": [
+     20,
+     0
+    ]
+   }
+  }
+ }
+}
