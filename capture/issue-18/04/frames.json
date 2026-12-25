@@ -1,0 +1,428 @@
+{
+ "frame_px": [
+  768,
+  576
+ ],
+ "aspect": 1.333,
+ "picture_area_after_bar_crop": [
+  768,
+  576,
+  0,
+  0
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 0.43,
+   "brightness": 0.383,
+   "saturation": 0.473,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "\"HIT",
+    "THE",
+    "CRO",
+    "@ronaldowell"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 1.15,
+   "brightness": 0.42,
+   "saturation": 0.473,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "ay"
+   ]
+  },
+  {
+   "n": 3,
+   "t": 2.07,
+   "brightness": 0.522,
+   "saturation": 0.452,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "QD",
+    "LY",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 4,
+   "t": 3.47,
+   "brightness": 0.332,
+   "saturation": 0.463,
+   "dominant_hue_bin_of_12": 4,
+   "text_words": [
+    "Hp"
+   ]
+  },
+  {
+   "n": 5,
+   "t": 19.33,
+   "brightness": 0.496,
+   "saturation": 0.444,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "SZNIZ\\2",
+    "ary",
+    "SS",
+    "Ses",
+    "LY",
+    "NS"
+   ]
+  },
+  {
+   "n": 6,
+   "t": 34.57,
+   "brightness": 0.252,
+   "saturation": 0.541,
+   "dominant_hue_bin_of_12": 5,
+   "text_words": [
+    "Pe"
+   ]
+  },
+  {
+   "n": 7,
+   "t": 35.63,
+   "brightness": 0.304,
+   "saturation": 0.533,
+   "dominant_hue_bin_of_12": 5,
+   "text_words": []
+  },
+  {
+   "n": 8,
+   "t": 36.8,
+   "brightness": 0.352,
+   "saturation": 0.586,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": []
+  },
+  {
+   "n": 9,
+   "t": 37.85,
+   "brightness": 0.446,
+   "saturation": 0.8,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": []
+  },
+  {
+   "n": 10,
+   "t": 39.32,
+   "brightness": 0.488,
+   "saturation": 0.49,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok"
+   ]
+  },
+  {
+   "n": 11,
+   "t": 40.17,
+   "brightness": 0.401,
+   "saturation": 0.462,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 12,
+   "t": 42.0,
+   "brightness": 0.481,
+   "saturation": 0.688,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 13,
+   "t": 44.47,
+   "brightness": 0.351,
+   "saturation": 0.464,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "za"
+   ]
+  },
+  {
+   "n": 14,
+   "t": 45.52,
+   "brightness": 0.439,
+   "saturation": 0.367,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 15,
+   "t": 46.13,
+   "brightness": 0.637,
+   "saturation": 0.341,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": []
+  },
+  {
+   "n": 16,
+   "t": 46.77,
+   "brightness": 0.442,
+   "saturation": 0.63,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "of",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 17,
+   "t": 47.42,
+   "brightness": 0.427,
+   "saturation": 0.747,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Ip"
+   ]
+  },
+  {
+   "n": 18,
+   "t": 48.03,
+   "brightness": 0.411,
+   "saturation": 0.482,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "om",
+    "Ax",
+    "Dar",
+    "ay.",
+    "er"
+   ]
+  },
+  {
+   "n": 19,
+   "t": 48.43,
+   "brightness": 0.473,
+   "saturation": 0.476,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "@ronald"
+   ]
+  },
+  {
+   "n": 20,
+   "t": 48.82,
+   "brightness": 0.372,
+   "saturation": 0.36,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 21,
+   "t": 49.45,
+   "brightness": 0.71,
+   "saturation": 0.321,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": []
+  },
+  {
+   "n": 22,
+   "t": 50.53,
+   "brightness": 0.424,
+   "saturation": 0.369,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "@ronaldowel"
+   ]
+  },
+  {
+   "n": 23,
+   "t": 51.57,
+   "brightness": 0.36,
+   "saturation": 0.486,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 24,
+   "t": 52.15,
+   "brightness": 0.318,
+   "saturation": 0.429,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 25,
+   "t": 52.77,
+   "brightness": 0.683,
+   "saturation": 0.338,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 26,
+   "t": 53.42,
+   "brightness": 0.317,
+   "saturation": 0.419,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 27,
+   "t": 54.27,
+   "brightness": 0.525,
+   "saturation": 0.443,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": []
+  },
+  {
+   "n": 28,
+   "t": 55.1,
+   "brightness": 0.444,
+   "saturation": 0.42,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": []
+  },
+  {
+   "n": 29,
+   "t": 55.48,
+   "brightness": 0.472,
+   "saturation": 0.635,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": []
+  },
+  {
+   "n": 30,
+   "t": 56.1,
+   "brightness": 0.776,
+   "saturation": 0.391,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 31,
+   "t": 56.78,
+   "brightness": 0.332,
+   "saturation": 0.455,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": []
+  },
+  {
+   "n": 32,
+   "t": 57.43,
+   "brightness": 0.612,
+   "saturation": 0.307,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 33,
+   "t": 58.27,
+   "brightness": 0.567,
+   "saturation": 0.437,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "43"
+   ]
+  },
+  {
+   "n": 34,
+   "t": 58.87,
+   "brightness": 0.534,
+   "saturation": 0.572,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "ry",
+    "tik",
+    "@ronaldowel"
+   ]
+  },
+  {
+   "n": 35,
+   "t": 59.43,
+   "brightness": 0.752,
+   "saturation": 0.423,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": []
+  },
+  {
+   "n": 36,
+   "t": 60.08,
+   "brightness": 0.555,
+   "saturation": 0.672,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "aT]"
+   ]
+  },
+  {
+   "n": 37,
+   "t": 60.52,
+   "brightness": 0.47,
+   "saturation": 0.9,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": [
+    "TikTok",
+    "@ronaldowell7"
+   ]
+  },
+  {
+   "n": 38,
+   "t": 60.93,
+   "brightness": 0.394,
+   "saturation": 0.905,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "@ronaldowell"
+   ]
+  },
+  {
+   "n": 39,
+   "t": 61.33,
+   "brightness": 0.393,
+   "saturation": 0.513,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": []
+  },
+  {
+   "n": 40,
+   "t": 61.73,
+   "brightness": 0.74,
+   "saturation": 0.546,
+   "dominant_hue_bin_of_12": 1,
+   "text_words": []
+  },
+  {
+   "n": 41,
+   "t": 62.32,
+   "brightness": 0.329,
+   "saturation": 0.795,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "AY"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}

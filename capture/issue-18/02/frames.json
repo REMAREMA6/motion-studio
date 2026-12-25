@@ -1,0 +1,329 @@
+{
+ "frame_px": [
+  768,
+  576
+ ],
+ "aspect": 1.333,
+ "picture_area_after_bar_crop": [
+  768,
+  576,
+  0,
+  0
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 2.24,
+   "brightness": 0.331,
+   "saturation": 0.477,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "TikTok",
+    "AE"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 4.6,
+   "brightness": 0.667,
+   "saturation": 0.362,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "LONG",
+    "BEFORE"
+   ]
+  },
+  {
+   "n": 3,
+   "t": 5.47,
+   "brightness": 0.661,
+   "saturation": 0.334,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 4,
+   "t": 6.51,
+   "brightness": 0.51,
+   "saturation": 0.503,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 5,
+   "t": 7.06,
+   "brightness": 0.546,
+   "saturation": 0.433,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 6,
+   "t": 7.66,
+   "brightness": 0.757,
+   "saturation": 0.237,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "TikTok"
+   ]
+  },
+  {
+   "n": 7,
+   "t": 8.44,
+   "brightness": 0.414,
+   "saturation": 0.432,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 8,
+   "t": 9.53,
+   "brightness": 0.161,
+   "saturation": 0.54,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "ab",
+    "of",
+    "TikTok"
+   ]
+  },
+  {
+   "n": 9,
+   "t": 11.24,
+   "brightness": 0.58,
+   "saturation": 0.474,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 10,
+   "t": 12.93,
+   "brightness": 0.18,
+   "saturation": 0.303,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 11,
+   "t": 13.71,
+   "brightness": 0.331,
+   "saturation": 0.24,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 12,
+   "t": 14.35,
+   "brightness": 0.144,
+   "saturation": 0.32,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "of",
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 13,
+   "t": 16.0,
+   "brightness": 0.062,
+   "saturation": 0.198,
+   "dominant_hue_bin_of_12": 8,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 14,
+   "t": 17.4,
+   "brightness": 0.44,
+   "saturation": 0.138,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 15,
+   "t": 18.1,
+   "brightness": 0.444,
+   "saturation": 0.535,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": []
+  },
+  {
+   "n": 16,
+   "t": 19.72,
+   "brightness": 0.205,
+   "saturation": 0.252,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 17,
+   "t": 21.07,
+   "brightness": 0.072,
+   "saturation": 0.226,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 18,
+   "t": 21.82,
+   "brightness": 0.428,
+   "saturation": 0.188,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 19,
+   "t": 22.54,
+   "brightness": 0.319,
+   "saturation": 0.35,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "AE",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 20,
+   "t": 22.99,
+   "brightness": 0.418,
+   "saturation": 0.27,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 21,
+   "t": 23.47,
+   "brightness": 0.399,
+   "saturation": 0.201,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 22,
+   "t": 23.87,
+   "brightness": 0.127,
+   "saturation": 0.26,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 23,
+   "t": 24.56,
+   "brightness": 0.188,
+   "saturation": 0.22,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "IAXZ",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 24,
+   "t": 26.98,
+   "brightness": 0.39,
+   "saturation": 0.165,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "440",
+    "TikTok",
+    "ab",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 25,
+   "t": 30.51,
+   "brightness": 0.191,
+   "saturation": 0.283,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "ee",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 26,
+   "t": 32.42,
+   "brightness": 0.39,
+   "saturation": 0.184,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "of",
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 27,
+   "t": 33.12,
+   "brightness": 0.15,
+   "saturation": 0.209,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": []
+  },
+  {
+   "n": 28,
+   "t": 33.82,
+   "brightness": 0.223,
+   "saturation": 0.254,
+   "dominant_hue_bin_of_12": 7,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  },
+  {
+   "n": 29,
+   "t": 34.77,
+   "brightness": 0.553,
+   "saturation": 0.1,
+   "dominant_hue_bin_of_12": 6,
+   "text_words": []
+  },
+  {
+   "n": 30,
+   "t": 37.44,
+   "brightness": 0.069,
+   "saturation": 0.195,
+   "dominant_hue_bin_of_12": 8,
+   "text_words": [
+    "TikTok",
+    "@waxz.ae"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}

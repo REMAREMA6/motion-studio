@@ -1,0 +1,285 @@
+{
+ "fps": 29.97,
+ "duration_s": 39.473,
+ "hard_cuts_s": [
+  4.471,
+  4.738,
+  6.206,
+  6.807,
+  7.307,
+  8.008,
+  8.876,
+  10.177,
+  12.312,
+  13.547,
+  13.881,
+  17.184,
+  17.618,
+  20.854,
+  22.356,
+  22.756,
+  23.257,
+  23.69,
+  24.057,
+  24.224,
+  25.058,
+  28.896,
+  32.132,
+  32.699,
+  34.101,
+  35.435
+ ],
+ "fades": [
+  {
+   "type": "fade_out",
+   "start": 14.481,
+   "end": 14.815
+  },
+  {
+   "type": "fade_out",
+   "start": 18.151,
+   "end": 18.585
+  },
+  {
+   "type": "fade_out",
+   "start": 20.888,
+   "end": 21.288
+  },
+  {
+   "type": "fade_out",
+   "start": 22.389,
+   "end": 22.723
+  },
+  {
+   "type": "fade_out",
+   "start": 33.166,
+   "end": 33.534
+  },
+  {
+   "type": "fade_out",
+   "start": 35.469,
+   "end": 39.439
+  },
+  {
+   "type": "fade_in",
+   "start": 7.307,
+   "end": 7.608
+  },
+  {
+   "type": "fade_in",
+   "start": 18.585,
+   "end": 20.354
+  },
+  {
+   "type": "fade_in",
+   "start": 21.288,
+   "end": 21.822
+  },
+  {
+   "type": "fade_in",
+   "start": 27.728,
+   "end": 28.161
+  },
+  {
+   "type": "fade_in",
+   "start": 33.567,
+   "end": 33.867
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.471,
+   "len": 4.471
+  },
+  {
+   "n": 2,
+   "start": 4.471,
+   "end": 4.738,
+   "len": 0.267
+  },
+  {
+   "n": 3,
+   "start": 4.738,
+   "end": 6.206,
+   "len": 1.468
+  },
+  {
+   "n": 4,
+   "start": 6.206,
+   "end": 6.807,
+   "len": 0.601
+  },
+  {
+   "n": 5,
+   "start": 6.807,
+   "end": 7.307,
+   "len": 0.501
+  },
+  {
+   "n": 6,
+   "start": 7.307,
+   "end": 8.008,
+   "len": 0.701
+  },
+  {
+   "n": 7,
+   "start": 8.008,
+   "end": 8.876,
+   "len": 0.868
+  },
+  {
+   "n": 8,
+   "start": 8.876,
+   "end": 10.177,
+   "len": 1.301
+  },
+  {
+   "n": 9,
+   "start": 10.177,
+   "end": 12.312,
+   "len": 2.135
+  },
+  {
+   "n": 10,
+   "start": 12.312,
+   "end": 13.547,
+   "len": 1.235
+  },
+  {
+   "n": 11,
+   "start": 13.547,
+   "end": 13.881,
+   "len": 0.334
+  },
+  {
+   "n": 12,
+   "start": 13.881,
+   "end": 14.815,
+   "len": 0.934
+  },
+  {
+   "n": 13,
+   "start": 14.815,
+   "end": 17.184,
+   "len": 2.369
+  },
+  {
+   "n": 14,
+   "start": 17.184,
+   "end": 17.618,
+   "len": 0.434
+  },
+  {
+   "n": 15,
+   "start": 17.618,
+   "end": 18.585,
+   "len": 0.968
+  },
+  {
+   "n": 16,
+   "start": 18.585,
+   "end": 20.854,
+   "len": 2.269
+  },
+  {
+   "n": 17,
+   "start": 20.854,
+   "end": 21.288,
+   "len": 0.434
+  },
+  {
+   "n": 18,
+   "start": 21.288,
+   "end": 22.356,
+   "len": 1.068
+  },
+  {
+   "n": 19,
+   "start": 22.356,
+   "end": 22.723,
+   "len": 0.367
+  },
+  {
+   "n": 20,
+   "start": 22.723,
+   "end": 23.257,
+   "len": 0.534
+  },
+  {
+   "n": 21,
+   "start": 23.257,
+   "end": 23.69,
+   "len": 0.434
+  },
+  {
+   "n": 22,
+   "start": 23.69,
+   "end": 24.057,
+   "len": 0.367
+  },
+  {
+   "n": 23,
+   "start": 24.057,
+   "end": 25.058,
+   "len": 1.001
+  },
+  {
+   "n": 24,
+   "start": 25.058,
+   "end": 28.896,
+   "len": 3.837
+  },
+  {
+   "n": 25,
+   "start": 28.896,
+   "end": 32.132,
+   "len": 3.237
+  },
+  {
+   "n": 26,
+   "start": 32.132,
+   "end": 32.699,
+   "len": 0.567
+  },
+  {
+   "n": 27,
+   "start": 32.699,
+   "end": 33.534,
+   "len": 0.834
+  },
+  {
+   "n": 28,
+   "start": 33.534,
+   "end": 34.101,
+   "len": 0.567
+  },
+  {
+   "n": 29,
+   "start": 34.101,
+   "end": 35.435,
+   "len": 1.335
+  },
+  {
+   "n": 30,
+   "start": 35.435,
+   "end": 39.439,
+   "len": 4.004
+  }
+ ],
+ "rhythm": {
+  "shot_count": 30,
+  "average_shot_length_s": 1.315,
+  "median_s": 0.901,
+  "shortest_s": 0.267,
+  "longest_s": 4.471,
+  "spread_cv": 0.882,
+  "trend": "no clear trend"
+ },
+ "limits": [
+  "Dissolves, wipes and whip-pans are not detected as boundaries.",
+  "A fast action inside one shot can be mistaken for a cut; a cut between two similar shots can be missed.",
+  "Check boundaries on stills before trusting the count (test T-boundary in the method)."
+ ]
+}
