@@ -1,0 +1,50 @@
+{
+ "group": 2,
+ "names": [
+  "luma key",
+  "digital zoom",
+  "glitch text"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 100,
+   "mb": 6.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/93cef01c6b2116b9a80e9befa201df6830808843.tar",
+   "pass_fail_per_name": {
+    "luma key": [
+     40,
+     0
+    ],
+    "digital zoom": [
+     39,
+     1
+    ],
+    "glitch text": [
+     21,
+     19
+    ]
+   }
+  },
+  "test": {
+   "clips": 23,
+   "mb": 1.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/59d02740d736b1ebc63357dc1e7ce7f80b8d7280.tar",
+   "pass_fail_per_name": {
+    "luma key": [
+     10,
+     0
+    ],
+    "digital zoom": [
+     10,
+     0
+    ],
+    "glitch text": [
+     3,
+     7
+    ]
+   }
+  }
+ }
+}
