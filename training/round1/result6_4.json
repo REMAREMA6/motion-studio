@@ -1,0 +1,50 @@
+{
+ "group": 4,
+ "names": [
+  "alpha matte",
+  "depth map",
+  "text displacement"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 3.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/14d6a7ff41881b9a2fae1b8ba64541f9e7cf9e03.tar",
+   "pass_fail_per_name": {
+    "alpha matte": [
+     40,
+     0
+    ],
+    "depth map": [
+     40,
+     0
+    ],
+    "text displacement": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 0.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/04563704288f0206b42202197f453886291b3ab4.tar",
+   "pass_fail_per_name": {
+    "alpha matte": [
+     10,
+     0
+    ],
+    "depth map": [
+     10,
+     0
+    ],
+    "text displacement": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
