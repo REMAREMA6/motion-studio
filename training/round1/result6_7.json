@@ -1,0 +1,50 @@
+{
+ "group": 7,
+ "names": [
+  "projection mapping",
+  "text morph",
+  "lyric captions"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 111,
+   "mb": 3.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/414f721b4de879fbdb4bcd610c4aec115f5fce66.tar",
+   "pass_fail_per_name": {
+    "projection mapping": [
+     39,
+     1
+    ],
+    "text morph": [
+     32,
+     8
+    ],
+    "lyric captions": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 28,
+   "mb": 0.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/7bcf4ebf75daf666f2d8f5cc024f338e490b2eac.tar",
+   "pass_fail_per_name": {
+    "projection mapping": [
+     10,
+     0
+    ],
+    "text morph": [
+     10,
+     0
+    ],
+    "lyric captions": [
+     8,
+     2
+    ]
+   }
+  }
+ }
+}
