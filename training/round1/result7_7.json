@@ -1,0 +1,50 @@
+{
+ "group": 7,
+ "names": [
+  "spring animation",
+  "stroke reveal",
+  "track matte"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 3.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/00bd288e707b82d25daabcf676d1d4fb9bf70c53.tar",
+   "pass_fail_per_name": {
+    "spring animation": [
+     40,
+     0
+    ],
+    "stroke reveal": [
+     40,
+     0
+    ],
+    "track matte": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/654a8afa88239e51809d30cbb82120688e92fdc2.tar",
+   "pass_fail_per_name": {
+    "spring animation": [
+     10,
+     0
+    ],
+    "stroke reveal": [
+     10,
+     0
+    ],
+    "track matte": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "group": 3,
+ "names": [
+  "ease-in-out",
+  "slow drift",
+  "brush font"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 4.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/bf2d49bd1f02024b468ace0306becbfdc73cffd2.tar",
+   "pass_fail_per_name": {
+    "ease-in-out": [
+     40,
+     0
+    ],
+    "slow drift": [
+     40,
+     0
+    ],
+    "brush font": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/48798210f54ba6b28a2bc0c25cd90041eccf21df.tar",
+   "pass_fail_per_name": {
+    "ease-in-out": [
+     10,
+     0
+    ],
+    "slow drift": [
+     10,
+     0
+    ],
+    "brush font": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

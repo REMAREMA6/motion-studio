@@ -1,0 +1,50 @@
+{
+ "group": 9,
+ "names": [
+  "arcs",
+  "handwriting animation",
+  "matte reveal"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 5.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/20bb09d380cb876d6a09cbfc314afe80bfa76e0e.tar",
+   "pass_fail_per_name": {
+    "arcs": [
+     40,
+     0
+    ],
+    "handwriting animation": [
+     40,
+     0
+    ],
+    "matte reveal": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/cc228badc9c8c2e0a8522ddf55701de34d429c43.tar",
+   "pass_fail_per_name": {
+    "arcs": [
+     10,
+     0
+    ],
+    "handwriting animation": [
+     10,
+     0
+    ],
+    "matte reveal": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

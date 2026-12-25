@@ -1,0 +1,50 @@
+{
+ "group": 4,
+ "names": [
+  "bezier easing",
+  "idle motion",
+  "text collage"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 4.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/f45f8258aed0828c3a84447c7fd8d46db41931c2.tar",
+   "pass_fail_per_name": {
+    "bezier easing": [
+     40,
+     0
+    ],
+    "idle motion": [
+     40,
+     0
+    ],
+    "text collage": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a33595881c2a18ca4c31ca852adf1dc62ffc6468.tar",
+   "pass_fail_per_name": {
+    "bezier easing": [
+     10,
+     0
+    ],
+    "idle motion": [
+     10,
+     0
+    ],
+    "text collage": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

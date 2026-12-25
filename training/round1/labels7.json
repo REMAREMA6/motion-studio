@@ -1,0 +1,126 @@
+[
+{
+"name": "linear motion",
+"module": "gen8"
+},
+{
+"name": "easing in",
+"module": "gen8"
+},
+{
+"name": "easing out",
+"module": "gen8"
+},
+{
+"name": "ease-in-out",
+"module": "gen8"
+},
+{
+"name": "bezier easing",
+"module": "gen8"
+},
+{
+"name": "overshoot",
+"module": "gen8"
+},
+{
+"name": "settle",
+"module": "gen8"
+},
+{
+"name": "spring animation",
+"module": "gen8"
+},
+{
+"name": "hold keyframe",
+"module": "gen8"
+},
+{
+"name": "arcs",
+"module": "gen8"
+},
+{
+"name": "scale animation",
+"module": "gen8"
+},
+{
+"name": "opacity animation",
+"module": "gen8"
+},
+{
+"name": "anticipation pop",
+"module": "gen8"
+},
+{
+"name": "slow drift",
+"module": "gen8"
+},
+{
+"name": "idle motion",
+"module": "gen8"
+},
+{
+"name": "trim paths",
+"module": "gen8"
+},
+{
+"name": "stroke animation",
+"module": "gen8"
+},
+{
+"name": "stroke reveal",
+"module": "gen8"
+},
+{
+"name": "write-on",
+"module": "gen8"
+},
+{
+"name": "handwriting animation",
+"module": "gen8"
+},
+{
+"name": "crawl",
+"module": "gen8"
+},
+{
+"name": "text tilt",
+"module": "gen8"
+},
+{
+"name": "marker font",
+"module": "gen8"
+},
+{
+"name": "brush font",
+"module": "gen8"
+},
+{
+"name": "text collage",
+"module": "gen8"
+},
+{
+"name": "typographic poster",
+"module": "gen8"
+},
+{
+"name": "tracked text",
+"module": "gen8"
+},
+{
+"name": "track matte",
+"module": "gen8"
+},
+{
+"name": "luma matte",
+"module": "gen8"
+},
+{
+"name": "matte reveal",
+"module": "gen8"
+},
+{
+"name": "banding",
+"module": "gen8"
+}
+]
