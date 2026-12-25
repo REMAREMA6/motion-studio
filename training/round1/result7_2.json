@@ -1,0 +1,50 @@
+{
+ "group": 2,
+ "names": [
+  "easing out",
+  "anticipation pop",
+  "marker font"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 3.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/00b7ccde95eed9893f8e9aa89053228dbaaf6c26.tar",
+   "pass_fail_per_name": {
+    "easing out": [
+     40,
+     0
+    ],
+    "anticipation pop": [
+     40,
+     0
+    ],
+    "marker font": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 29,
+   "mb": 1.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/ff9d75a2107ed7addda9692ea59cf211dc6c2120.tar",
+   "pass_fail_per_name": {
+    "easing out": [
+     10,
+     0
+    ],
+    "anticipation pop": [
+     10,
+     0
+    ],
+    "marker font": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}
