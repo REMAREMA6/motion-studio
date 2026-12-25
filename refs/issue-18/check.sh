@@ -1,16 +1,17 @@
-set -euo pipefail
+set -uo pipefail
 out=refs/issue-18/check; mkdir -p $out v
 : > $out/report.txt
 while read -r n u size; do
-  curl -sSfL -o v/$n.mp4 "https://cdn.sanity.io/files/gjyaqzhk/production/$u.mp4"
+  code=$(curl -sSL --retry 3 --retry-all-errors -o v/$n.mp4 -w '%{http_code}' "https://cdn.sanity.io/files/gjyaqzhk/production/$u.mp4")
+  if [ "$code" != 200 ]; then echo "$n http=$code DOWNLOAD FAILED" >> $out/report.txt; continue; fi
   got=$(stat -c%s v/$n.mp4)
   info=$(ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,avg_frame_rate:format=duration -of json v/$n.mp4 | jq -c .)
-  errs=$(ffmpeg -v error -i v/$n.mp4 -f null - 2>&1 | wc -l)
-  vol=$(ffmpeg -hide_banner -i v/$n.mp4 -vn -af volumedetect -f null - 2>&1 | grep -oE '(mean|max)_volume: [-0-9.]+ dB' | tr '\n' ' ' || true)
+  errs=$(ffmpeg -nostdin -v error -i v/$n.mp4 -f null - 2>&1 | wc -l)
+  vol=$(ffmpeg -nostdin -hide_banner -i v/$n.mp4 -vn -af volumedetect -f null - 2>&1 | grep -oE '(mean|max)_volume: [-0-9.]+ dB' | tr '\n' ' ')
   echo "$n size=$got expected=$size decode_errors=$errs $vol $info" >> $out/report.txt
   d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v/$n.mp4)
   rows=$(python3 -c "import math;print(math.ceil(math.ceil($d)/8))")
-  ffmpeg -v error -y -i v/$n.mp4 -vf "fps=1,scale=200:-2,drawtext=text='%{pts\:hms}':x=4:y=4:fontsize=14:fontcolor=yellow:box=1:boxcolor=black,tile=8x${rows}" -frames:v 1 -q:v 5 $out/$n.jpg
+  ffmpeg -nostdin -v error -y -i v/$n.mp4 -vf "fps=1,scale=200:-2,drawtext=text='%{pts\:hms}':x=4:y=4:fontsize=14:fontcolor=yellow:box=1:boxcolor=black,tile=8x${rows}" -frames:v 1 -q:v 5 $out/$n.jpg
 done <<L
 01 11417f515beadb1ace3204e03e9494c3cb952872 2049578
 02 21a47e0e070c2038b2d12fd48ce5dea273736b86 4197918
