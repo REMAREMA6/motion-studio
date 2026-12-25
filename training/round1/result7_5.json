@@ -1,0 +1,50 @@
+{
+ "group": 5,
+ "names": [
+  "overshoot",
+  "trim paths",
+  "typographic poster"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 3.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5dce7914ab8589c6c28130cdcfd2f56efaf646c7.tar",
+   "pass_fail_per_name": {
+    "overshoot": [
+     40,
+     0
+    ],
+    "trim paths": [
+     40,
+     0
+    ],
+    "typographic poster": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/fbcbce68b98cb6789ac1f442c4463ff2a8653057.tar",
+   "pass_fail_per_name": {
+    "overshoot": [
+     10,
+     0
+    ],
+    "trim paths": [
+     10,
+     0
+    ],
+    "typographic poster": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
