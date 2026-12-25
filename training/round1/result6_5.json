@@ -1,0 +1,50 @@
+{
+ "group": 5,
+ "names": [
+  "booleans",
+  "refractions",
+  "random rotation"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 5.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/f773459561d39316d20f5923308c95baa991bbcb.tar",
+   "pass_fail_per_name": {
+    "booleans": [
+     40,
+     0
+    ],
+    "refractions": [
+     40,
+     0
+    ],
+    "random rotation": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 29,
+   "mb": 1.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/dc7d97e75508dcefae16d28b319e2e3ad2565f95.tar",
+   "pass_fail_per_name": {
+    "booleans": [
+     10,
+     0
+    ],
+    "refractions": [
+     10,
+     0
+    ],
+    "random rotation": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}
