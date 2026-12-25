@@ -1,0 +1,50 @@
+{
+ "group": 0,
+ "names": [
+  "green screen",
+  "geometric transitions",
+  "end title"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 116,
+   "mb": 4.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/7f5f9e5bb2725def42081a02c154fdee601c965e.tar",
+   "pass_fail_per_name": {
+    "green screen": [
+     40,
+     0
+    ],
+    "geometric transitions": [
+     36,
+     4
+    ],
+    "end title": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b07b1cb600f0ec9eefa67d1e37fe8ad21fb0f266.tar",
+   "pass_fail_per_name": {
+    "green screen": [
+     10,
+     0
+    ],
+    "geometric transitions": [
+     10,
+     0
+    ],
+    "end title": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
