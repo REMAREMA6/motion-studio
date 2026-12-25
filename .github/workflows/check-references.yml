@@ -1,0 +1,20 @@
+name: Check reference videos
+on:
+  push:
+    branches: [issue-18-reference-check]
+permissions:
+  contents: write
+jobs:
+  check:
+    if: github.event.head_commit.author.name != 'github-actions' && !contains(github.event.head_commit.message, 'check results')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: bash refs/issue-18/check.sh
+      - run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add refs/issue-18/check
+          git commit -m "Reference video check results (#18)"
+          git push
