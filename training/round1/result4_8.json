@@ -1,0 +1,59 @@
+{
+ "group": 8,
+ "names": [
+  "tilt up",
+  "lower-third animation",
+  "time displacement",
+  "hard cut"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 151,
+   "mb": 5.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/f744fe754746dd9190294aeea9558cc4d287ea2a.tar",
+   "pass_fail_per_name": {
+    "tilt up": [
+     40,
+     0
+    ],
+    "lower-third animation": [
+     40,
+     0
+    ],
+    "time displacement": [
+     31,
+     9
+    ],
+    "hard cut": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 38,
+   "mb": 1.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/305cbca06a40bd7525a871796ef654bacfecc788.tar",
+   "pass_fail_per_name": {
+    "tilt up": [
+     10,
+     0
+    ],
+    "lower-third animation": [
+     10,
+     0
+    ],
+    "time displacement": [
+     8,
+     2
+    ],
+    "hard cut": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

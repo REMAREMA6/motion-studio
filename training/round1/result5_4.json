@@ -1,0 +1,68 @@
+{
+ "group": 4,
+ "names": [
+  "motion blur",
+  "ripple",
+  "add blend",
+  "underline draw",
+  "karaoke captions"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 176,
+   "mb": 7.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5b2c217e4bb7881611c903f0fae537415104cdd2.tar",
+   "pass_fail_per_name": {
+    "motion blur": [
+     37,
+     3
+    ],
+    "ripple": [
+     19,
+     21
+    ],
+    "add blend": [
+     40,
+     0
+    ],
+    "underline draw": [
+     40,
+     0
+    ],
+    "karaoke captions": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 43,
+   "mb": 2.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/9ba80103ef9c3247be84fefae0912ec7c75a868d.tar",
+   "pass_fail_per_name": {
+    "motion blur": [
+     10,
+     0
+    ],
+    "ripple": [
+     3,
+     7
+    ],
+    "add blend": [
+     10,
+     0
+    ],
+    "underline draw": [
+     10,
+     0
+    ],
+    "karaoke captions": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

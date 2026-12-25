@@ -1,0 +1,31 @@
+name: round1-data
+# Builds the round-1 training data in 7 parallel jobs when training/round1/job.txt is pushed to branch round1.
+on:
+  push:
+    branches: [round1]
+    paths: ["training/round1/job.txt"]
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    if: ${{ github.actor != 'github-actions[bot]' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless
+      - name: Generate and upload
+        env:
+          SANITY_PROXY_KEY: ${{ secrets.SANITY_PROXY_KEY }}
+        run: python3 -u training/round1/gen_job.py ${{ matrix.group }} 7 40 10 2>&1 | tee /tmp/job.log
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add training/round1/result_${{ matrix.group }}.json || true
+          git commit -m "chore: round1 data result group ${{ matrix.group }}" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin round1 && git push -q origin HEAD:round1 && break; sleep $((RANDOM % 8 + 2)); done

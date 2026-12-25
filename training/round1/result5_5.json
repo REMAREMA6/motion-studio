@@ -1,0 +1,68 @@
+{
+ "group": 5,
+ "names": [
+  "lens streak",
+  "shockwave",
+  "soft light blend",
+  "strike-through animation",
+  "tracking-in"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 191,
+   "mb": 8.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/6f8d3f2b1a5231b0930482317bef659e15cd6592.tar",
+   "pass_fail_per_name": {
+    "lens streak": [
+     40,
+     0
+    ],
+    "shockwave": [
+     40,
+     0
+    ],
+    "soft light blend": [
+     34,
+     6
+    ],
+    "strike-through animation": [
+     39,
+     1
+    ],
+    "tracking-in": [
+     38,
+     2
+    ]
+   }
+  },
+  "test": {
+   "clips": 43,
+   "mb": 2.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/cc4e5ca2cdc05ef91baab7b58a29c4c479f26d0a.tar",
+   "pass_fail_per_name": {
+    "lens streak": [
+     10,
+     0
+    ],
+    "shockwave": [
+     10,
+     0
+    ],
+    "soft light blend": [
+     5,
+     5
+    ],
+    "strike-through animation": [
+     10,
+     0
+    ],
+    "tracking-in": [
+     8,
+     2
+    ]
+   }
+  }
+ }
+}

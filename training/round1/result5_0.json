@@ -1,0 +1,68 @@
+{
+ "group": 0,
+ "names": [
+  "barrel distortion",
+  "film burn overlay",
+  "split reveal",
+  "extruded text",
+  "stacked type"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 195,
+   "mb": 7.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/02c9db50f450bd76eb4fb7c66239a0bf4e89ff0b.tar",
+   "pass_fail_per_name": {
+    "barrel distortion": [
+     40,
+     0
+    ],
+    "film burn overlay": [
+     40,
+     0
+    ],
+    "split reveal": [
+     40,
+     0
+    ],
+    "extruded text": [
+     35,
+     5
+    ],
+    "stacked type": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 45,
+   "mb": 2.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b082657472bd5838d791ee153000fc49757ef295.tar",
+   "pass_fail_per_name": {
+    "barrel distortion": [
+     10,
+     0
+    ],
+    "film burn overlay": [
+     10,
+     0
+    ],
+    "split reveal": [
+     10,
+     0
+    ],
+    "extruded text": [
+     5,
+     5
+    ],
+    "stacked type": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

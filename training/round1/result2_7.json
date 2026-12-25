@@ -1,0 +1,68 @@
+{
+ "group": 7,
+ "names": [
+  "film burn",
+  "VHS effect",
+  "boomerang",
+  "wobble",
+  "lens flare"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 13.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/f69b920a241cb61d447933dfe6bc042318c15a74.tar",
+   "pass_fail_per_name": {
+    "film burn": [
+     40,
+     0
+    ],
+    "VHS effect": [
+     40,
+     0
+    ],
+    "boomerang": [
+     40,
+     0
+    ],
+    "wobble": [
+     40,
+     0
+    ],
+    "lens flare": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 49,
+   "mb": 3.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/1f8de4e24fc7a53b8861966f374346451810fd9b.tar",
+   "pass_fail_per_name": {
+    "film burn": [
+     10,
+     0
+    ],
+    "VHS effect": [
+     10,
+     0
+    ],
+    "boomerang": [
+     9,
+     1
+    ],
+    "wobble": [
+     10,
+     0
+    ],
+    "lens flare": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

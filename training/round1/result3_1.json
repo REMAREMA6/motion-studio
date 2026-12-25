@@ -1,0 +1,68 @@
+{
+ "group": 1,
+ "names": [
+  "low-key",
+  "scoreboard graphic",
+  "4:5",
+  "reflections",
+  "zoom transition"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 9.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/fd8b468cfac80927af9b3f6ba0a7ea8605e6259f.tar",
+   "pass_fail_per_name": {
+    "low-key": [
+     40,
+     0
+    ],
+    "scoreboard graphic": [
+     40,
+     0
+    ],
+    "4:5": [
+     40,
+     0
+    ],
+    "reflections": [
+     40,
+     0
+    ],
+    "zoom transition": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8ce2022c6ef8d7cfae6a59218e80cbe9c8d265db.tar",
+   "pass_fail_per_name": {
+    "low-key": [
+     10,
+     0
+    ],
+    "scoreboard graphic": [
+     10,
+     0
+    ],
+    "4:5": [
+     10,
+     0
+    ],
+    "reflections": [
+     10,
+     0
+    ],
+    "zoom transition": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

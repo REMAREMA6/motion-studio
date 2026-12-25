@@ -1,0 +1,86 @@
+{
+ "group": 1,
+ "names": [
+  "fade-in",
+  "jump cut",
+  "9:16 vertical",
+  "black point",
+  "underexposure",
+  "creeping zoom",
+  "flash frame"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 274,
+   "mb": 14.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/cbf9e6b8edfeeb6dea280dbade02f8c51565aba2.tar",
+   "pass_fail_per_name": {
+    "fade-in": [
+     40,
+     0
+    ],
+    "jump cut": [
+     34,
+     6
+    ],
+    "9:16 vertical": [
+     40,
+     0
+    ],
+    "black point": [
+     40,
+     0
+    ],
+    "underexposure": [
+     40,
+     0
+    ],
+    "creeping zoom": [
+     40,
+     0
+    ],
+    "flash frame": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 69,
+   "mb": 4.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/941d4e281199ed6ea57f43650077736ffaa9e69b.tar",
+   "pass_fail_per_name": {
+    "fade-in": [
+     10,
+     0
+    ],
+    "jump cut": [
+     9,
+     1
+    ],
+    "9:16 vertical": [
+     10,
+     0
+    ],
+    "black point": [
+     10,
+     0
+    ],
+    "underexposure": [
+     10,
+     0
+    ],
+    "creeping zoom": [
+     10,
+     0
+    ],
+    "flash frame": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

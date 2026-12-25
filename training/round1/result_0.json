@@ -1,0 +1,95 @@
+{
+ "group": 0,
+ "names": [
+  "none",
+  "speed ramp",
+  "letterbox",
+  "S-curve",
+  "overexposure",
+  "punch-in",
+  "wipe-on",
+  "motion trails"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 290,
+   "mb": 15.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/afc690d8192f83cbc803103dce4e211c8eff905d.tar",
+   "pass_fail_per_name": {
+    "none": [
+     40,
+     0
+    ],
+    "speed ramp": [
+     40,
+     0
+    ],
+    "letterbox": [
+     40,
+     0
+    ],
+    "S-curve": [
+     38,
+     2
+    ],
+    "overexposure": [
+     40,
+     0
+    ],
+    "punch-in": [
+     14,
+     26
+    ],
+    "wipe-on": [
+     40,
+     0
+    ],
+    "motion trails": [
+     38,
+     2
+    ]
+   }
+  },
+  "test": {
+   "clips": 70,
+   "mb": 4.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/0b8f37a54c99df85d5603543ad6a4516c315e7d9.tar",
+   "pass_fail_per_name": {
+    "none": [
+     10,
+     0
+    ],
+    "speed ramp": [
+     10,
+     0
+    ],
+    "letterbox": [
+     10,
+     0
+    ],
+    "S-curve": [
+     8,
+     2
+    ],
+    "overexposure": [
+     10,
+     0
+    ],
+    "punch-in": [
+     4,
+     6
+    ],
+    "wipe-on": [
+     10,
+     0
+    ],
+    "motion trails": [
+     8,
+     2
+    ]
+   }
+  }
+ }
+}

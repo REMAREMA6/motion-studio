@@ -1,0 +1,202 @@
+[
+ {
+  "name": "none",
+  "module": "gen"
+ },
+ {
+  "name": "fade-in",
+  "module": "gen"
+ },
+ {
+  "name": "fade-out",
+  "module": "gen"
+ },
+ {
+  "name": "dip to white",
+  "module": "gen"
+ },
+ {
+  "name": "dip to colour",
+  "module": "gen"
+ },
+ {
+  "name": "freeze frame",
+  "module": "gen"
+ },
+ {
+  "name": "reverse motion",
+  "module": "gen"
+ },
+ {
+  "name": "speed ramp",
+  "module": "gen"
+ },
+ {
+  "name": "jump cut",
+  "module": "gen"
+ },
+ {
+  "name": "vignette",
+  "module": "gen"
+ },
+ {
+  "name": "grain",
+  "module": "gen"
+ },
+ {
+  "name": "chromatic aberration",
+  "module": "gen"
+ },
+ {
+  "name": "posterization",
+  "module": "gen"
+ },
+ {
+  "name": "desaturation",
+  "module": "gen"
+ },
+ {
+  "name": "letterbox",
+  "module": "gen"
+ },
+ {
+  "name": "9:16 vertical",
+  "module": "gen"
+ },
+ {
+  "name": "glow",
+  "module": "gen"
+ },
+ {
+  "name": "saturation",
+  "module": "gen2"
+ },
+ {
+  "name": "black and white",
+  "module": "gen2"
+ },
+ {
+  "name": "tint",
+  "module": "gen2"
+ },
+ {
+  "name": "teal and orange",
+  "module": "gen2"
+ },
+ {
+  "name": "S-curve",
+  "module": "gen2"
+ },
+ {
+  "name": "black point",
+  "module": "gen2"
+ },
+ {
+  "name": "white point",
+  "module": "gen2"
+ },
+ {
+  "name": "high contrast",
+  "module": "gen2"
+ },
+ {
+  "name": "sepia",
+  "module": "gen2"
+ },
+ {
+  "name": "duotone",
+  "module": "gen2"
+ },
+ {
+  "name": "invert",
+  "module": "gen2"
+ },
+ {
+  "name": "overexposure",
+  "module": "gen2"
+ },
+ {
+  "name": "underexposure",
+  "module": "gen2"
+ },
+ {
+  "name": "gaussian blur",
+  "module": "gen2"
+ },
+ {
+  "name": "directional blur",
+  "module": "gen2"
+ },
+ {
+  "name": "sharpen",
+  "module": "gen2"
+ },
+ {
+  "name": "mosaic",
+  "module": "gen2"
+ },
+ {
+  "name": "mirror effect",
+  "module": "gen2"
+ },
+ {
+  "name": "punch-in",
+  "module": "gen2"
+ },
+ {
+  "name": "creeping zoom",
+  "module": "gen2"
+ },
+ {
+  "name": "zoom pulse",
+  "module": "gen2"
+ },
+ {
+  "name": "scale",
+  "module": "gen2"
+ },
+ {
+  "name": "rotation",
+  "module": "gen2"
+ },
+ {
+  "name": "canted frame",
+  "module": "gen2"
+ },
+ {
+  "name": "position/translation",
+  "module": "gen2"
+ },
+ {
+  "name": "wipe-on",
+  "module": "gen2"
+ },
+ {
+  "name": "flash frame",
+  "module": "gen2"
+ },
+ {
+  "name": "fade to white",
+  "module": "gen2"
+ },
+ {
+  "name": "whip-pan transition",
+  "module": "gen2"
+ },
+ {
+  "name": "light leak",
+  "module": "gen2"
+ },
+ {
+  "name": "screen shake",
+  "module": "gen2"
+ },
+ {
+  "name": "strobe",
+  "module": "gen2"
+ },
+ {
+  "name": "motion trails",
+  "module": "gen2"
+ }
+]

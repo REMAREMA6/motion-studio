@@ -1,0 +1,68 @@
+{
+ "group": 9,
+ "names": [
+  "watermark",
+  "windowbox",
+  "multi-screen",
+  "luma fade",
+  "bounce-in"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 9.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b365852ac811bdb9abb56db79d5705e85706049f.tar",
+   "pass_fail_per_name": {
+    "watermark": [
+     40,
+     0
+    ],
+    "windowbox": [
+     40,
+     0
+    ],
+    "multi-screen": [
+     40,
+     0
+    ],
+    "luma fade": [
+     40,
+     0
+    ],
+    "bounce-in": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/541378a244e3e87d942e548d26827c58baaa8934.tar",
+   "pass_fail_per_name": {
+    "watermark": [
+     10,
+     0
+    ],
+    "windowbox": [
+     10,
+     0
+    ],
+    "multi-screen": [
+     10,
+     0
+    ],
+    "luma fade": [
+     10,
+     0
+    ],
+    "bounce-in": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

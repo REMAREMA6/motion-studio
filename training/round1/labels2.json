@@ -1,0 +1,202 @@
+[
+{
+"name": "lap dissolve",
+"module": "gen3"
+},
+{
+"name": "iris",
+"module": "gen3"
+},
+{
+"name": "slide edit",
+"module": "gen3"
+},
+{
+"name": "iris in",
+"module": "gen3"
+},
+{
+"name": "iris out",
+"module": "gen3"
+},
+{
+"name": "barn door wipe",
+"module": "gen3"
+},
+{
+"name": "radial wipe",
+"module": "gen3"
+},
+{
+"name": "film burn",
+"module": "gen3"
+},
+{
+"name": "colour flash",
+"module": "gen3"
+},
+{
+"name": "bleach bypass",
+"module": "gen3"
+},
+{
+"name": "cross processing",
+"module": "gen3"
+},
+{
+"name": "faded look",
+"module": "gen3"
+},
+{
+"name": "matte look",
+"module": "gen3"
+},
+{
+"name": "monochrome",
+"module": "gen3"
+},
+{
+"name": "solarize",
+"module": "gen3"
+},
+{
+"name": "threshold",
+"module": "gen3"
+},
+{
+"name": "tritone",
+"module": "gen3"
+},
+{
+"name": "VHS effect",
+"module": "gen3"
+},
+{
+"name": "scanlines",
+"module": "gen3"
+},
+{
+"name": "CRT effect",
+"module": "gen3"
+},
+{
+"name": "TV static",
+"module": "gen3"
+},
+{
+"name": "dust and scratches",
+"module": "gen3"
+},
+{
+"name": "tile effect",
+"module": "gen3"
+},
+{
+"name": "split-screen montage",
+"module": "gen3"
+},
+{
+"name": "double exposure",
+"module": "gen3"
+},
+{
+"name": "blurred background fill",
+"module": "gen3"
+},
+{
+"name": "black bars",
+"module": "gen3"
+},
+{
+"name": "boomerang",
+"module": "gen3"
+},
+{
+"name": "speed up",
+"module": "gen3"
+},
+{
+"name": "ultra slow motion",
+"module": "gen3"
+},
+{
+"name": "step printing",
+"module": "gen3"
+},
+{
+"name": "frame skipping",
+"module": "gen3"
+},
+{
+"name": "stutter edit",
+"module": "gen3"
+},
+{
+"name": "lens distortion",
+"module": "gen3"
+},
+{
+"name": "zoom blur",
+"module": "gen3"
+},
+{
+"name": "selective focus",
+"module": "gen3"
+},
+{
+"name": "spotlight",
+"module": "gen3"
+},
+{
+"name": "wobble",
+"module": "gen3"
+},
+{
+"name": "360-degree rotation",
+"module": "gen3"
+},
+{
+"name": "whip zoom",
+"module": "gen3"
+},
+{
+"name": "shine sweep",
+"module": "gen3"
+},
+{
+"name": "interlacing artefacts",
+"module": "gen3"
+},
+{
+"name": "fisheye lens",
+"module": "gen3"
+},
+{
+"name": "soft focus",
+"module": "gen3"
+},
+{
+"name": "bloom",
+"module": "gen3"
+},
+{
+"name": "halftone",
+"module": "gen3"
+},
+{
+"name": "glitch",
+"module": "gen3"
+},
+{
+"name": "lens flare",
+"module": "gen3"
+},
+{
+"name": "anamorphic flare",
+"module": "gen3"
+},
+{
+"name": "flip transition",
+"module": "gen3"
+}
+]

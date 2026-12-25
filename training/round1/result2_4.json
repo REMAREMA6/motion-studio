@@ -1,0 +1,68 @@
+{
+ "group": 4,
+ "names": [
+  "iris out",
+  "solarize",
+  "double exposure",
+  "zoom blur",
+  "bloom"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 166,
+   "mb": 8.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/76199817df3842588be2b3201a07e0382e2fe593.tar",
+   "pass_fail_per_name": {
+    "iris out": [
+     35,
+     5
+    ],
+    "solarize": [
+     40,
+     0
+    ],
+    "double exposure": [
+     40,
+     0
+    ],
+    "zoom blur": [
+     39,
+     1
+    ],
+    "bloom": [
+     12,
+     28
+    ]
+   }
+  },
+  "test": {
+   "clips": 41,
+   "mb": 2.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/f0cbbea16328e21aee2fd0ce0c390b64cd1dc1ac.tar",
+   "pass_fail_per_name": {
+    "iris out": [
+     8,
+     2
+    ],
+    "solarize": [
+     10,
+     0
+    ],
+    "double exposure": [
+     10,
+     0
+    ],
+    "zoom blur": [
+     8,
+     2
+    ],
+    "bloom": [
+     5,
+     5
+    ]
+   }
+  }
+ }
+}

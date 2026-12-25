@@ -1,0 +1,68 @@
+{
+ "group": 3,
+ "names": [
+  "iris in",
+  "monochrome",
+  "split-screen montage",
+  "lens distortion",
+  "soft focus"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 181,
+   "mb": 9.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/3d8b3793550c89e12813a587465af57f9763e81a.tar",
+   "pass_fail_per_name": {
+    "iris in": [
+     34,
+     6
+    ],
+    "monochrome": [
+     37,
+     3
+    ],
+    "split-screen montage": [
+     40,
+     0
+    ],
+    "lens distortion": [
+     40,
+     0
+    ],
+    "soft focus": [
+     30,
+     10
+    ]
+   }
+  },
+  "test": {
+   "clips": 39,
+   "mb": 2.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/fb006811e99b726625843d64ee4af39f7eb6204e.tar",
+   "pass_fail_per_name": {
+    "iris in": [
+     5,
+     5
+    ],
+    "monochrome": [
+     8,
+     2
+    ],
+    "split-screen montage": [
+     10,
+     0
+    ],
+    "lens distortion": [
+     10,
+     0
+    ],
+    "soft focus": [
+     6,
+     4
+    ]
+   }
+  }
+ }
+}

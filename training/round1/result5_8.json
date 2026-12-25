@@ -1,0 +1,68 @@
+{
+ "group": 8,
+ "names": [
+  "sparkle",
+  "iris reveal",
+  "outer glow",
+  "flicker text",
+  "fade-in text"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 198,
+   "mb": 7.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/38d1bd2a011e75ffb4926aeb0524f72cfbc91e51.tar",
+   "pass_fail_per_name": {
+    "sparkle": [
+     39,
+     1
+    ],
+    "iris reveal": [
+     40,
+     0
+    ],
+    "outer glow": [
+     40,
+     0
+    ],
+    "flicker text": [
+     40,
+     0
+    ],
+    "fade-in text": [
+     39,
+     1
+    ]
+   }
+  },
+  "test": {
+   "clips": 48,
+   "mb": 1.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/e7cad2f280715986e305d84e2ddb733a48cae403.tar",
+   "pass_fail_per_name": {
+    "sparkle": [
+     10,
+     0
+    ],
+    "iris reveal": [
+     10,
+     0
+    ],
+    "outer glow": [
+     10,
+     0
+    ],
+    "flicker text": [
+     10,
+     0
+    ],
+    "fade-in text": [
+     8,
+     2
+    ]
+   }
+  }
+ }
+}

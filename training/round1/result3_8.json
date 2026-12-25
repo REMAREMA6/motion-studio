@@ -1,0 +1,68 @@
+{
+ "group": 8,
+ "names": [
+  "compression artefacts",
+  "split diopter",
+  "triptych",
+  "flash cut",
+  "drop-in"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 198,
+   "mb": 7.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/6b67f04e010d1ec8c3936042b0fe21f09dec1462.tar",
+   "pass_fail_per_name": {
+    "compression artefacts": [
+     40,
+     0
+    ],
+    "split diopter": [
+     40,
+     0
+    ],
+    "triptych": [
+     40,
+     0
+    ],
+    "flash cut": [
+     38,
+     2
+    ],
+    "drop-in": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 47,
+   "mb": 1.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/629fc855497e21afd7a3ef31ba0a9da43cca1cf6.tar",
+   "pass_fail_per_name": {
+    "compression artefacts": [
+     10,
+     0
+    ],
+    "split diopter": [
+     10,
+     0
+    ],
+    "triptych": [
+     9,
+     1
+    ],
+    "flash cut": [
+     8,
+     2
+    ],
+    "drop-in": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

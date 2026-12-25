@@ -1,0 +1,68 @@
+{
+ "group": 6,
+ "names": [
+  "flash",
+  "duplicate layers",
+  "outline text",
+  "ticker",
+  "word pop"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 200,
+   "mb": 8.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/0ca54be52cbb482e0b5371ae63b58a65cfaabaa2.tar",
+   "pass_fail_per_name": {
+    "flash": [
+     40,
+     0
+    ],
+    "duplicate layers": [
+     40,
+     0
+    ],
+    "outline text": [
+     40,
+     0
+    ],
+    "ticker": [
+     40,
+     0
+    ],
+    "word pop": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 50,
+   "mb": 2.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/eeb9d3557060c8b8d87c798854b5b83ad9357fa5.tar",
+   "pass_fail_per_name": {
+    "flash": [
+     10,
+     0
+    ],
+    "duplicate layers": [
+     10,
+     0
+    ],
+    "outline text": [
+     10,
+     0
+    ],
+    "ticker": [
+     10,
+     0
+    ],
+    "word pop": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}

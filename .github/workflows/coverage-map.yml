@@ -1,0 +1,26 @@
+name: coverage-map
+on:
+  push:
+    branches: [training-plan]
+    paths: ['training/coverage_job.txt']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build coverage map from the Stage 3 element list
+        run: |
+          git fetch origin stage3-skills
+          git show origin/stage3-skills:docs/stage3/element-coverage.csv > /tmp/element-coverage.csv
+          python3 training/coverage_map.py /tmp/element-coverage.csv training
+      - name: Commit the result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add training/COVERAGE_MAP.csv training/COVERAGE_MAP.md
+          git commit -m "Build coverage map (Actions)" || echo "nothing to commit"
+          git push

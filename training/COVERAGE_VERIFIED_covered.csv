@@ -1,0 +1,152 @@
+section,element,verified_class,sources,evidence
+A,extreme wide/long shot,S,AVE; CINE; NFLX; VEU,VEU: shot-size: extreme-wide | AVE: shot-size: extreme-wide | NFLX: extreme-wide-shot | CINE: Scale: Extreme Long Shot
+A,wide shot,S,AVE; NFLX; TSS; VEU,VEU: shot-size: wide | AVE: shot-size: wide | NFLX: wide | TSS: LS (long shot)
+A,full shot,M,TSS,TSS: FS
+A,medium shot,S,AVE; CINE; NFLX; TSS; VEU,VEU: shot-size: medium | AVE: shot-size: medium | NFLX: medium | CINE: Scale: Medium Shot | TSS: MS
+A,medium close-up,M,CINE,CINE: Scale: Medium Close-Up
+A,close-up,S,AVE; CINE; NFLX; TSS; VEU,VEU: shot-size: close-up | AVE: shot-size: close-up | NFLX: closeup | CINE: Scale: Close-Up | TSS: CS
+A,extreme close-up,S,AVE; CINE; NFLX; TSS; VEU,VEU: shot-size: extreme-close-up | AVE: shot-size: extreme-close-up | NFLX: extreme-close-up | CINE: Scale: Extreme Close-Up | TSS: ECS
+A,insert shot,L,NFLX,NFLX: insert-shot
+A,cutaway,S,VEU,VEU: cut-type: cut-away
+A,establishing shot,L,NFLX,NFLX: establishing-shots
+A,two-shot,S,AVE; NFLX; VEU,VEU: shot-type: two-shot | AVE: shot-type: two-shot | NFLX: two-shot
+A,over-the-shoulder,S,AVE; NFLX; VEU,VEU: shot-type: over-the-shoulder | AVE: shot-type: over-the-shoulder | NFLX: over-the-shoulder-shot
+A,point-of-view (POV),L,NFLX,NFLX: point-of-view-shot
+A,bird's-eye view,M,CINE,CINE: Angle: Bird's Eye View
+A,worm's-eye view,M,CINE,CINE: Angle: Worm's Eye View
+A,high angle,S,AVE; CINE; NFLX; VEU,VEU: shot-angle: high-angle | AVE: shot-angle: high-angle | NFLX: high-angle | CINE: Angle: High Angle Shot
+A,low angle,S,AVE; CINE; NFLX; VEU,VEU: shot-angle: low-angle | AVE: shot-angle: low-angle | NFLX: low-angle | CINE: Angle: Low Angle Shot
+A,Dutch angle,L,NFLX,NFLX: dutch-angle
+A,profile,M,CINE,CINE: Angle: Profile Shot
+A,pan,S,AVE; CAMB; NFLX; VEU,VEU: shot-motion: pan | AVE: shot-motion: pan | NFLX: pan | CAMB: pan-left / pan-right
+A,tilt,S,AVE; CAMB; NFLX; VEU,VEU: shot-motion: tilt | AVE: shot-motion: tilt | NFLX: tilt-shot | CAMB: tilt-up / tilt-down
+A,tracking/dolly,S,CAMB,CAMB: side-tracking / lead-tracking / tail-tracking / pan-tracking
+A,push-in,S,CAMB,CAMB: dolly-in
+A,pull-out,S,CAMB,CAMB: dolly-out
+A,crane/boom,T,CAM43,CAM43: Crane up / down
+A,handheld,S,AVE; CAM43; NFLX; VEU,VEU: shot-motion: handheld | AVE: shot-motion: handheld | NFLX: handheld | CAM43: Handheld shot
+A,orbit,S,CAM43; CAMB,CAMB: arc-CW / arc-CCW | CAM43: Orbit clockwise / counterclockwise
+A,whip pan,T,CAM43,CAM43: Whip pan left / right
+A,crash zoom,T,CAM43,CAM43: Crash zoom in / out
+A,zoom,S,AVE; CAMB; NFLX; VEU,VEU: shot-motion: zoom | AVE: shot-motion: zoom | NFLX: zoom | CAMB: zoom-in / zoom-out
+A,static/locked-off shot,S,AVE; CAMB; NFLX; VEU,VEU: shot-motion: locked | AVE: shot-motion: locked | NFLX: static-shot | CAMB: static / no-motion
+B,hard cut,S,AUTO; SBD; VEU,SBD: C (cut) | VEU: transition: direct_cut | AUTO: transition: direct_cut
+B,straight cut,S,AUTO; SBD; VEU,SBD: C (cut) | VEU: transition: direct_cut | AUTO: transition: direct_cut
+B,dissolve,S,AUTO; VEU,VEU: transition: dissolve / mix | AUTO: transition: dissolve / mix
+B,cross-dissolve,S,AUTO; VEU,VEU: transition: dissolve / mix | AUTO: transition: dissolve / mix
+B,wipe,S,AUTO; VEU,VEU: transition: wipe_left / wipe_right / wipe_up / wipe_down | AUTO: transition: wipe_left / wipe_right / wipe_up / wipe_down
+B,match cut,S,VEU,VEU: cut-type: match-cut
+B,smash cut,S,VEU,VEU: cut-type: smash-cut
+B,slow motion,S,NFLX; VEU,VEU: speed: slow | NFLX: slow-motion
+B,fast motion,S,VEU,VEU: speed: fast
+B,time-lapse,L,NFLX,NFLX: timelapse
+B,cross-cutting,S,VEU,VEU: cut-type: cross-cut
+B,cutting on action,S,VEU,VEU: cut-type: cut-on-action
+D,rule of thirds,M,CINE,CINE: Composition: Rule of Thirds
+D,symmetry,M,CINE,CINE: Composition: Symmetrical
+D,framing within frame,M,CINE,CINE: Composition: Framing
+D,high-key,M,CINE,CINE: Lighting: High Key
+D,low-key,M,CINE,CINE: Lighting: Low Key
+D,hard/soft light,M,CINE,CINE: Lighting: Hard Light / Soft Light
+E,narration,S,ASET,"ASET: Narration, monologue"
+E,Foley,M,WYZ,WYZ: foley
+E,designed sound effects,M,WYZ,WYZ: whole kit is designed sound effects
+E,impacts,S,ASET; SFXC; T2S; WYZ,WYZ: impacts | SFXC: Impacts & Hits | T2S: impact | ASET: Generic impact sounds
+E,whooshes,S,ASET; SFXC; SFXT; T2S; WYZ,WYZ: whooshes / swishes-and-zips / swipes | SFXT: 01-whooshes-swipes | SFXC: Transitions & Whooshes | T2S: whoosh | ASET: Whoosh swoosh swish
+E,risers,M,SFXT; WYZ,WYZ: risers-and-fallers | SFXT: Cinematic Riser
+E,hits,M,SFXC; WYZ,WYZ: cinematic-hits / Boom hit | SFXC: Impacts & Hits
+E,stingers,M,SFXT; WYZ,WYZ: logo-stings | SFXT: Sharp Orchestral Dramatic Sting
+E,drones,S,ASET,ASET: Drone
+E,transitions,M,SFXC,SFXC: Transitions & Whooshes
+E,ambience,M,SFXC,SFXC: Ambience & Nature
+E,crowd,S,ASET; SFXC,SFXC: Crowd Sounds | ASET: Crowd
+E,beat,S,ASET,ASET: Beat
+E,reverb,S,ASET,ASET: Reverberation
+E,silence,S,ASET,ASET: Silence
+G,medium long shot,M,CINE,CINE: Scale: Medium Long Shot
+G,cowboy shot,L,NFLX,NFLX: cowboy-shot
+G,group shot,S,AVE; NFLX; VEU,VEU: shot-type: group-shot | AVE: shot-type: group-shot | NFLX: group-shot
+G,three-shot,S,AVE; VEU,VEU: shot-type: three-shot | AVE: shot-type: three-shot
+G,aerial shot,S,AVE; NFLX; VEU,VEU: shot-angle: aerial | AVE: shot-angle: aerial | NFLX: aerial
+G,overhead shot,S,AVE; NFLX; VEU,VEU: shot-angle: overhead | AVE: shot-angle: overhead | NFLX: overhead-shot
+G,top-down shot,S,AVE; NFLX; VEU,VEU: shot-angle: overhead | AVE: shot-angle: overhead | NFLX: overhead-shot
+G,eye-level shot,S,AVE; NFLX; VEU,VEU: shot-angle: eye-level | AVE: shot-angle: eye-level | NFLX: eye-level
+G,dolly out,S,CAMB,CAMB: dolly-out
+G,truck,S,CAMB,CAMB: truck-left / truck-right
+G,arc shot,S,CAMB,CAMB: arc-CW / arc-CCW
+G,crane down,T,CAM43,CAM43: Crane up / down
+G,lateral tracking shot,S,CAMB,CAMB: side-tracking
+G,follow shot,S,CAMB,CAMB: tail-tracking
+G,lead shot,S,CAMB,CAMB: lead-tracking
+G,trailing shot,S,CAMB,CAMB: tail-tracking
+G,zoom out,S,CAMB,CAMB: zoom-out
+G,snap zoom,T,CAM43,CAM43: Crash zoom in / out
+G,slow zoom,T,CAM43,CAM43: Slow zoom in / out
+G,swish pan,T,CAM43,CAM43: Whip pan left / right
+G,tilt up,S,CAMB,CAMB: tilt-up
+G,tilt down,S,CAMB,CAMB: tilt-down
+G,camera roll,S,CAMB,CAMB: roll-CW / roll-CCW
+G,shaky cam,S,CAMB,CAMB: unsteady / very-unsteady
+G,drone fly-through,T,CAM43,CAM43: Drone push in / pull back
+G,camera shake,S,CAMB,CAMB: unsteady / very-unsteady
+G,telephoto lens,M,CINE,CINE: Focal Lengths: Telephoto Lens
+G,fisheye lens,M,CINE,CINE: Focal Lengths: Fisheye Lens
+G,macro lens,M,CINE,CINE: Focal Lengths: Macro Lens
+H,cut on action,S,VEU,VEU: cut-type: cut-on-action
+H,reaction cut,S,VEU,VEU: cut-type: reaction-in/reaction-out-cut
+H,zoom transition,S,AUTO; VEU,transition: pull_in / pull_out
+H,spin transition,S,AUTO; VEU,transition: spin_clockwise / spin_counter-clockwise
+H,slide transition,S,AUTO; VEU,transition: slide
+H,push transition,S,AUTO; VEU,transition: move_left / move_right / move_up / move_down
+H,page peel,S,AUTO; VEU,transition: turn_page
+H,flip transition,S,AUTO; VEU,transition: flip
+H,cube transition,S,AUTO; VEU,transition: cube
+H,glitch transition,S,AUTO; VEU,transition: glitch
+H,flash transition,S,AUTO; VEU,transition: white_flash / flashes
+H,white flash,S,AUTO; VEU,transition: white_flash / flashes
+H,dip to black,S,AUTO; VEU,transition: black_fade
+H,clock wipe,S,AUTO; VEU,transition: clock_wipe
+H,split wipe,S,AUTO; VEU,transition: split
+H,star wipe,S,AUTO; VEU,transition: star
+I,typewriter effect,R,SUBA,SUBA: Typewriter
+I,bounce-in,R,SUBA,SUBA: Bouncing entrance
+I,elastic animation,R,SUBA,SUBA: Elastic stretch
+I,spring animation,R,SUBA,SUBA: Spring
+I,slide-in,R,SUBA,SUBA: Slide up / Slide left / Slide right fade
+I,wipe-in,R,SUBA,SUBA: Wipe right / Fast wipe
+I,fade-in text,R,SUBA,SUBA: Fade in
+I,blur-in,R,SUBA,SUBA: Blur shrink / Blur scroll
+I,jitter text,R,SUBA,SUBA: Glitch jitter / Glitch flicker
+I,shake text,R,SUBA,SUBA: Shake / Random shake
+I,text highlight,R,SUBA,SUBA: Highlight
+I,underline draw,R,SUBA,SUBA: Underline
+I,karaoke captions,R,SUBA,SUBA: Karaoke
+I,glitch text,R,SUBA,SUBA: Glitch jitter / Glitch flicker
+K,whoosh,S,ASET; SFXC; SFXT; T2S; WYZ,WYZ: whooshes / swishes-and-zips / swipes | SFXT: 01-whooshes-swipes | SFXC: Transitions & Whooshes | T2S: whoosh | ASET: Whoosh swoosh swish
+K,hit,M,WYZ,WYZ: cinematic-hits / Boom hit
+K,sub drop,M,WYZ,WYZ: booms-and-bass Sub drop
+K,braam,T,SFXT,SFXT: Short Cinematic Braam Hit
+K,stinger,T,SFXT,SFXT: Sharp Orchestral Dramatic Sting
+K,cymbal crash,S,ASET,ASET: Crash cymbal
+K,snare roll,S,ASET,ASET: Drum roll
+K,record scratch,T,SFXT,SFXT: Vinyl Record Scratch Stop
+K,glitch sound,M,WYZ,WYZ: digital Glitch clear / subtle
+K,click,S,ASET; T2S; WYZ,WYZ: Mouse click / Button click | T2S: ui-click | ASET: Clicking
+K,pop,S,ASET; SFXT; WYZ,WYZ: Pop in / Pop out / Bubble pop | SFXT: Bubble Caption Pop | ASET: Burst pop
+K,ding,S,ASET; WYZ,WYZ: tones Ding | ASET: Ding
+K,shutter sound,T,SFXT,SFXT: Camera Shutter
+K,chant,S,ASET,ASET: Chant
+K,cheering,S,ASET,ASET: Cheering
+K,applause,S,ASET; WYZ,WYZ: Applause | ASET: Applause
+K,whistle,S,ASET,ASET: Whistle
+K,piano,S,ASET,ASET: Piano
+K,organ,S,ASET,ASET: Organ
+K,strings,S,ASET,ASET: String section
+K,bass,S,ASET,ASET: Bass (instrument role)
+K,drums,S,ASET,ASET: Drum kit
+K,kick,S,ASET,ASET: Bass drum
+K,snare,S,ASET,ASET: Snare drum
+K,hi-hat,S,ASET,ASET: Hi-hat
+K,percussion,S,ASET,ASET: Percussion
+K,808,M,WYZ,WYZ: 808-style bass
+K,chorus effect,S,ASET,ASET: Chorus effect

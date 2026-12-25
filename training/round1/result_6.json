@@ -1,0 +1,86 @@
+{
+ "group": 6,
+ "names": [
+  "reverse motion",
+  "desaturation",
+  "teal and orange",
+  "invert",
+  "mirror effect",
+  "position/translation",
+  "strobe"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 280,
+   "mb": 16.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/be628edc4432ae6d0a3176d1693b917077693a4f.tar",
+   "pass_fail_per_name": {
+    "reverse motion": [
+     40,
+     0
+    ],
+    "desaturation": [
+     40,
+     0
+    ],
+    "teal and orange": [
+     40,
+     0
+    ],
+    "invert": [
+     40,
+     0
+    ],
+    "mirror effect": [
+     40,
+     0
+    ],
+    "position/translation": [
+     40,
+     0
+    ],
+    "strobe": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 69,
+   "mb": 4.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/29191f86735375d47585a8e2234f85fbc0675f75.tar",
+   "pass_fail_per_name": {
+    "reverse motion": [
+     10,
+     0
+    ],
+    "desaturation": [
+     10,
+     0
+    ],
+    "teal and orange": [
+     10,
+     0
+    ],
+    "invert": [
+     10,
+     0
+    ],
+    "mirror effect": [
+     10,
+     0
+    ],
+    "position/translation": [
+     10,
+     0
+    ],
+    "strobe": [
+     9,
+     1
+    ]
+   }
+  }
+ }
+}
