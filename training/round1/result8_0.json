@@ -1,0 +1,41 @@
+{
+ "group": 0,
+ "names": [
+  "boomerang",
+  "speed ramp up"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 313,
+   "mb": 16.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/cab4fa50b82706d5a33b9d3bacee947265a11159.tar",
+   "pass_fail_per_name": {
+    "boomerang": [
+     193,
+     7
+    ],
+    "speed ramp up": [
+     120,
+     80
+    ]
+   }
+  },
+  "test": {
+   "clips": 34,
+   "mb": 1.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/67667cc159df58256b8767425fad39f4cd2c17d5.tar",
+   "pass_fail_per_name": {
+    "boomerang": [
+     20,
+     0
+    ],
+    "speed ramp up": [
+     14,
+     6
+    ]
+   }
+  }
+ }
+}
