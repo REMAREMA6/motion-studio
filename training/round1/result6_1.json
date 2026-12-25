@@ -1,0 +1,50 @@
+{
+ "group": 1,
+ "names": [
+  "chroma key",
+  "mask reveal",
+  "decode effect"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 102,
+   "mb": 3.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2902eaf6e532ec36ef208aae3c94d1ef4521a48d.tar",
+   "pass_fail_per_name": {
+    "chroma key": [
+     40,
+     0
+    ],
+    "mask reveal": [
+     23,
+     17
+    ],
+    "decode effect": [
+     39,
+     1
+    ]
+   }
+  },
+  "test": {
+   "clips": 28,
+   "mb": 1.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/d04f9612e3c54de1d8ddeb956d594f12683e3a6f.tar",
+   "pass_fail_per_name": {
+    "chroma key": [
+     10,
+     0
+    ],
+    "mask reveal": [
+     8,
+     2
+    ],
+    "decode effect": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
