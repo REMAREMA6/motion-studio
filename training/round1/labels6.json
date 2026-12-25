@@ -1,0 +1,114 @@
+[
+{
+"name": "green screen",
+"module": "gen7"
+},
+{
+"name": "chroma key",
+"module": "gen7"
+},
+{
+"name": "luma key",
+"module": "gen7"
+},
+{
+"name": "background removal",
+"module": "gen7"
+},
+{
+"name": "alpha matte",
+"module": "gen7"
+},
+{
+"name": "booleans",
+"module": "gen7"
+},
+{
+"name": "nested composition",
+"module": "gen7"
+},
+{
+"name": "projection mapping",
+"module": "gen7"
+},
+{
+"name": "shape repeater",
+"module": "gen7"
+},
+{
+"name": "shape morph",
+"module": "gen7"
+},
+{
+"name": "geometric transitions",
+"module": "gen7"
+},
+{
+"name": "mask reveal",
+"module": "gen7"
+},
+{
+"name": "digital zoom",
+"module": "gen7"
+},
+{
+"name": "palette",
+"module": "gen7"
+},
+{
+"name": "depth map",
+"module": "gen7"
+},
+{
+"name": "refractions",
+"module": "gen7"
+},
+{
+"name": "swirl bokeh",
+"module": "gen7"
+},
+{
+"name": "text morph",
+"module": "gen7"
+},
+{
+"name": "per-letter animation",
+"module": "gen7"
+},
+{
+"name": "tracking-out",
+"module": "gen7"
+},
+{
+"name": "end title",
+"module": "gen7"
+},
+{
+"name": "decode effect",
+"module": "gen7"
+},
+{
+"name": "glitch text",
+"module": "gen7"
+},
+{
+"name": "hand-drawn font",
+"module": "gen7"
+},
+{
+"name": "text displacement",
+"module": "gen7"
+},
+{
+"name": "random rotation",
+"module": "gen7"
+},
+{
+"name": "subtitle",
+"module": "gen7"
+},
+{
+"name": "lyric captions",
+"module": "gen7"
+}
+]
