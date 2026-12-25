@@ -1,0 +1,50 @@
+{
+ "group": 6,
+ "names": [
+  "settle",
+  "stroke animation",
+  "tracked text"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 5.5,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/93753b081302462032ada63eedca222bef77530b.tar",
+   "pass_fail_per_name": {
+    "settle": [
+     40,
+     0
+    ],
+    "stroke animation": [
+     40,
+     0
+    ],
+    "tracked text": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/925a099ac16f9d6342435059a4fe9fba2875f688.tar",
+   "pass_fail_per_name": {
+    "settle": [
+     10,
+     0
+    ],
+    "stroke animation": [
+     10,
+     0
+    ],
+    "tracked text": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
