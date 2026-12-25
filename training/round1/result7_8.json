@@ -1,0 +1,50 @@
+{
+ "group": 8,
+ "names": [
+  "hold keyframe",
+  "write-on",
+  "luma matte"
+ ],
+ "ntrain": 40,
+ "ntest": 10,
+ "splits": {
+  "train": {
+   "clips": 120,
+   "mb": 4.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8669cda626330c8acd9959567172190b0cf003e2.tar",
+   "pass_fail_per_name": {
+    "hold keyframe": [
+     40,
+     0
+    ],
+    "write-on": [
+     40,
+     0
+    ],
+    "luma matte": [
+     40,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 30,
+   "mb": 1.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/0cbee37b9c30a9d5f62b6e43c245618903c8dc30.tar",
+   "pass_fail_per_name": {
+    "hold keyframe": [
+     10,
+     0
+    ],
+    "write-on": [
+     10,
+     0
+    ],
+    "luma matte": [
+     10,
+     0
+    ]
+   }
+  }
+ }
+}
