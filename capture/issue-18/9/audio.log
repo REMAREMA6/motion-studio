@@ -1,5 +1,0 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  0%|                                                                                   | 0.0/23.4 [00:00<?, ?seconds/s] 25%|██████████████████▌                                                       | 5.85/23.4 [00:02<00:08,  2.04seconds/s] 50%|█████████████████████████████████████                                     | 11.7/23.4 [00:05<00:05,  2.22seconds/s] 75%|████████████████████████████████████████████▉               | 17.549999999999997/23.4 [00:07<00:02,  2.27seconds/s]100%|██████████████████████████████████████████████████████████████████████████| 23.4/23.4 [00:10<00:00,  2.29seconds/s]100%|██████████████████████████████████████████████████████████████████████████| 23.4/23.4 [00:10<00:00,  2.26seconds/s]
-Checkpoint path: /home/runner/panns_data/Cnn14_DecisionLevelMax.pth
-Using CPU.
-tempo 143.6 | beats 50 | events 6 | speech segments 0 | errors []

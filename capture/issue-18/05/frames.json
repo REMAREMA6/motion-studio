@@ -1,0 +1,162 @@
+{
+ "frame_px": [
+  576,
+  768
+ ],
+ "aspect": 0.75,
+ "picture_area_after_bar_crop": [
+  576,
+  768,
+  0,
+  0
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 1.28,
+   "brightness": 0.446,
+   "saturation": 0.492,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "TikTok"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 4.22,
+   "brightness": 0.278,
+   "saturation": 0.208,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 3,
+   "t": 7.55,
+   "brightness": 0.336,
+   "saturation": 0.229,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "rn",
+    "BEER",
+    "as",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 4,
+   "t": 12.57,
+   "brightness": 0.347,
+   "saturation": 0.495,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "ft",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 5,
+   "t": 17.57,
+   "brightness": 0.336,
+   "saturation": 0.241,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "ul",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 6,
+   "t": 20.88,
+   "brightness": 0.291,
+   "saturation": 0.302,
+   "dominant_hue_bin_of_12": 11,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "La",
+    "ar",
+    "4S"
+   ]
+  },
+  {
+   "n": 7,
+   "t": 24.22,
+   "brightness": 0.434,
+   "saturation": 0.685,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 8,
+   "t": 27.57,
+   "brightness": 0.272,
+   "saturation": 0.206,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 9,
+   "t": 30.9,
+   "brightness": 0.323,
+   "saturation": 0.218,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 10,
+   "t": 35.9,
+   "brightness": 0.429,
+   "saturation": 0.712,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "TikTok"
+   ]
+  },
+  {
+   "n": 11,
+   "t": 40.88,
+   "brightness": 0.211,
+   "saturation": 0.138,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "@km10x7"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}
