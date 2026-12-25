@@ -1,0 +1,41 @@
+{
+ "group": 1,
+ "names": [
+  "frame blending",
+  "speed up"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 332,
+   "mb": 16.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/7085e09f0e0de9a2871345b482cf9824786dead2.tar",
+   "pass_fail_per_name": {
+    "speed up": [
+     175,
+     25
+    ],
+    "frame blending": [
+     157,
+     43
+    ]
+   }
+  },
+  "test": {
+   "clips": 38,
+   "mb": 1.7,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/4b808cf8eab17485d1be2d3442db8714d6325cca.tar",
+   "pass_fail_per_name": {
+    "speed up": [
+     19,
+     1
+    ],
+    "frame blending": [
+     19,
+     1
+    ]
+   }
+  }
+ }
+}
