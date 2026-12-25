@@ -18,10 +18,14 @@ jobs:
       - run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q opencv-python-headless numpy librosa soundfile panns-inference faster-whisper demucs torchcodec pytesseract
-      - run: bash capture/issue-18/run.sh
+      - name: Measure (the loop reads its list on fd 3 so ffmpeg cannot eat it)
+        run: |
+          find capture/issue-18 -mindepth 1 -maxdepth 1 -type d -exec rm -rf {} +
+          sed -i 's/while read -r n u; do/while read -r n u <\&3; do/; s/^done <<L$/done 3<<L/' capture/issue-18/run.sh
+          bash capture/issue-18/run.sh </dev/null
       - run: |
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
-          git add capture/issue-18
+          git add -A capture/issue-18
           git commit -m "Capture measures for the 9 reference videos (#18)"
           git push
