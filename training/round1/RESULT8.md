@@ -21,7 +21,7 @@ Overall: 71.0% on 2000 test clips (round 7: 74.6%). Valid-label rate 98.25%. Tra
 | frame blending | 0% | 6% |
 | frame skipping, optical-flow interpolation, slow motion, time displacement, ultra slow motion | 0% | 0% |
 
-14 of the 18 moved off 0%. Five names still sit at 0% (speed-relative effects with no reference speed inside a 3 s clip). Overall accuracy fell 3.6 points: the extra time clips pulled predictions from other names.
+12 of the 17 names that were at 0% moved off 0% (extended hold rose from 12%). Five names still sit at 0% (speed-relative effects with no reference speed inside a 3 s clip). Overall accuracy fell 3.6 points: the extra time clips pulled predictions from other names.
 
 Top confusions: speed ramp down->hue shift 5, frame blending->perspective 5, rolling shutter->glitch 5, speed ramp up->vignette 5, time displacement->hue shift 5.
 
