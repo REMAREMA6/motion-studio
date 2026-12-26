@@ -1,0 +1,32 @@
+{
+ "group": 8,
+ "names": [
+  "slow-fast-slow"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 150,
+   "mb": 9.2,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2afbd2a693f3dd118584a7feed55bdd6124d2c5e.tar",
+   "pass_fail_per_name": {
+    "slow-fast-slow": [
+     150,
+     50
+    ]
+   }
+  },
+  "test": {
+   "clips": 16,
+   "mb": 1.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5e596039d3870087a7f0083f584c97876736969b.tar",
+   "pass_fail_per_name": {
+    "slow-fast-slow": [
+     16,
+     4
+    ]
+   }
+  }
+ }
+}

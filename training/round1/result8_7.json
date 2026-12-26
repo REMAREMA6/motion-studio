@@ -1,0 +1,41 @@
+{
+ "group": 7,
+ "names": [
+  "slow motion",
+  "none"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 384,
+   "mb": 18.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/19ecd0af0a00e81d650bf300d7f81827ecd7158c.tar",
+   "pass_fail_per_name": {
+    "none": [
+     200,
+     0
+    ],
+    "slow motion": [
+     184,
+     16
+    ]
+   }
+  },
+  "test": {
+   "clips": 40,
+   "mb": 2.0,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5e34845a0497ee39131d4aeabe60521cfab30f81.tar",
+   "pass_fail_per_name": {
+    "none": [
+     20,
+     0
+    ],
+    "slow motion": [
+     20,
+     0
+    ]
+   }
+  }
+ }
+}
