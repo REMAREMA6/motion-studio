@@ -63,3 +63,16 @@ Screenshots of missing shots were uploaded to Google image search; candidates we
 | 02 Thor vs Doom | https://youtu.be/m_A2_1bufmQ | 0:03-0:29 | Confirmed |
 | 02 Thor vs Doom | https://youtu.be/ILaRpedBMKk | 0:41-1:02, 1:15-1:18 | Confirmed (has a small "Ag studios" watermark) |
 | 06-09 | - | - | Nothing confirmed yet |
+
+## Stand-in clips for shots not found (2026-12-28)
+
+Owner's call: where the exact shot cannot be found, use another clip that does the same job in the story. Checked on preview frames. These are not the original shots.
+
+| Ref | Link | Windows | Use for |
+|---|---|---|---|
+| 06 Haaland | https://youtu.be/6fVHYDVpzfM | 0:00-0:32, 1:28-2:06 | duels, Van Dijk shouting (1:36), Haaland hand over face (0:30) |
+| 08 Richarlison | https://youtu.be/QJjhtXM7lYg | 0:00-0:42 | elbow duel, face-off (0:23-0:29), Richarlison on the floor |
+| 09 Mbappe | https://youtu.be/ROFPHcz6Q8o | 0:20-0:28, 2:14-2:18, 2:58-3:06 | Mbappe crowded out, Van Dijk header, frustrated Mbappe (3:04) |
+| 07 Aguero | https://youtu.be/JRODJ6XPTKA | whole (6:01) | already on the list |
+
+Videos 06 and 09 stand-ins carry small channel watermarks. Small gaps in 01, 02, 04, 05: reuse neighbouring footage already on the download list.
