@@ -38,3 +38,20 @@ Trailer 2 `GNGCav9fRhc` (Paramount Movies), watched to the end:
 | 2 Sunglasses and cash at sea | 2:18-2:20 | same scene, reference is a closer angle |
 
 The other missing shots were not seen in it. Trailer 1 `iszwuX1AK6A` was only seen up to 1:00 (the player stopped); it showed a similar white polo and flag scene, not the same shot as 19.
+
+## Scene sources found (preview frames compared with the reference)
+
+Shots 4,5,7-13,15-21 found. Shot 6 (flat banded banknote stacks) not found. Shot 15 is the same scene; exact moment not pinned.
+
+```
+Same rules as before: download ONLY these sections, upload to Sanity gjyaqzhk / production, with sound, up to 1080p. Name each file src-01-<videoID>-<start>-<end>.mp4
+
+https://youtu.be/aKupiJzvWDA   3:03-3:12, 3:43-3:48, 4:43-4:48, 4:58-5:03, 5:23-5:28
+https://youtu.be/3xy4FrFC_NI   0:00-0:04, 0:08-0:12, 1:12-1:18
+https://youtu.be/_95PnZKlxok   0:04-0:08, 0:54-0:58
+https://youtu.be/qfbxqE4l7RE   0:38-0:42
+https://youtu.be/zpN7t6LN42s   1:00-1:12
+https://youtu.be/V_RJIAWVxeQ   1:30-1:34
+https://youtu.be/_UNXlDuTTpk   1:52-1:56
+https://youtu.be/GNGCav9fRhc   1:45-1:47, 2:18-2:20
+```
