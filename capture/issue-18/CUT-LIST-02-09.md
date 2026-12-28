@@ -53,3 +53,13 @@ Gemini Web was given videos 2 and 4-9. It identified all of them; its source lin
 | 04 Trent | https://youtu.be/WhIETwDPCj0 | 0:28-0:34, 8:48-8:54, 9:18-9:24 | Confirmed: shots 26,28,41 (26-28 were already covered) |
 | 06 Haaland | https://youtu.be/7tpMnVkGITI | - | Rejected: different match |
 | 02, 07, 08, 09 | none given | - | Gemini could not find a source |
+
+## Google image search (2026-12-28)
+
+Screenshots of missing shots were uploaded to Google image search; candidates were checked against frames.
+
+| Ref | Link | Windows | Result |
+|---|---|---|---|
+| 02 Thor vs Doom | https://youtu.be/m_A2_1bufmQ | 0:03-0:29 | Confirmed |
+| 02 Thor vs Doom | https://youtu.be/ILaRpedBMKk | 0:41-1:02, 1:15-1:18 | Confirmed (has a small "Ag studios" watermark) |
+| 06-09 | - | - | Nothing confirmed yet |
