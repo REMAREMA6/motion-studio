@@ -26,3 +26,15 @@
 | 20 | 17.70-18.13 | Mansion with tennis court | Missing |
 | 21 | 18.13-18.50 | Walking through a grand hall | Missing |
 | 22 | 18.50-20.17 | Yellow Jaguar, then fade out | Have (01jaguar, 3.3-4.9 s into the file) |
+
+## Trailer check (frames seen on YouTube)
+
+Trailer 2 `GNGCav9fRhc` (Paramount Movies), watched to the end:
+
+| Shot | Window | Note |
+|---|---|---|
+| 14 Cash counting machine | 1:45-1:47 | same machine |
+| 3 Man counting cash | 1:45-1:47 | same man and desk |
+| 2 Sunglasses and cash at sea | 2:18-2:20 | same scene, reference is a closer angle |
+
+The other missing shots were not seen in it. Trailer 1 `iszwuX1AK6A` was only seen up to 1:00 (the player stopped); it showed a similar white polo and flag scene, not the same shot as 19.
