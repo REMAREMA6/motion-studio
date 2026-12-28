@@ -42,3 +42,14 @@ Name each file src-<ref>-<videoID>-<start>-<end>.mp4
 **08:** 0.0-2.6, 2.6-5.9, 5.9-7.6, 7.6-9.2, 9.2-10.9, 10.9-12.6, 12.6-14.2, 14.2-15.9, 15.9-17.6, 17.6-19.2, 19.2-20.9, 20.9-22.5, 22.5-25.0
 
 **09:** 0.0-1.7, 1.7-3.4, 3.4-5.1, 5.1-6.7, 6.7-9.2, 9.2-12.2, 12.2-14.2, 14.2-19.2, 19.2-20.9, 20.9-22.6
+
+## Gemini check (2026-12-28)
+
+Gemini Web was given videos 2 and 4-9. It identified all of them; its source links were then checked against frames.
+
+| Ref | Link | Windows | Result |
+|---|---|---|---|
+| 05 Chelsea | https://youtu.be/eVMHpernU50 | 0:44-0:50, 2:46-3:00, 3:10-3:14 | Confirmed: shots 2,3,7,8,9,15,16,23 |
+| 04 Trent | https://youtu.be/WhIETwDPCj0 | 0:28-0:34, 8:48-8:54, 9:18-9:24 | Confirmed: shots 26,28,41 (26-28 were already covered) |
+| 06 Haaland | https://youtu.be/7tpMnVkGITI | - | Rejected: different match |
+| 02, 07, 08, 09 | none given | - | Gemini could not find a source |
