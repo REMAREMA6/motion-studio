@@ -14,7 +14,7 @@ for a,b,T,old,lim in ACT:
     ja=JA.get(a,P[a][2]); jc=P[old][2]; je=min(jc+(b-1-T),lim)
     for i in range(a,b):
         warps[i]=float(np.interp(i,[a,T,b-1],[ja,jc,je]))
-        if T<=i<T+18: GREY[i]=1
+        if T<=i<b: GREY[i]=1
     c=P[a][0]; known[a]={P[i][2]:P[i][3:] for i in range(a,b)}
     # framing for source frames the reference never showed: follow the camera from the nearest known frame
     S=src(c)
