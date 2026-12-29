@@ -1,0 +1,37 @@
+name: round9-data
+# Builds the round-9 training data (25 new names) in 5 parallel jobs when training/round1/job9.txt is pushed to branch round9.
+# job9.txt holds "N_TRAIN N_TEST". Clips are kept as run artifacts (no secret needed) and then moved to Sanity.
+on:
+  push:
+    branches: [round9]
+    paths: ["training/round1/job9.txt"]
+permissions:
+  contents: read
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in 1 2 3 4; do (timeout 90 sudo apt-get update -qq && timeout 150 sudo apt-get install -y -qq ffmpeg) && break; echo retry $i; sleep 3; done
+          pip install -q numpy opencv-python-headless
+      - name: Generate
+        env:
+          ROUND: round9
+          TRAIN_OFF: "30000"
+          TEST_OFF: "35000"
+        run: |
+          set -o pipefail
+          python3 -u training/round1/gen_job.py ${{ matrix.group }} 5 $(cat training/round1/job9.txt) 2>&1 | tee /tmp/job.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: round9-g${{ matrix.group }}
+          path: |
+            /tmp/r1/round9_*.tar
+            training/round1/result9_${{ matrix.group }}.json
+          retention-days: 14

@@ -1,0 +1,102 @@
+[
+ {
+  "name": "keying",
+  "module": "gen9"
+ },
+ {
+  "name": "compositing",
+  "module": "gen9"
+ },
+ {
+  "name": "tracking animation",
+  "module": "gen9"
+ },
+ {
+  "name": "title build",
+  "module": "gen9"
+ },
+ {
+  "name": "procedural patterns",
+  "module": "gen9"
+ },
+ {
+  "name": "character/word/line animation",
+  "module": "gen9"
+ },
+ {
+  "name": "graphic match",
+  "module": "gen9"
+ },
+ {
+  "name": "echo/trails",
+  "module": "gen9"
+ },
+ {
+  "name": "repetition",
+  "module": "gen9"
+ },
+ {
+  "name": "staccato cutting",
+  "module": "gen9"
+ },
+ {
+  "name": "symmetry",
+  "module": "gen9"
+ },
+ {
+  "name": "framing within frame",
+  "module": "gen9"
+ },
+ {
+  "name": "slow zoom",
+  "module": "gen9"
+ },
+ {
+  "name": "crop-in",
+  "module": "gen9"
+ },
+ {
+  "name": "anamorphic lens",
+  "module": "gen9"
+ },
+ {
+  "name": "pull focus",
+  "module": "gen9"
+ },
+ {
+  "name": "lens breathing",
+  "module": "gen9"
+ },
+ {
+  "name": "exposure",
+  "module": "gen9"
+ },
+ {
+  "name": "white balance",
+  "module": "gen9"
+ },
+ {
+  "name": "mixed frame rates",
+  "module": "gen9"
+ },
+ {
+  "name": "mixed resolutions",
+  "module": "gen9"
+ },
+ {
+  "name": "mixed aspect ratios",
+  "module": "gen9"
+ },
+ {
+  "name": "still-frame insertion",
+  "module": "gen9"
+ },
+ {
+  "name": "frame drop",
+  "module": "gen9"
+ },
+ {
+  "name": "time freeze",
+  "module": "gen9"
+ }
+]
