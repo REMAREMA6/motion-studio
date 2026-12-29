@@ -13,3 +13,7 @@ Run from a folder beside the reference and clips: `m.py` (find each shot's sourc
 - Grey from each tackle until the clip ends; eight actions re-timed to meet "money".
 - "money" times in this sound: 1.42 + 1.672 x k seconds (read with Whisper, about 0.2 s uncertainty on the early ones; not confirmed by ear).
 - Slow motion uses blended frames, so there is slight ghosting around 5 s.
+
+## Version 3 (`r3.py`, the current one)
+- Run `r3.py`; it builds on `r2.py`.
+- Six short hits get a zoomed grey replay (0.72 s). The next clip starts that much later; its hit still lands on "money".
