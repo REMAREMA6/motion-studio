@@ -7,3 +7,9 @@ Run from a folder beside the reference and clips: `m.py` (find each shot's sourc
 - Grade: colour matrix and light falloff fitted per shot against the reference.
 - No watermarks or end card added.
 - Checked by frames only. The sound is the reference's own audio and was not listened to.
+
+## Version 2 (`r2.py`, the current one)
+- Run `r2.py` after the steps above; it uses the functions in `r.py`.
+- Grey only during each tackle; eight actions re-timed to meet "money".
+- "money" times in this sound: 1.42 + 1.672 x k seconds (read with Whisper, about 0.2 s uncertainty on the early ones; not confirmed by ear).
+- Slow motion uses blended frames, so there is slight ghosting around 5 s.
