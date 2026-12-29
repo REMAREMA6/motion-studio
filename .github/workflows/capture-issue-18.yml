@@ -1,0 +1,31 @@
+name: Capture reference videos (issue 18)
+on:
+  push:
+    branches: [issue-18-capture]
+    paths: [capture/issue-18/run.sh, .github/workflows/capture-issue-18.yml]
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg wget tesseract-ocr fonts-dejavu-core > /dev/null
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q opencv-python-headless numpy librosa soundfile panns-inference faster-whisper demucs torchcodec pytesseract
+      - name: Measure (the loop reads its list on fd 3 so ffmpeg cannot eat it)
+        run: |
+          find capture/issue-18 -mindepth 1 -maxdepth 1 -type d -exec rm -rf {} +
+          sed -i 's/while read -r n u; do/while read -r n u <\&3; do/; s/^done <<L$/done 3<<L/' capture/issue-18/run.sh
+          bash capture/issue-18/run.sh </dev/null
+      - run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add -A capture/issue-18
+          git commit -m "Capture measures for the 9 reference videos (#18)"
+          git push

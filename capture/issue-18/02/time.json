@@ -1,0 +1,32 @@
+{
+ "fps": 29.97,
+ "freezes": [
+  {
+   "start": 14.848,
+   "end": 17.184,
+   "kind": "still_picture_or_static_source"
+  },
+  {
+   "start": 36.203,
+   "end": 36.737,
+   "kind": "still_picture_or_static_source"
+  },
+  {
+   "start": 37.037,
+   "end": 39.139,
+   "kind": "still_picture_or_static_source"
+  },
+  {
+   "start": 39.173,
+   "end": 39.473,
+   "kind": "still_picture_or_static_source"
+  }
+ ],
+ "slow_motion_hints": [],
+ "limits": [
+  "A held_after_motion span is a true freeze. A still_picture_or_static_source span means the picture never moved before it (a title card, a photo, bars): that is a still, not a freeze.",
+  "Freeze needs the picture to be pixel-still; film grain or compression noise can hide a freeze (raise freeze_tol).",
+  "A held-frame ratio between 0.25 and 0.9 can mean slow motion made by repeating frames, or just a calm shot. Compare with the speed of motion inside the shot by eye.",
+  "Smooth slow motion (frame blending or interpolation) shows no held frames and is not detected here."
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "frame_px": [
+  576,
+  1024
+ ],
+ "aspect": 0.562,
+ "picture_area_after_bar_crop": [
+  576,
+  524,
+  0,
+  256
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 5.32,
+   "brightness": 0.164,
+   "saturation": 0.29,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "AND",
+    "TikTok",
+    "@poorlands"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 11.05,
+   "brightness": 0.163,
+   "saturation": 0.267,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "Ae",
+    "TikTok",
+    "@poorlands"
+   ]
+  },
+  {
+   "n": 3,
+   "t": 11.67,
+   "brightness": 0.168,
+   "saturation": 0.328,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "poorlands"
+   ]
+  },
+  {
+   "n": 4,
+   "t": 12.48,
+   "brightness": 0.192,
+   "saturation": 0.251,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "poorlands"
+   ]
+  },
+  {
+   "n": 5,
+   "t": 13.32,
+   "brightness": 0.191,
+   "saturation": 0.278,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "ot",
+    "TikTok",
+    "@poorlands"
+   ]
+  },
+  {
+   "n": 6,
+   "t": 13.75,
+   "brightness": 0.262,
+   "saturation": 0.226,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": []
+  },
+  {
+   "n": 7,
+   "t": 14.38,
+   "brightness": 0.197,
+   "saturation": 0.264,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "@poorlands"
+   ]
+  },
+  {
+   "n": 8,
+   "t": 15.0,
+   "brightness": 0.099,
+   "saturation": 0.372,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": []
+  },
+  {
+   "n": 9,
+   "t": 16.03,
+   "brightness": 0.215,
+   "saturation": 0.251,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "TikTok",
+    "@poorlands"
+   ]
+  },
+  {
+   "n": 10,
+   "t": 17.08,
+   "brightness": 0.257,
+   "saturation": 0.17,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "@poorlands"
+   ]
+  },
+  {
+   "n": 11,
+   "t": 17.92,
+   "brightness": 0.17,
+   "saturation": 0.297,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "poorlands"
+   ]
+  },
+  {
+   "n": 12,
+   "t": 19.35,
+   "brightness": 0.265,
+   "saturation": 0.281,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "TikTok",
+    "@poorlands"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}

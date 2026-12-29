@@ -1,0 +1,121 @@
+{
+ "frame_px": [
+  576,
+  768
+ ],
+ "aspect": 0.75,
+ "picture_area_after_bar_crop": [
+  576,
+  768,
+  0,
+  0
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 1.28,
+   "brightness": 0.572,
+   "saturation": 0.627,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 4.22,
+   "brightness": 0.257,
+   "saturation": 0.182,
+   "dominant_hue_bin_of_12": 0,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs"
+   ]
+  },
+  {
+   "n": 3,
+   "t": 6.72,
+   "brightness": 0.525,
+   "saturation": 0.554,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Wan",
+    "Dijk",
+    "vs",
+    "Richarlison",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 4,
+   "t": 8.4,
+   "brightness": 0.379,
+   "saturation": 0.196,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van)",
+    "Dijk",
+    "Ric",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 5,
+   "t": 10.9,
+   "brightness": 0.342,
+   "saturation": 0.215,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "fe",
+    "an",
+    "Par",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 6,
+   "t": 15.9,
+   "brightness": 0.48,
+   "saturation": 0.702,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": []
+  },
+  {
+   "n": 7,
+   "t": 20.88,
+   "brightness": 0.499,
+   "saturation": 0.688,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "of",
+    "Ons",
+    "TikTok",
+    "@km10x7"
+   ]
+  },
+  {
+   "n": 8,
+   "t": 23.78,
+   "brightness": 0.299,
+   "saturation": 0.244,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Van",
+    "Dijk",
+    "vs",
+    "Richa",
+    "wa"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}

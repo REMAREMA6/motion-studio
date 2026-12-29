@@ -1,0 +1,42 @@
+{
+ "frame_px": [
+  576,
+  768
+ ],
+ "aspect": 0.75,
+ "picture_area_after_bar_crop": [
+  576,
+  768,
+  0,
+  0
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t": 0.85,
+   "brightness": 0.584,
+   "saturation": 0.737,
+   "dominant_hue_bin_of_12": 11,
+   "text_words": [
+    "Van"
+   ]
+  },
+  {
+   "n": 2,
+   "t": 11.3,
+   "brightness": 0.315,
+   "saturation": 0.198,
+   "dominant_hue_bin_of_12": 2,
+   "text_words": [
+    "Dijk",
+    "TikTok",
+    "@km10x7"
+   ]
+  }
+ ],
+ "limits": [
+  "One frame per shot (the middle): things that happen at the start or end of a shot are not seen.",
+  "Text is read only when large and clean; stylised, moving or low-contrast text is missed. Words are what the reader saw, not proof of intent.",
+  "Colour numbers describe the frame; naming a 'look' or grade still needs a person (see kinds list, colour)."
+ ]
+}
