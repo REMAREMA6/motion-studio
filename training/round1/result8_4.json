@@ -1,0 +1,41 @@
+{
+ "group": 4,
+ "names": [
+  "near-freeze",
+  "time displacement"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 338,
+   "mb": 10.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/9d80cfc5764ae44d1a7d32d33811d5fb7424ba45.tar",
+   "pass_fail_per_name": {
+    "near-freeze": [
+     185,
+     15
+    ],
+    "time displacement": [
+     153,
+     47
+    ]
+   }
+  },
+  "test": {
+   "clips": 26,
+   "mb": 0.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/5514471110fb5eb0cdfe2967af477cadc1d5e39e.tar",
+   "pass_fail_per_name": {
+    "near-freeze": [
+     15,
+     5
+    ],
+    "time displacement": [
+     11,
+     9
+    ]
+   }
+  }
+ }
+}

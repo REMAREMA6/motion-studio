@@ -1,0 +1,41 @@
+{
+ "group": 5,
+ "names": [
+  "optical-flow interpolation",
+  "ultra slow motion"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 370,
+   "mb": 12.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/2229e066c5a2fb8766c8f51877396ff40805af11.tar",
+   "pass_fail_per_name": {
+    "ultra slow motion": [
+     194,
+     6
+    ],
+    "optical-flow interpolation": [
+     176,
+     24
+    ]
+   }
+  },
+  "test": {
+   "clips": 37,
+   "mb": 1.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/9f45c1c06abdc35b17f2fa472c04be41e4ffd341.tar",
+   "pass_fail_per_name": {
+    "ultra slow motion": [
+     20,
+     0
+    ],
+    "optical-flow interpolation": [
+     17,
+     3
+    ]
+   }
+  }
+ }
+}

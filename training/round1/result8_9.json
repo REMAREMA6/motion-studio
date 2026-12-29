@@ -1,0 +1,32 @@
+{
+ "group": 9,
+ "names": [
+  "speed ramp down"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 184,
+   "mb": 11.3,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/4581073cb5e6fa2051c5a164d0f2f6e566870734.tar",
+   "pass_fail_per_name": {
+    "speed ramp down": [
+     184,
+     16
+    ]
+   }
+  },
+  "test": {
+   "clips": 15,
+   "mb": 1.1,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/ec44b7395943a825ff72e2d1def681198e92be42.tar",
+   "pass_fail_per_name": {
+    "speed ramp down": [
+     15,
+     5
+    ]
+   }
+  }
+ }
+}

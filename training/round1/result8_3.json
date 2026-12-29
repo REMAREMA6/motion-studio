@@ -1,0 +1,41 @@
+{
+ "group": 3,
+ "names": [
+  "freeze frame",
+  "stutter edit"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 400,
+   "mb": 18.4,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/b8844ad653aa4c629f53319815e875f14bc1292c.tar",
+   "pass_fail_per_name": {
+    "freeze frame": [
+     200,
+     0
+    ],
+    "stutter edit": [
+     200,
+     0
+    ]
+   }
+  },
+  "test": {
+   "clips": 40,
+   "mb": 1.8,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/8e2ecc29e6fdd444cf5b5cb41fdf15f05dc34dd9.tar",
+   "pass_fail_per_name": {
+    "freeze frame": [
+     20,
+     0
+    ],
+    "stutter edit": [
+     20,
+     0
+    ]
+   }
+  }
+ }
+}

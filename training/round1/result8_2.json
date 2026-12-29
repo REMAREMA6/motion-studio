@@ -1,0 +1,41 @@
+{
+ "group": 2,
+ "names": [
+  "frame skipping",
+  "step printing"
+ ],
+ "ntrain": 200,
+ "ntest": 20,
+ "splits": {
+  "train": {
+   "clips": 346,
+   "mb": 18.6,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/66031d0bcfc18b019a561ef9dd75789d855abf5a.tar",
+   "pass_fail_per_name": {
+    "frame skipping": [
+     148,
+     52
+    ],
+    "step printing": [
+     198,
+     2
+    ]
+   }
+  },
+  "test": {
+   "clips": 34,
+   "mb": 1.9,
+   "url": "https://cdn.sanity.io/files/gjyaqzhk/production/a32fe81cd26081eaffb6f730bc865af4b24b14f6.tar",
+   "pass_fail_per_name": {
+    "frame skipping": [
+     14,
+     6
+    ],
+    "step printing": [
+     20,
+     0
+    ]
+   }
+  }
+ }
+}

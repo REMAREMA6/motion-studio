@@ -1,0 +1,74 @@
+[
+{
+"name": "boomerang",
+"module": "gen3"
+},
+{
+"name": "frame blending",
+"module": "gen5"
+},
+{
+"name": "frame skipping",
+"module": "gen3"
+},
+{
+"name": "freeze frame",
+"module": "gen"
+},
+{
+"name": "near-freeze",
+"module": "gen4"
+},
+{
+"name": "optical-flow interpolation",
+"module": "gen5"
+},
+{
+"name": "reverse motion",
+"module": "gen"
+},
+{
+"name": "slow motion",
+"module": "gen5"
+},
+{
+"name": "slow-fast-slow",
+"module": "gen4"
+},
+{
+"name": "speed ramp down",
+"module": "gen4"
+},
+{
+"name": "speed ramp up",
+"module": "gen4"
+},
+{
+"name": "speed up",
+"module": "gen3"
+},
+{
+"name": "step printing",
+"module": "gen3"
+},
+{
+"name": "stutter edit",
+"module": "gen3"
+},
+{
+"name": "time displacement",
+"module": "gen5"
+},
+{
+"name": "ultra slow motion",
+"module": "gen3"
+},
+{
+"name": "extended hold",
+"module": "gen4"
+},
+{
+"name": "none",
+"module": "gen"
+}
+]

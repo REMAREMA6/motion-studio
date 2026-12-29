@@ -12,6 +12,7 @@ Adapters (LoRA on Qwen3-VL-2B-Instruct, r=16), saved in fp16 (49 MB each) on San
 | r5 | all 246 names | https://cdn.sanity.io/files/gjyaqzhk/production/44df00ba69e85e63a6079b6f5bf15be869064637.safetensors | 3988f7b44c4abd17501003971d2de9851a888f2849d186c84063d031d923015a |
 | r6 | all 274 names | https://cdn.sanity.io/files/gjyaqzhk/production/b4932bad00e3916c4f5d3d8bc2c6c04f6f4917be.safetensors | 1ba50e21b195e68d9ec0d7c05f288a59f3f0130f17849612668ec2f2c5b0e212 |
 | r7 | all 305 names | https://cdn.sanity.io/files/gjyaqzhk/production/5d8c34733b271e3c349a6fb95cd6c59ae96b9c90.safetensors | b542fb41e72e013ba0e02d2dd31e4afed5ff1effd3333383bafe251353937239 |
+| r8 | all 305 names (time effects retrained) | https://cdn.sanity.io/files/gjyaqzhk/production/ec42c2a8003d4b46a35889b06f57f70d6167669d.safetensors | d272246f389f756c582225507347aee3019349d79fca61f0b80236af34448fa1 |
 
 ## How to resume if the Colab session is lost
 1. Data: generator code is in `training/` on branches round1..round4; the clip tars are on Sanity (URLs in the workflow result files `result*_N.json`).
